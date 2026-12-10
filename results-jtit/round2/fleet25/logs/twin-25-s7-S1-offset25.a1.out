@@ -1,0 +1,7 @@
+4 attack episodes on 2 cars
+wrote 13560 queries to <work>/runs-scenario-a/datasets-fleet25/S1-offset25/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-fleet25/S1-offset25/q-seed7_attack.parquet
+605 solves, 40680 rows -> <work>/runs-scenario-a/datasets-fleet25/S1-offset25/log-seed7.parquet
+ray tracing per solve: mean 486 ms, median 485 ms, first 476 ms (includes JIT), total 294.3 s
+62051 rows; 18.9% have twin features
+mean twin ray-tracing time per forecast: 21.7 ms

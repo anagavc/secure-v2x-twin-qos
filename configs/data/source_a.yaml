@@ -1,0 +1,12 @@
+# Source A: self-generated ns3-rt-mobility runs (docs/PRD.md 6.1).
+# Column mapping lives in src/qostwin/data/source_a.py (checked against the 2026-10-26 pilot).
+runs:
+  pilot:
+    flowmonitor: data/raw/source_a/pilot/pilot-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv
+    sionna_log: data/raw/source_a/pilot/pilot-sionna_log.csv
+    notes: >
+      10 cars, 3 eNBs, 600 s, depth 3, no diffraction, 100k rays per source, M1 CPU.
+      63% of link-seconds have no ray path; not suitable for results, only for the pipeline.
+horizons: [1, 2, 3, 4, 5]
+history_window_s: 5
+split_fractions: {train: 0.6, cal: 0.2, test: 0.2}

@@ -1,0 +1,13 @@
+run: <work>/runs-jtit/11-scalability-lowA
+status: 0
+wall_s: 285
+args: --scene <work>/ns3-rt-mobility/src/sionna/scenarios/SionnaExampleScenario/munich.xml --queries <work>/runs-scenario-a/datasets-jtit/clean/q-seed1.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed2.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed3.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed4.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed5.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed6.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed7.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed8.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed9.parquet
+<work>/runs-scenario-a/datasets-jtit/clean/q-seed10.parquet --dataset <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed1.parquet --n-cars 5 10 25 50 100 200 --max-depth 1 --samples-per-src 100000 --out <work>/runs-jtit/11-scalability-lowA/bench.json

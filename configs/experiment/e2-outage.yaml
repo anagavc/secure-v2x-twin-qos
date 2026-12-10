@@ -1,0 +1,82 @@
+# E2 with the no-path windows kept in training and testing (reviewer comment 2).
+# Every test row is also scored by regime of the target window: normal (PDR >= 0.95), degraded
+# and outage (PDR <= 0.1 or no traced path). The twin's own no-path features (twin_rt_n_bs_with_path)
+# let the learner anticipate a blackout. Run:
+#   python -m qostwin.run --experiment e2 --config e2-outage --data <E2 sigma0 datasets>
+experiment: e2-outage
+data:
+  paths: []
+targets:
+- pdr
+- delay_ms
+- lat95_ms
+horizons:
+- 1
+- 2
+- 3
+- 4
+- 5
+mask_no_path: false
+val_fraction: 0.2
+taus: null
+calibration:
+- none
+- split_cqr
+- aci
+- parts
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+- id: B1
+  kind: persistence
+- id: B2
+  kind: lgbm_quantile
+- id: M1o
+  kind: lgbm_quantile
+  use_oracle: true
+- id: M1
+  kind: lgbm_quantile
+  use_twin: true
+- id: M2
+  kind: mlp_quantile
+  use_twin: true
+- id: M4
+  kind: mdn_ensemble
+  use_twin: true
+  params:
+    n_members: 5
+    n_components: 3
+- id: B3
+  kind: twin_point
+  use_twin: true
+  targets:
+  - pdr
+  params:
+    gain_column: twin_rt_best_gain_db
+- id: B5
+  kind: gp_channel
+  use_twin: true
+  targets:
+  - pdr
+  params:
+    rt_prefix: twin_
+- id: B2-2P
+  kind: two_part_lgbm
+  targets:
+  - pdr
+- id: M1-2Po
+  kind: two_part_lgbm
+  use_oracle: true
+  targets:
+  - pdr
+- id: M1-2P
+  kind: two_part_lgbm
+  use_twin: true
+  targets:
+  - pdr
+regimes: true
+deadlines_ms:
+- 50
+- 100

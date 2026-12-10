@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/12-trainfrac-0.25/e2-refit-train_fraction0.25/20261201-222911_0/
+status: 0
+wall_s: 1131
+args: --experiment e2 --config e2-refit --set train_fraction=0.25 --data <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed2.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed3.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed5.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed6.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed7.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed8.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed9.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed10.parquet

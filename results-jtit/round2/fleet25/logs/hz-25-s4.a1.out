@@ -1,0 +1,15 @@
+FlowMonitor: 13089 rows, 25 cars, 600 s
+  car-seconds missing (no serving cell): 1911
+  rows after a gap (deltas span the gap): 230
+  rows with no ray path on the serving link: 1438
+  PDR: mean 0.784, share of rows with PDR < 0.9: 0.280
+Sionna log: 45075 rows, no-path share 0.638
+Horizon dataset: 62167 rows
+split   cal  embargo  test  train
+h                                
+1      2478       45  2482   7832
+2      2410       89  2411   7675
+3      2348      133  2351   7562
+4      2297      174  2298   7475
+5      2249      213  2250   7395
+Wrote <work>/runs-scenario-a/datasets-fleet25/hz/scenA-seed4.parquet

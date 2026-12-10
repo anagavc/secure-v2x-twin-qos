@@ -1,0 +1,48 @@
+== full-rx0  depth 3 spp 100000  max cars within 1 s: {'batched': 0, 'batched+cache': 10}
+ cars mode           p95 tot ms   agree  flips  err med  err p95   >3dB  capmax
+   10 batched              1225  1.0000      0    0.000    0.000  0.00%  0.0024
+   10 batched+cache         728  0.9960      1    0.004    0.529  2.50%  0.0012
+   25 batched              3172  0.9936      4    0.000    0.583  2.58%  0.0035
+   25 batched+cache        1205  0.9968      2    0.001    1.855  4.81%  0.0027
+   50 batched              4235  0.9976      3    0.000    2.058  4.07%  0.0071
+   50 batched+cache         933  0.9856     18    0.005    2.107  4.65%  0.0059
+  100 batched              8714  0.9916     21    0.000    4.798  7.42%  0.0105
+  100 batched+cache        1378  0.9884     29    0.012    3.567  5.39%  0.0082
+  200 batched             18345  0.9148    426    0.443   10.842 23.72%  0.0168
+  200 batched+cache        1171  0.9866     67    0.031    7.075 10.86%  0.0143
+== full-rx50  depth 3 spp 100000  max cars within 1 s: {'batched': 0, 'batched+cache': 50}
+ cars mode           p95 tot ms   agree  flips  err med  err p95   >3dB  capmax
+   10 batched              1220  1.0000      0    0.000    0.000  0.00%  0.0024
+   10 batched+cache         466  0.9960      1    0.004    0.529  2.50%  0.0012
+   25 batched              2423  0.9968      2    0.000    0.000  0.86%  0.0022
+   25 batched+cache         779  0.9968      2    0.001    1.338  3.95%  0.0023
+   50 batched              5441  0.9992      1    0.000    0.000  0.18%  0.0018
+   50 batched+cache         737  0.9864     17    0.004    1.307  3.30%  0.0032
+  100 batched             10459  0.9996      1    0.000    0.000  0.64%  0.0020
+  100 batched+cache        1233  0.9916     21    0.009    1.645  2.97%  0.0032
+  200 batched             18156  0.9994      3    0.000    0.000  1.20%  0.0026
+  200 batched+cache        1041  0.9928     36    0.015    2.249  4.37%  0.0032
+== lowB-rx0  depth 3 spp 10000  max cars within 1 s: {'batched': 50, 'batched+cache': 200}
+ cars mode           p95 tot ms   agree  flips  err med  err p95   >3dB  capmax
+   10 batched               277  1.0000      0    0.000    0.000  0.00%  0.0151
+   10 batched+cache         203  1.0000      0    0.002    0.249  2.55%  0.0096
+   25 batched               443  1.0000      0    0.000    0.000  0.00%  0.0254
+   25 batched+cache         271  0.9824     11    0.000    0.226  2.51%  0.0154
+   50 batched               710  0.9864     17    0.000    8.527  8.29%  0.0477
+   50 batched+cache         310  0.9880     15    0.003    0.214  1.66%  0.0374
+  100 batched              1229  0.7820    545    0.423   16.246 23.55%  0.0444
+  100 batched+cache         407  0.9552    112    0.011    5.701  6.30%  0.0434
+  200 batched              2423  0.7268   1366    1.597   12.928 35.56%  0.0694
+  200 batched+cache         632  0.9090    455    0.035    9.113 10.88%  0.0417
+== lowB-rx50  depth 3 spp 10000  max cars within 1 s: {'batched': 25, 'batched+cache': 200}
+ cars mode           p95 tot ms   agree  flips  err med  err p95   >3dB  capmax
+   10 batched               283  1.0000      0    0.000    0.000  0.00%  0.0151
+   10 batched+cache         207  1.0000      0    0.002    0.249  2.55%  0.0096
+   25 batched               698  1.0000      0    0.000    0.000  0.00%  0.0164
+   25 batched+cache         297  0.9824     11    0.000    0.226  2.51%  0.0126
+   50 batched              1228  1.0000      0    0.000    0.000  0.00%  0.0137
+   50 batched+cache         302  0.9880     15    0.003    0.196  1.45%  0.0233
+  100 batched              2403  1.0000      0    0.000    0.000  0.00%  0.0142
+  100 batched+cache         470  0.9896     26    0.007    0.226  1.90%  0.0246
+  200 batched              4760  1.0000      0    0.000    0.000  0.00%  0.0213
+  200 batched+cache         560  0.9878     61    0.012    0.370  2.38%  0.0262

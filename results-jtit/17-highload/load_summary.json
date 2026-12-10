@@ -1,0 +1,110 @@
+[
+  {
+    "run": "<work>/runs-scenario-a/seed1-normal-rbstats",
+    "car_seconds": 5304,
+    "mean_pdr": 0.8016675220204632,
+    "share_pdr_1": 0.7011689291101055,
+    "mean_delay_ms": 23.79289354201543,
+    "mean_sinr_db": 5.995399772058824,
+    "mean_lat95_ms": 70.0954025469458,
+    "rb_util_mean": 0.2932565386755704,
+    "rb_util_background_mean": 0.0,
+    "rb_util_per_cell": {
+      "1": 0.3543,
+      "2": 0.3427,
+      "3": 0.1827
+    },
+    "rb_util_p95_cell_seconds": 0.5801999999999998,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/seed4-normal-rbstats",
+    "car_seconds": 5212,
+    "mean_pdr": 0.8045589518625652,
+    "share_pdr_1": 0.7033768227168073,
+    "mean_delay_ms": 22.814479468780466,
+    "mean_sinr_db": 8.062683020932464,
+    "mean_lat95_ms": 61.93990019527013,
+    "rb_util_mean": 0.2902927100723428,
+    "rb_util_background_mean": 0.0,
+    "rb_util_per_cell": {
+      "1": 0.3261,
+      "2": 0.4356,
+      "3": 0.1092
+    },
+    "rb_util_p95_cell_seconds": 0.6711999999999999,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/seed7-normal-rbstats",
+    "car_seconds": 5200,
+    "mean_pdr": 0.7975438914862238,
+    "share_pdr_1": 0.7001923076923077,
+    "mean_delay_ms": 24.0040506402976,
+    "mean_sinr_db": 4.916814151923077,
+    "mean_lat95_ms": 69.5600882028666,
+    "rb_util_mean": 0.2827295492487479,
+    "rb_util_background_mean": 0.0,
+    "rb_util_per_cell": {
+      "1": 0.3849,
+      "2": 0.2859,
+      "3": 0.1774
+    },
+    "rb_util_p95_cell_seconds": 0.6,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/seed1-highload",
+    "car_seconds": 5304,
+    "mean_pdr": 0.7826017226237815,
+    "share_pdr_1": 0.6527149321266968,
+    "mean_delay_ms": 35.384659391101216,
+    "mean_sinr_db": 0.4151698881221717,
+    "mean_lat95_ms": 87.25154947638384,
+    "rb_util_mean": 0.7710556483027268,
+    "rb_util_background_mean": 0.4928831385642738,
+    "rb_util_per_cell": {
+      "1": 0.7931,
+      "2": 0.7871,
+      "3": 0.733
+    },
+    "rb_util_p95_cell_seconds": 0.913,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/seed4-highload",
+    "car_seconds": 5212,
+    "mean_pdr": 0.7835339134895798,
+    "share_pdr_1": 0.6431312356101304,
+    "mean_delay_ms": 34.34712865979179,
+    "mean_sinr_db": 2.6443233780084423,
+    "mean_lat95_ms": 77.12133620689654,
+    "rb_util_mean": 0.778345019476906,
+    "rb_util_background_mean": 0.5022932665553701,
+    "rb_util_per_cell": {
+      "1": 0.7898,
+      "2": 0.8295,
+      "3": 0.7157
+    },
+    "rb_util_p95_cell_seconds": 0.954,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/seed7-highload",
+    "car_seconds": 5200,
+    "mean_pdr": 0.7793067119990444,
+    "share_pdr_1": 0.6519230769230769,
+    "mean_delay_ms": 34.1633431153404,
+    "mean_sinr_db": -0.5168917580884608,
+    "mean_lat95_ms": 82.40502183406112,
+    "rb_util_mean": 0.768043962159154,
+    "rb_util_background_mean": 0.5002810239287702,
+    "rb_util_per_cell": {
+      "1": 0.8055,
+      "2": 0.7674,
+      "3": 0.7313
+    },
+    "rb_util_p95_cell_seconds": 0.926,
+    "unmatched_tb_share": 0.0
+  }
+]

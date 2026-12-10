@@ -1,0 +1,220 @@
+{
+  "delay_ms": {
+    "streams": 21,
+    "stream_seconds": 76961,
+    "rows_per_h": {
+      "1": 77568,
+      "2": 77505,
+      "3": 77442,
+      "4": 77379,
+      "5": 77316
+    },
+    "missing_target_share": 0.06765579401358436,
+    "d3": {
+      "mode": "log_ratio",
+      "threshold": 4.2343096234309625,
+      "n_streams": 20,
+      "n_liars": 5,
+      "clean": {
+        "detection_rate": NaN,
+        "delay_s": NaN,
+        "false_alarm_rate": 0.005415670277113518,
+        "n_episodes": 0.0,
+        "n_clean": 14218.0
+      },
+      "lies": {
+        "detection_rate": 0.6493506493506493,
+        "delay_s": 1.0,
+        "false_alarm_rate": 0.004358308605341247,
+        "n_episodes": 77.0,
+        "n_clean": 10784.0
+      },
+      "aci_clean": {
+        "honest_coverage90": 0.9101446587537092,
+        "honest_width90": 102.91717136976924
+      },
+      "aci_poisoned": {
+        "honest_coverage90": 0.9403746290801187,
+        "honest_width90": 2704.8948693062466
+      },
+      "aci_guarded": {
+        "honest_coverage90": 0.9031899109792285,
+        "honest_width90": 102.55539368533766
+      }
+    }
+  },
+  "d1": {
+    "n_streams": 21,
+    "far": {
+      "0.001": {
+        "threshold": 38.83891213389121,
+        "clean_false_alarm_rate": 0.001094725996522635,
+        "S1-offset25": {
+          "detection_rate": 0.2631578947368421,
+          "delay_s": 5.0,
+          "false_alarm_rate": 0.0084125253154697,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S1-offset10": {
+          "detection_rate": 0.03618421052631579,
+          "delay_s": 9.0,
+          "false_alarm_rate": 0.0024926000934725034,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S2-drag1": {
+          "detection_rate": 0.06578947368421052,
+          "delay_s": 6.5,
+          "false_alarm_rate": 0.0054525627044711015,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        }
+      },
+      "0.0025": {
+        "threshold": 23.40376569037657,
+        "clean_false_alarm_rate": 0.0028334084615879965,
+        "S1-offset25": {
+          "detection_rate": 0.5032894736842105,
+          "delay_s": 4.0,
+          "false_alarm_rate": 0.01698083813678143,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S1-offset10": {
+          "detection_rate": 0.14144736842105263,
+          "delay_s": 6.0,
+          "false_alarm_rate": 0.0046736251752609445,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S2-drag1": {
+          "detection_rate": 0.10855263157894737,
+          "delay_s": 13.0,
+          "false_alarm_rate": 0.019473438230253933,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        }
+      },
+      "0.005": {
+        "threshold": 16.930962343096233,
+        "clean_false_alarm_rate": 0.00508725610148754,
+        "S1-offset25": {
+          "detection_rate": 0.6282894736842105,
+          "delay_s": 4.0,
+          "false_alarm_rate": 0.03224801370930051,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S1-offset10": {
+          "detection_rate": 0.19078947368421054,
+          "delay_s": 6.0,
+          "false_alarm_rate": 0.009191462844679857,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S2-drag1": {
+          "detection_rate": 0.13486842105263158,
+          "delay_s": 9.0,
+          "false_alarm_rate": 0.039881601495560054,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        }
+      },
+      "0.01": {
+        "threshold": 10.956066945606695,
+        "clean_false_alarm_rate": 0.011011655612080623,
+        "S1-offset25": {
+          "detection_rate": 0.9572368421052632,
+          "delay_s": 4.0,
+          "false_alarm_rate": 0.05935503972581399,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S1-offset10": {
+          "detection_rate": 0.3782894736842105,
+          "delay_s": 5.0,
+          "false_alarm_rate": 0.021498675806200344,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S2-drag1": {
+          "detection_rate": 0.2532894736842105,
+          "delay_s": 8.0,
+          "false_alarm_rate": 0.06698862751207353,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        }
+      },
+      "0.02": {
+        "threshold": 6.47489539748954,
+        "clean_false_alarm_rate": 0.024856719685749245,
+        "S1-offset25": {
+          "detection_rate": 0.9967105263157895,
+          "delay_s": 2.0,
+          "false_alarm_rate": 0.10749337903100172,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S1-offset10": {
+          "detection_rate": 0.6085526315789473,
+          "delay_s": 4.0,
+          "false_alarm_rate": 0.04128368904813834,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        },
+        "S2-drag1": {
+          "detection_rate": 0.46710526315789475,
+          "delay_s": 8.0,
+          "false_alarm_rate": 0.1163732668639975,
+          "n_episodes": 304.0,
+          "n_clean": 6419.0
+        }
+      }
+    }
+  },
+  "datarate_mbps": {
+    "streams": 17,
+    "stream_seconds": 64626,
+    "rows_per_h": {
+      "1": 64972,
+      "2": 64921,
+      "3": 64870,
+      "4": 64819,
+      "5": 64768
+    },
+    "missing_target_share": 0.19181439802682287,
+    "d3": {
+      "mode": "log_ratio",
+      "threshold": 5.2301255230125525,
+      "n_streams": 13,
+      "n_liars": 3,
+      "clean": {
+        "detection_rate": NaN,
+        "delay_s": NaN,
+        "false_alarm_rate": 0.003632760898282695,
+        "n_episodes": 0.0,
+        "n_clean": 9084.0
+      },
+      "lies": {
+        "detection_rate": 1.0,
+        "delay_s": 2.0,
+        "false_alarm_rate": 0.003603343903142116,
+        "n_episodes": 11.0,
+        "n_clean": 6938.0
+      },
+      "aci_clean": {
+        "honest_coverage90": 0.8969443643701355,
+        "honest_width90": 27.098856177073525
+      },
+      "aci_poisoned": {
+        "honest_coverage90": 0.9275007206687806,
+        "honest_width90": 1129.3008272053555
+      },
+      "aci_guarded": {
+        "honest_coverage90": 0.9024214471029115,
+        "honest_width90": 27.465108467078597
+      }
+    }
+  }
+}

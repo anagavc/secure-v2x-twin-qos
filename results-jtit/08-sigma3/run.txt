@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/08-sigma3/e2/20261202-031334_0/
+status: 0
+wall_s: 1156
+args: --experiment e2 --data <work>/runs-scenario-a/datasets-jtit/sigma3/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/sigma3/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/sigma3/scenA-seed7.parquet

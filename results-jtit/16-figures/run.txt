@@ -1,0 +1,3 @@
+E2 tables/figure: fig_e2_twin_vs_oracle.py --run 0=runs-v3/sigma0/e2/20261029-163940_0-rescored --run 1=<work>/runs-jtit/03-e2-sigma1/e2/20261130-191432_0/
+E5: fig_e5_shift.py --run <work>/runs-jtit/04-e5-sigma1/e5/20261130-204819_0/ (e5_twin_gain_sigma1.tex is a copy of e5_twin_gain.tex)
+fig_twin_gain.py --run <03-e2-sigma1 run>

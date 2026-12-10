@@ -1,0 +1,44 @@
+# Refits with different model seeds (reviewer comment 11): run with --seed 1, 2, 3, 4 on the
+# E2 sigma_p = 0 data; seed 0 is the E2 run. The data and splits do not depend on the seed.
+experiment: e2-refit
+data:
+  paths: []
+targets:
+- pdr
+- delay_ms
+- lat95_ms
+horizons:
+- 1
+- 2
+- 3
+- 4
+- 5
+mask_no_path: true
+val_fraction: 0.2
+taus: null
+calibration:
+- none
+- split_cqr
+- aci
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+- id: B2
+  kind: lgbm_quantile
+- id: M1
+  kind: lgbm_quantile
+  use_twin: true
+- id: M2
+  kind: mlp_quantile
+  use_twin: true
+- id: B2-2P
+  kind: two_part_lgbm
+  targets:
+  - pdr
+- id: M1-2P
+  kind: two_part_lgbm
+  use_twin: true
+  targets:
+  - pdr

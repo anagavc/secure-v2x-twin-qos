@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/17-highload/e5-shift/e5/20261203-203913_0/
+status: 0
+subset: shift
+data: <work>/runs-scenario-a/datasets-jtit/highload/shift-test/scenA-highload-seed1.parquet <work>/runs-scenario-a/datasets-jtit/highload/shift-test/scenA-highload-seed4.parquet <work>/runs-scenario-a/datasets-jtit/highload/shift-test/scenA-highload-seed7.parquet

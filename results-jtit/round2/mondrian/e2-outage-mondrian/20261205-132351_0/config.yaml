@@ -1,0 +1,59 @@
+experiment: e2-outage-mondrian
+data:
+  paths:
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed1.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed10.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed2.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed3.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed4.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed5.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed6.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed7.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed8.parquet
+  - <work>/runs-jtit/round2/inputs/e2s0/scenA-seed9.parquet
+targets:
+- pdr
+- delay_ms
+- lat95_ms
+horizons:
+- 1
+- 2
+- 3
+- 4
+- 5
+mask_no_path: false
+val_fraction: 0.2
+taus: null
+calibration:
+- none
+- split_cqr
+- aci
+- mondrian_cqr
+- mondrian_aci
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+- id: B2
+  kind: lgbm_quantile
+- id: M1
+  kind: lgbm_quantile
+  use_twin: true
+- id: M2
+  kind: mlp_quantile
+  use_twin: true
+- id: B2-2P
+  kind: two_part_lgbm
+  targets:
+  - pdr
+- id: M1-2P
+  kind: two_part_lgbm
+  use_twin: true
+  targets:
+  - pdr
+regimes: true
+deadlines_ms:
+- 50
+- 100
+seed: 0

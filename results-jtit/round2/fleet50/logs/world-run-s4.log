@@ -1,0 +1,11 @@
+run_scenario_a.sh seed=4 cars=50 simTime=600.1 batch=1 enb=default extra=--groupCounts=10,20,5,5,5,5 --rbStats=1
+done: ns3.log
+ns3.time
+run.log
+scenA-seed4-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv
+scenA-seed4-rbstats.csv
+scenA-seed4-scene_render.png
+scenA-seed4-sionna_log.csv
+sionna_server.log
+sionna_server.time
+timing.txt

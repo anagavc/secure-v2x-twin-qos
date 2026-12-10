@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Security-aware, calibrated QoS forecasting with a V2X network digital twin: code and results"
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+authors:
+  - family-names: Anaga
+    given-names: Victor
+    affiliation: University of Uyo
+    orcid: "https://orcid.org/0009-0006-0523-4828"
+  - family-names: Stephen
+    given-names: Bliss U.
+    affiliation: University of Uyo
+    orcid: "https://orcid.org/0000-0002-2535-4492"
+preferred-citation:
+  type: article
+  title: "Security-Aware, Calibrated Packet-Level QoS Forecasting in a V2X Network Digital Twin"
+  authors:
+    - family-names: Anaga
+      given-names: Victor
+    - family-names: Stephen
+      given-names: Bliss U.
+  journal: "Journal of Telecommunications and Information Technology"
+  year: 2026
+  notes: "Submitted"

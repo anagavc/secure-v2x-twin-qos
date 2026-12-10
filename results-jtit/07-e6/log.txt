@@ -1,0 +1,26 @@
+2026-12-01 05:29:17,732 INFO detector thresholds: D1 60.00, D2 60.00
+2026-12-01 05:29:17,835 INFO clean detection: {'D1': {'detection_rate': nan, 'delay_s': nan, 'false_alarm_rate': 0.05321573679516401, 'n_episodes': 0.0, 'n_clean': 10091.0}, 'D2': {'detection_rate': nan, 'delay_s': nan, 'false_alarm_rate': 0.21692597363987712, 'n_episodes': 0.0, 'n_clean': 10091.0}, 'D1+D2': {'detection_rate': nan, 'delay_s': nan, 'false_alarm_rate': 0.24933108710732335, 'n_episodes': 0.0, 'n_clean': 10091.0}}
+2026-12-01 05:29:17,952 INFO S1-offset25 detection: {'D1': {'detection_rate': 0.9583333333333334, 'delay_s': 0.0, 'false_alarm_rate': 0.06314276235762468, 'n_episodes': 48.0, 'n_clean': 9043.0}, 'D2': {'detection_rate': 1.0, 'delay_s': 1.0, 'false_alarm_rate': 0.22813225699436027, 'n_episodes': 48.0, 'n_clean': 9043.0}, 'D1+D2': {'detection_rate': 1.0, 'delay_s': 0.0, 'false_alarm_rate': 0.2630764126949021, 'n_episodes': 48.0, 'n_clean': 9043.0}}
+2026-12-01 05:29:18,021 INFO S1-offset10 detection: {'D1': {'detection_rate': 0.7291666666666666, 'delay_s': 2.0, 'false_alarm_rate': 0.05661837885657415, 'n_episodes': 48.0, 'n_clean': 9043.0}, 'D2': {'detection_rate': 1.0, 'delay_s': 1.0, 'false_alarm_rate': 0.22525710494304987, 'n_episodes': 48.0, 'n_clean': 9043.0}, 'D1+D2': {'detection_rate': 1.0, 'delay_s': 1.0, 'false_alarm_rate': 0.258984850160345, 'n_episodes': 48.0, 'n_clean': 9043.0}}
+2026-12-01 05:29:18,081 INFO S2-drag1 detection: {'D1': {'detection_rate': 0.5, 'delay_s': 5.0, 'false_alarm_rate': 0.06325334512882892, 'n_episodes': 48.0, 'n_clean': 9043.0}, 'D2': {'detection_rate': 1.0, 'delay_s': 1.0, 'false_alarm_rate': 0.22857458807917727, 'n_episodes': 48.0, 'n_clean': 9043.0}, 'D1+D2': {'detection_rate': 1.0, 'delay_s': 1.0, 'false_alarm_rate': 0.2637399093221276, 'n_episodes': 48.0, 'n_clean': 9043.0}}
+2026-12-01 05:31:18,811 INFO pdr h=1 M1 done
+2026-12-01 05:33:48,475 INFO pdr h=1 M1-2P done
+2026-12-01 05:35:48,638 INFO pdr h=2 M1 done
+2026-12-01 06:54:31,635 INFO pdr h=2 M1-2P done
+2026-12-01 07:55:13,244 INFO pdr h=3 M1 done
+2026-12-01 09:57:41,635 INFO pdr h=3 M1-2P done
+2026-12-01 10:12:11,922 INFO pdr h=4 M1 done
+2026-12-01 10:14:32,870 INFO pdr h=4 M1-2P done
+2026-12-01 10:16:36,675 INFO pdr h=5 M1 done
+2026-12-01 10:18:50,512 INFO pdr h=5 M1-2P done
+2026-12-01 10:22:46,974 INFO delay_ms h=1 M1 done
+2026-12-01 10:26:20,470 INFO delay_ms h=2 M1 done
+2026-12-01 10:29:53,264 INFO delay_ms h=3 M1 done
+2026-12-01 10:33:20,552 INFO delay_ms h=4 M1 done
+2026-12-01 10:36:50,231 INFO delay_ms h=5 M1 done
+2026-12-01 10:40:29,325 INFO lat95_ms h=1 M1 done
+2026-12-01 10:43:50,994 INFO lat95_ms h=2 M1 done
+2026-12-01 10:47:03,194 INFO lat95_ms h=3 M1 done
+2026-12-01 10:50:15,463 INFO lat95_ms h=4 M1 done
+2026-12-01 10:53:34,144 INFO lat95_ms h=5 M1 done
+2026-12-01 10:53:34,177 INFO wrote <work>/runs-jtit/07-e6/e6/20261201-052906_0

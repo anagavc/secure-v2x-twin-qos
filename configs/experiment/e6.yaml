@@ -1,0 +1,36 @@
+# E6: the twin under attack (security extension, JTIT revision).
+# Models are trained and calibrated on clean data (the E2 sigma_p = 0 horizon datasets with the
+# clean NIS side files attached, see scripts/sweeps/README.md) and tested on the test block:
+#   python -m qostwin.run --experiment e6 --seed 0 --data <clean>/*.parquet \
+#       --attack S1-offset25 <s1>/*.parquet --attack S2-drag1 <s2>/*.parquet
+# Each pair is one twin model and its fallback without twin features (the trust gate).
+experiment: e6
+data:
+  paths: []
+attacks: {}
+targets: [pdr, delay_ms, lat95_ms]
+horizons: [1, 2, 3, 4, 5]
+val_fraction: 0.2
+taus: null
+calibration: [none, split_cqr, aci]
+aci_gamma: 0.005
+gate_hold_s: 10
+detectors:
+  false_alarm_rate: 0.005  # per detector and car-second, on the clean calibration block
+  d1_drift: 1.5
+  d2_drift: 1.0
+  d3_drift: 0.5
+s3:
+  n_cars: 2
+  modes: [optimistic, pessimistic]
+s4:
+  n_cars: 2
+  delta_db: [3.0, 6.0]
+models:
+  - id: M1
+    twin: {kind: lgbm_quantile, use_twin: true}
+    fallback: {kind: lgbm_quantile}
+  - id: M1-2P
+    targets: [pdr]
+    twin: {kind: two_part_lgbm, use_twin: true}
+    fallback: {kind: two_part_lgbm}

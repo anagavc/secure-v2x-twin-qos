@@ -1,0 +1,63 @@
+# E2: the twin at forecast positions (docs/PRD.md section 9).
+# The horizon datasets carry both the oracle features (ray tracing at the true positions, as in
+# E1) and the twin features (ray tracing at the Kalman-forecast positions, from
+# scripts/data/twin_raytrace.py and attach_twin.py). One run per trajectory-noise level sigma_p:
+#   python -m qostwin.run --experiment e2 --seed 0 --data datasets-v2/twin/sigma0/*.parquet
+# Every model with use_twin: true sees the twin features only; the "o" models (M1o, M1-2Po) see
+# the oracle features and give the upper bound of E1 on the same rows.
+experiment: e2
+data:
+  paths: []
+targets: [pdr, delay_ms, lat95_ms]
+horizons: [1, 2, 3, 4, 5]
+mask_no_path: true
+val_fraction: 0.2
+taus: null
+calibration: [none, split_cqr, aci, parts]
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+  - id: B1
+    kind: persistence
+  - id: B2
+    kind: lgbm_quantile
+  - id: M1o
+    kind: lgbm_quantile
+    use_oracle: true
+  - id: M1
+    kind: lgbm_quantile
+    use_twin: true
+  - id: M2
+    kind: mlp_quantile
+    use_twin: true
+  - id: M4
+    kind: mdn_ensemble
+    use_twin: true
+    params:
+      n_members: 5
+      n_components: 3
+  - id: B3
+    kind: twin_point
+    use_twin: true
+    targets: [pdr]
+    params:
+      gain_column: twin_rt_best_gain_db
+  - id: B5
+    kind: gp_channel
+    use_twin: true
+    targets: [pdr]
+    params:
+      rt_prefix: twin_
+  - id: B2-2P
+    kind: two_part_lgbm
+    targets: [pdr]
+  - id: M1-2Po
+    kind: two_part_lgbm
+    use_oracle: true
+    targets: [pdr]
+  - id: M1-2P
+    kind: two_part_lgbm
+    use_twin: true
+    targets: [pdr]

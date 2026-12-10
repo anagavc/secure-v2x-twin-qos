@@ -1,0 +1,22 @@
+                         runs_better  n_runs       min    median       max
+target   pair                                                             
+delay_ms M1 vs B2                  3       3 -5.430465 -4.939594 -4.139570
+         M2 vs B2                  2       3 -3.139403 -0.231758  0.077759
+lat95_ms M1 vs B2                  3       3 -2.930374 -2.826232 -2.390738
+         M2 vs B2                  3       3 -7.164918 -6.779682 -2.269457
+pdr      M1 vs B2                  3       3 -5.173918 -5.077742 -4.924944
+         M1-2P vs B2-2P            3       3 -5.802625 -4.258846 -4.021352
+         M2 vs B2                  3       3 -5.473888 -5.364358 -3.059444
+subset shift: 35 comparisons; significant at 5%: raw 22, Holm 20, BH 22
+lowest conditional coverage (n >= 200):
+  target model calibration    by        group  coverage     n
+lat95_ms    M4   split_cqr     h            1  0.607604  2709
+delay_ms    B1   split_cqr  path long/no path  0.609244  1666
+lat95_ms    M4   split_cqr speed      30 km/h  0.622590  7623
+lat95_ms    B1   split_cqr  path long/no path  0.623049  1666
+lat95_ms    M4   split_cqr  path   short path  0.626388 11346
+lat95_ms    M4   split_cqr     h            2  0.628819  2651
+lat95_ms    M4   split_cqr  load          mid  0.650464  5493
+lat95_ms    M4   split_cqr  load          low  0.654391  2824
+lat95_ms    M4   split_cqr  load         high  0.661342  4695
+lat95_ms    M4   split_cqr     h            3  0.670262  2596

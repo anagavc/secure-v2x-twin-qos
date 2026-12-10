@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/09-err-ar1-1m/e2/20261202-041910_0/
+status: 0
+wall_s: 1165
+args: --experiment e2 --data <work>/runs-scenario-a/datasets-jtit/err-ar1-1m/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/err-ar1-1m/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/err-ar1-1m/scenA-seed7.parquet

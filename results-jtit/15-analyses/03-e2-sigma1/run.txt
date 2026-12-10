@@ -1,0 +1,3 @@
+run: <work>/runs-jtit/03-e2-sigma1/e2/20261130-191432_0/
+status: 0
+data: <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed2.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed3.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed5.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed6.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed7.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed8.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed9.parquet <work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed10.parquet 

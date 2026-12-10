@@ -1,0 +1,33 @@
+# fleet50 vs 10 cars (seeds 1, 4, 7)
+
+## Network (full 600 s; 10 cars = seed{1,4,7}-normal-rbstats, same settings + rbStats)
+run            cars   PDR    delay mean  delay p95-of-p95  RB mean/p95 per cell
+10 cars  seed1-normal-rbstats  10 0.725    23.8 ms     202 ms   c1 0.35/0.60 c2 0.34/0.59 c3 0.18/0.40
+10 cars  seed4-normal-rbstats  10 0.713    22.8 ms     198 ms   c1 0.33/0.60 c2 0.44/0.70 c3 0.11/0.30
+10 cars  seed7-normal-rbstats  10 0.708    24.0 ms     200 ms   c1 0.38/0.70 c2 0.29/0.54 c3 0.18/0.40
+50 cars  seed1                 50 0.693    37.9 ms     711 ms   c1 0.99/1.00 c2 0.99/1.00 c3 0.73/1.00
+50 cars  seed4                 50 0.701    37.3 ms     593 ms   c1 0.99/1.00 c2 1.00/1.00 c3 0.64/1.00
+50 cars  seed7                 50 0.693    37.9 ms     598 ms   c1 0.99/1.00 c2 0.99/1.00 c3 0.71/1.00
+
+## E2 (e2-outage-mondrian, sigma 0): twin CRPS change vs baseline (%, mean over h=1..5; negative = twin better)
+## and 90% coverage of M1 with ACI / Mondrian-ACI; regimes are regime_*@main (calibrated on the whole stream,
+## scored per regime). 10 cars = round-2 mondrian block (10 seeds) unless a seed-matched fleet10-s147 run exists
+-- 10 cars (20261210-184247_0)
+regime            n(pdr h1)  M1/pdr  M1/delay  M1/lat95  M1-2P/pdr | ACI cov pdr/delay/lat95 | Mondrian-ACI cov pdr/delay/lat95
+main                  3099     -1.7     -2.9     -2.3     -6.3   | 0.939/0.900/0.919  | 0.940/0.903/0.927
+regime_normal@main     2392     -4.0     +0.3     -0.3    -10.4   | 1.000/0.928/0.942  | 1.000/0.930/0.949
+regime_degraded@main      253     +0.4     -5.7     -4.8     +0.5   | 0.967/0.734/0.743  | 0.967/0.745/0.763
+regime_outage@main      454     -1.4     -4.0     -6.0     -6.7   | 0.605/0.655/0.822  | 0.611/0.657/0.824
+-- 50 cars (20261210-174439_0)
+regime            n(pdr h1)  M1/pdr  M1/delay  M1/lat95  M1-2P/pdr | ACI cov pdr/delay/lat95 | Mondrian-ACI cov pdr/delay/lat95
+main                 15374     -3.1     -2.4     -2.1     -4.4   | 0.953/0.901/0.901  | 0.954/0.902/0.902
+regime_normal@main    11311     -3.2     +0.2     -1.8     -6.6   | 0.991/0.916/0.908  | 0.990/0.916/0.909
+regime_degraded@main     1385     -2.2     -4.6     -2.7     -1.1   | 0.992/0.796/0.844  | 0.992/0.797/0.842
+regime_outage@main     2678     -3.3     +1.1     +0.7     -4.4   | 0.774/0.790/0.946  | 0.782/0.788/0.946
+
+## Gate (e6r2, D1+D2@0.005; CRPS % = mean over pdr/delay/lat95 x h, pair M1). 10 cars = fleet10-s147 (seeds 1, 4, 7) if present, else gate-v2 (10 seeds)
+run      scenario      eps  det(D1+D2)  det(net)  delay_s  FA     twin_vs_fb%  gated_vs_fb%  esc_vs_fb%  honest%  clean FA  clean cost%
+10 cars  S1-offset25    16  0.875      0.875      5.0   0.0080      +9.9         +6.5         +2.0    +0.14   0.0058    +0.16
+10 cars  S2-drag1       16  0.812      0.812     11.0   0.0087      +4.1         +2.8         +2.6    +0.14   0.0058    +0.16
+50 cars  S1-offset25    17  0.706      0.706      3.0   0.0085      +5.0         +2.0         +1.6    +0.16   0.0083    +0.16
+50 cars  S2-drag1       17  0.647      0.647      8.0   0.0086      +6.3         +5.7         +5.2    +0.16   0.0083    +0.16

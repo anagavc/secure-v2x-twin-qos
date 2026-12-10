@@ -1,0 +1,21 @@
+\begin{tabular}{llrrrrr}
+\toprule
+Target & Features & $h=1$ & $h=2$ & $h=3$ & $h=4$ & $h=5$ \\
+\midrule
+PDR, two-part & oracle & \textbf{-10.7} & \textbf{-11.9} & \textbf{-11.9} & \textbf{-13.1} & \textbf{-13.1} \\
+ & twin, $\sigma_p = 0$~m & \textbf{-8.2} & \textbf{-6.7} & \textbf{-5.5} & \textbf{-4.1} & \textbf{-3.9} \\
+ & twin, $\sigma_p = 1$~m & -0.7 & +0.6 & +1.2$^{*}$ & +1.3$^{*}$ & +0.9 \\
+\addlinespace
+PDR, LightGBM & oracle & \textbf{-5.5} & \textbf{-5.9} & \textbf{-4.9} & \textbf{-3.3} & \textbf{-1.2} \\
+ & twin, $\sigma_p = 0$~m & \textbf{-2.9} & \textbf{-1.5} & \textbf{-3.8} & \textbf{-1.8} & \textbf{-1.2} \\
+ & twin, $\sigma_p = 1$~m & -0.7 & +1.7$^{*}$ & -0.1 & +0.7$^{*}$ & +0.3 \\
+\addlinespace
+Mean delay (ms) & oracle & \textbf{-6.9} & \textbf{-5.4} & \textbf{-7.2} & \textbf{-8.9} & \textbf{-10.5} \\
+ & twin, $\sigma_p = 0$~m & \textbf{-6.1} & \textbf{-3.7} & \textbf{-2.8} & \textbf{-2.4} & \textbf{-2.2} \\
+ & twin, $\sigma_p = 1$~m & \textbf{-2.5} & -0.4 & -0.2 & +0.6 & +0.5 \\
+\addlinespace
+95th-pct. latency (ms) & oracle & \textbf{-6.8} & \textbf{-4.0} & \textbf{-6.0} & \textbf{-6.0} & \textbf{-8.7} \\
+ & twin, $\sigma_p = 0$~m & \textbf{-4.3} & \textbf{-2.1} & \textbf{-5.8} & \textbf{-1.4} & \textbf{-2.1} \\
+ & twin, $\sigma_p = 1$~m & -1.7 & +0.5 & +0.7 & +1.5$^{*}$ & +1.7$^{*}$ \\
+\bottomrule
+\end{tabular}

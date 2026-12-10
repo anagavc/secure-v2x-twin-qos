@@ -1,0 +1,128 @@
+[
+  {
+    "run": "<work>/runs-scenario-a/highload-pilot/rate0-rb",
+    "car_seconds": 466,
+    "mean_pdr": 0.7999002285268378,
+    "share_pdr_1": 0.7017167381974249,
+    "mean_delay_ms": 24.539197962319847,
+    "mean_sinr_db": 9.02852560085837,
+    "mean_lat95_ms": 66.47432762836185,
+    "rb_util_mean": 0.27875706214689266,
+    "rb_util_background_mean": 0.0,
+    "rb_util_per_cell": {
+      "1": 0.3206,
+      "2": 0.3482,
+      "3": 0.1675
+    },
+    "rb_util_p95_cell_seconds": 0.5845999999999998,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/highload-pilot/rate1",
+    "car_seconds": 466,
+    "mean_pdr": 0.8020032328186836,
+    "share_pdr_1": 0.6738197424892703,
+    "mean_delay_ms": 28.982220601389574,
+    "mean_sinr_db": 6.39066067360515,
+    "mean_lat95_ms": 72.45823389021479,
+    "rb_util_mean": 0.4485367231638418,
+    "rb_util_background_mean": 0.17175706214689265,
+    "rb_util_per_cell": {
+      "1": 0.494,
+      "2": 0.5116,
+      "3": 0.3399
+    },
+    "rb_util_p95_cell_seconds": 0.6848,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/highload-pilot/rate2",
+    "car_seconds": 466,
+    "mean_pdr": 0.7956727607156792,
+    "share_pdr_1": 0.6824034334763949,
+    "mean_delay_ms": 31.241812020179623,
+    "mean_sinr_db": 5.642382190987124,
+    "mean_lat95_ms": 76.4220623501199,
+    "rb_util_mean": 0.5836440677966103,
+    "rb_util_background_mean": 0.3076384180790961,
+    "rb_util_per_cell": {
+      "1": 0.6231,
+      "2": 0.6298,
+      "3": 0.498
+    },
+    "rb_util_p95_cell_seconds": 0.7934,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/highload-pilot/rate5",
+    "car_seconds": 466,
+    "mean_pdr": 0.7889131040633187,
+    "share_pdr_1": 0.6695278969957081,
+    "mean_delay_ms": 40.02141624639643,
+    "mean_sinr_db": 2.8930466673819746,
+    "mean_lat95_ms": 87.80815347721823,
+    "rb_util_mean": 0.7592655367231638,
+    "rb_util_background_mean": 0.5044632768361582,
+    "rb_util_per_cell": {
+      "1": 0.7724,
+      "2": 0.7826,
+      "3": 0.7228
+    },
+    "rb_util_p95_cell_seconds": 0.8926,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/highload-pilot/rate10",
+    "car_seconds": 466,
+    "mean_pdr": 0.8077757650075246,
+    "share_pdr_1": 0.7553648068669528,
+    "mean_delay_ms": 22.10052640660264,
+    "mean_sinr_db": 0.3034264412017174,
+    "mean_lat95_ms": 98.55102040816324,
+    "rb_util_mean": 0.9999717514124294,
+    "rb_util_background_mean": 0.7795819209039548,
+    "rb_util_per_cell": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "rb_util_p95_cell_seconds": 1.0,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/highload-pilot/rate20",
+    "car_seconds": 466,
+    "mean_pdr": 0.8077757650075246,
+    "share_pdr_1": 0.7553648068669528,
+    "mean_delay_ms": 22.10052640660264,
+    "mean_sinr_db": 0.2861871708154511,
+    "mean_lat95_ms": 98.55102040816324,
+    "rb_util_mean": 0.9999717514124294,
+    "rb_util_background_mean": 0.7795819209039548,
+    "rb_util_per_cell": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "rb_util_p95_cell_seconds": 1.0,
+    "unmatched_tb_share": 0.0
+  },
+  {
+    "run": "<work>/runs-scenario-a/highload-pilot/rate30",
+    "car_seconds": 466,
+    "mean_pdr": 0.8077757650075246,
+    "share_pdr_1": 0.7553648068669528,
+    "mean_delay_ms": 22.10052640660264,
+    "mean_sinr_db": 0.28618139828326217,
+    "mean_lat95_ms": 98.55102040816324,
+    "rb_util_mean": 0.9999717514124294,
+    "rb_util_background_mean": 0.7795819209039548,
+    "rb_util_per_cell": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "rb_util_p95_cell_seconds": 1.0,
+    "unmatched_tb_share": 0.0
+  }
+]

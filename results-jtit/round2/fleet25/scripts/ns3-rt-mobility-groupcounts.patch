@@ -1,0 +1,61 @@
+From 50db541f9afbcd0c1b79f0c96822756d158218ac Mon Sep 17 00:00:00 2001
+From: Anaga Victor <anagavc@gmail.com>
+Date: Wed, 9 Dec 2026 17:47:10 +0100
+Subject: [PATCH] pilot: --groupCounts to set the vehicles per speed group
+
+Six numbers uw,ue,mw,me,lw,le (30, 30, 54, 54, 72, 72 km/h) that must sum to --numCars.
+Empty (default) keeps the fixed shares, so 10 cars still split 2,4,1,1,1,1. With 25 and 50
+cars the shares truncate to 15/6/4 and 26/14/10; --groupCounts=5,10,3,2,3,2 and
+10,20,5,5,5,5 keep the 10-car mix 6:2:2. The group sizes are printed at start-up.
+
+---
+ src/sionna/examples/pilot-sionna-example.cc | 19 +++++++++++++++++++
+ 1 file changed, 19 insertions(+)
+
+diff --git a/src/sionna/examples/pilot-sionna-example.cc b/src/sionna/examples/pilot-sionna-example.cc
+index 391580869..594f1cebd 100644
+--- a/src/sionna/examples/pilot-sionna-example.cc
++++ b/src/sionna/examples/pilot-sionna-example.cc
+@@ -449,6 +449,7 @@ int main(int argc, char* argv[])
+     double simTime = 600.1; // Your Simulator::Stop time
+     double interval = 1.0; // Sampling time measurements in seconds
+     uint32_t numCars = 15;
++    std::string groupCountsStr = ""; // "uw,ue,mw,me,lw,le"; empty = shares 0.2/rest/0.15/0.15/0.1/0.1
+     int ueSamplingTime = 100; // ms
+     double ueVelocity = 60.0; // kmh
+     int RBs = 100; // 100 RBs = 20 MHz
+@@ -492,6 +493,10 @@ int main(int argc, char* argv[])
+     cmd.AddValue("sionna", "Use Sionna RT for path gain", sionna);
+     cmd.AddValue("hour", "Hour of day (0-23) selecting the traffic load", hour);
+     cmd.AddValue("numCars", "Number of vehicles", numCars);
++    cmd.AddValue("groupCounts",
++                 "Vehicles per group uw,ue,mw,me,lw,le (30,30,54,54,72,72 km/h); must sum to numCars. "
++                 "Default: fixed shares of numCars",
++                 groupCountsStr);
+     cmd.AddValue("simTime", "Simulation stop time (s)", simTime);
+     cmd.AddValue("interval", "FlowMonitor sampling interval (s)", interval);
+     cmd.AddValue("txPower", "eNB TX power (dBm)", txPower);
+@@ -584,6 +589,20 @@ int main(int argc, char* argv[])
+     uint32_t meNumCars = numCars*0.15;
+     uint32_t uwNumCars = numCars*0.2;
+     uint32_t ueNumCars = numCars - (lwNumCars+leNumCars+mwNumCars+meNumCars+uwNumCars);
++    if (!groupCountsStr.empty())
++    {
++        std::vector<uint32_t> g;
++        std::stringstream ss(groupCountsStr);
++        std::string tok;
++        while (std::getline(ss, tok, ','))
++            g.push_back(static_cast<uint32_t>(std::stoul(tok)));
++        NS_ABORT_MSG_IF(g.size() != 6 || g[0] + g[1] + g[2] + g[3] + g[4] + g[5] != numCars,
++                        "--groupCounts needs 6 counts that sum to --numCars");
++        uwNumCars = g[0]; ueNumCars = g[1]; mwNumCars = g[2];
++        meNumCars = g[3]; lwNumCars = g[4]; leNumCars = g[5];
++    }
++    std::cout << "groups uw,ue,mw,me,lw,le: " << uwNumCars << "," << ueNumCars << "," << mwNumCars << ","
++              << meNumCars << "," << lwNumCars << "," << leNumCars << std::endl;
+ 
+     std::vector<std::vector<Point3D>> sampled_coords;
+     std::vector<double> sampled_times;
+-- 
+2.54.0 (Apple Git-157)
+

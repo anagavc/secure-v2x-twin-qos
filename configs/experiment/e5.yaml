@@ -1,0 +1,65 @@
+# E5: generalisation to a held-out scenario (docs/PRD.md section 9).
+# Models are trained and calibrated on Scenario A (the E2 horizon datasets, with oracle and twin
+# features) and scored twice: on Scenario A's own test block (subset "main", before the shift)
+# and on every row of the held-out runs (subset "shift"), here Scenario A with the three
+# base stations moved to new sites (seeds 101-105). ACI adapts online on the held-out runs,
+# using each outcome only once it is revealed. One run per trajectory-noise level sigma_p:
+#   python -m qostwin.run --experiment e5 --seed 0 --data datasets-v2/twin/sigma0/*.parquet \
+#       --test-data datasets-v2/newsites/twin/sigma0/*.parquet
+experiment: e5
+data:
+  paths: []
+  test_paths: []
+targets: [pdr, delay_ms, lat95_ms]
+horizons: [1, 2, 3, 4, 5]
+mask_no_path: true
+val_fraction: 0.2
+taus: null
+calibration: [none, split_cqr, aci, parts]
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+  - id: B1
+    kind: persistence
+  - id: B2
+    kind: lgbm_quantile
+  - id: M1o
+    kind: lgbm_quantile
+    use_oracle: true
+  - id: M1
+    kind: lgbm_quantile
+    use_twin: true
+  - id: M2
+    kind: mlp_quantile
+    use_twin: true
+  - id: M4
+    kind: mdn_ensemble
+    use_twin: true
+    params:
+      n_members: 5
+      n_components: 3
+  - id: B3
+    kind: twin_point
+    use_twin: true
+    targets: [pdr]
+    params:
+      gain_column: twin_rt_best_gain_db
+  - id: B5
+    kind: gp_channel
+    use_twin: true
+    targets: [pdr]
+    params:
+      rt_prefix: twin_
+  - id: B2-2P
+    kind: two_part_lgbm
+    targets: [pdr]
+  - id: M1-2Po
+    kind: two_part_lgbm
+    use_oracle: true
+    targets: [pdr]
+  - id: M1-2P
+    kind: two_part_lgbm
+    use_twin: true
+    targets: [pdr]

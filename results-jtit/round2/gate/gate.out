@@ -1,0 +1,31 @@
+start gate Sat Dec  5 14:07:11 WAT 2026
+2026-12-05 14:07:15,450 detector thresholds: D1 26.39, D2 3.74; false-alarm rate on cal {'D1': 0.0009780907668231612, 'D2': 0.0009780907668231612}
+2026-12-05 14:07:16,453 detector thresholds: D1 15.94, D2 3.24; false-alarm rate on cal {'D1': 0.002347417840375587, 'D2': 0.0019561815336463224}
+2026-12-05 14:07:17,200 detector thresholds: D1 11.45, D2 2.74; false-alarm rate on cal {'D1': 0.004890453834115806, 'D2': 0.0038145539906103286}
+2026-12-05 14:07:17,755 detector thresholds: D1 7.97, D2 2.24; false-alarm rate on cal {'D1': 0.009976525821596244, 'D2': 0.009096244131455399}
+2026-12-05 14:07:18,136 detector thresholds: D1 4.98, D2 1.74; false-alarm rate on cal {'D1': 0.018681533646322378, 'D2': 0.01965962441314554}
+2026-12-05 14:07:18,364 detector thresholds: D1 2.24, D2 1.25; false-alarm rate on cal {'D1': 0.046948356807511735, 'D2': 0.04039514866979656}
+2026-12-05 14:07:20,511 detection: {"thresholds": {"0.001": [26.39121338912134, 3.7364016736401675], "0.0025": [15.935146443514645, 3.2384937238493725], "0.005": [11.45397489539749, 2.7405857740585775], "0.01": [7.968619246861925, 2.2426778242677825], "0.02": [4.981171548117155, 1.7447698744769875], "0.05": [2.2426778242677825, 1.2468619246861925]}, "clean": {"D1@0.001": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.0006936874442572589, "n_episodes": 0.0, "n_clean": 10091.0}, "D2@0.001": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.00089188385690219, "n_episodes": 0.0, "n_clean": 10091.0}, "D1+D2@0.001": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.001585571301159449, "n_episodes": 0.0, "n_clean": 10091.0}, "D1@0.0025": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.0026756515707065704, "n_episodes": 0.0, "n_clean": 10091.0}, "D2@0.0025": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.001585571301159449, "n_episodes": 0.0, "n_clean": 10091.0}, "D1+D2@0.0025": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.004261222871866019, "n_episodes": 0.0, "n_clean": 10091.0}, "D1@0.005": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.004360321078188485, "n_episodes": 0.0, "n_clean": 10091.0}, "D2@0.005": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.004162124665543554, "n_episodes": 0.0, "n_clean": 10091.0}, "D1+D2@0.005": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.008522445743732038, "n_episodes": 0.0, "n_clean": 10091.0}, "D1@0.01": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.010108017044891487, "n_episodes": 0.0, "n_clean": 10091.0}, "D2@0.01": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.009711624219601625, "n_episodes": 0.0, "n_clean": 10091.0}, "D1+D2@0.01": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.019819641264493114, "n_episodes": 0.0, "n_clean": 10091.0}, "D1@0.02": {"detection_rate": NaN, "delay_s": NaN, "
+2026-12-05 14:08:53,770 pdr h=1 M1 done
+2026-12-05 14:10:58,403 pdr h=1 M1-2P done
+2026-12-05 14:12:35,092 pdr h=2 M1 done
+2026-12-05 14:14:27,014 pdr h=2 M1-2P done
+2026-12-05 14:16:03,800 pdr h=3 M1 done
+2026-12-05 14:17:58,388 pdr h=3 M1-2P done
+2026-12-05 14:19:26,437 pdr h=4 M1 done
+2026-12-05 14:21:10,770 pdr h=4 M1-2P done
+2026-12-05 14:22:32,533 pdr h=5 M1 done
+2026-12-05 14:24:11,973 pdr h=5 M1-2P done
+2026-12-05 14:26:48,540 delay_ms h=1 M1 done
+2026-12-05 14:29:20,627 delay_ms h=2 M1 done
+2026-12-05 14:31:45,423 delay_ms h=3 M1 done
+2026-12-05 14:34:13,472 delay_ms h=4 M1 done
+2026-12-05 14:36:43,363 delay_ms h=5 M1 done
+2026-12-05 14:39:26,817 lat95_ms h=1 M1 done
+2026-12-05 14:42:18,814 lat95_ms h=2 M1 done
+2026-12-05 14:45:04,042 lat95_ms h=3 M1 done
+2026-12-05 14:47:35,169 lat95_ms h=4 M1 done
+2026-12-05 14:50:02,330 lat95_ms h=5 M1 done
+2026-12-05 14:50:02,354 wrote <work>/runs-jtit/round2/e6r2/20261205-140713_0
+Run written to <work>/runs-jtit/round2/e6r2/20261205-140713_0
+end gate rc=0 Sat Dec  5 14:50:02 WAT 2026

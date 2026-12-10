@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/17-highload/e2/e2/20261203-195704_0/
+status: 0
+subset: main
+data: <work>/runs-scenario-a/datasets-jtit/highload/scenA-highload-seed1.parquet <work>/runs-scenario-a/datasets-jtit/highload/scenA-highload-seed4.parquet <work>/runs-scenario-a/datasets-jtit/highload/scenA-highload-seed7.parquet

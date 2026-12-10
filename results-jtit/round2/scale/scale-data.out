@@ -1,0 +1,233 @@
+start scale-data Wed Dec  9 11:40:05 WAT 2026
+2 attack episodes on 1 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/log-seed1.parquet
+ray tracing per solve: mean 317 ms, median 313 ms, first 340 ms (includes JIT), total 191.6 s
+25286 rows; 18.7% have twin features
+mean twin ray-tracing time per forecast: 34.9 ms
+2 attack episodes on 1 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/log-seed1.parquet
+ray tracing per solve: mean 324 ms, median 319 ms, first 317 ms (includes JIT), total 195.8 s
+25286 rows; 18.7% have twin features
+mean twin ray-tracing time per forecast: 35.7 ms
+6 attack episodes on 3 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/log-seed1.parquet
+ray tracing per solve: mean 324 ms, median 323 ms, first 303 ms (includes JIT), total 196.3 s
+25286 rows; 18.4% have twin features
+mean twin ray-tracing time per forecast: 35.8 ms
+6 attack episodes on 3 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/log-seed1.parquet
+ray tracing per solve: mean 322 ms, median 323 ms, first 305 ms (includes JIT), total 195.0 s
+25286 rows; 18.1% have twin features
+mean twin ray-tracing time per forecast: 35.6 ms
+10 attack episodes on 5 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/log-seed1.parquet
+ray tracing per solve: mean 331 ms, median 333 ms, first 303 ms (includes JIT), total 200.5 s
+25286 rows; 18.6% have twin features
+mean twin ray-tracing time per forecast: 36.6 ms
+10 attack episodes on 5 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/log-seed1.parquet
+ray tracing per solve: mean 338 ms, median 338 ms, first 292 ms (includes JIT), total 204.5 s
+25286 rows; 18.2% have twin features
+mean twin ray-tracing time per forecast: 37.3 ms
+14 attack episodes on 7 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/log-seed1.parquet
+ray tracing per solve: mean 340 ms, median 341 ms, first 302 ms (includes JIT), total 205.5 s
+25286 rows; 18.3% have twin features
+mean twin ray-tracing time per forecast: 37.5 ms
+14 attack episodes on 7 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/log-seed1.parquet
+ray tracing per solve: mean 338 ms, median 340 ms, first 300 ms (includes JIT), total 204.2 s
+25286 rows; 17.7% have twin features
+mean twin ray-tracing time per forecast: 37.3 ms
+6 attack episodes on 3 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/log-seed1.parquet
+ray tracing per solve: mean 319 ms, median 318 ms, first 303 ms (includes JIT), total 193.1 s
+25286 rows; 18.6% have twin features
+mean twin ray-tracing time per forecast: 35.2 ms
+14 attack episodes on 7 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/log-seed1.parquet
+ray tracing per solve: mean 334 ms, median 334 ms, first 311 ms (includes JIT), total 202.3 s
+25286 rows; 18.1% have twin features
+mean twin ray-tracing time per forecast: 36.9 ms
+4 attack episodes on 2 cars
+wrote 5480 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag025/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag025/q-seed1_attack.parquet
+605 solves, 16440 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag025/log-seed1.parquet
+ray tracing per solve: mean 320 ms, median 321 ms, first 310 ms (includes JIT), total 193.8 s
+25286 rows; 18.9% have twin features
+mean twin ray-tracing time per forecast: 35.3 ms
+2 attack episodes on 1 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/log-seed4.parquet
+ray tracing per solve: mean 306 ms, median 305 ms, first 296 ms (includes JIT), total 185.2 s
+24758 rows; 18.3% have twin features
+mean twin ray-tracing time per forecast: 36.1 ms
+2 attack episodes on 1 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/log-seed4.parquet
+ray tracing per solve: mean 303 ms, median 300 ms, first 298 ms (includes JIT), total 183.1 s
+24758 rows; 18.2% have twin features
+mean twin ray-tracing time per forecast: 35.7 ms
+6 attack episodes on 3 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/log-seed4.parquet
+ray tracing per solve: mean 313 ms, median 314 ms, first 292 ms (includes JIT), total 189.6 s
+24758 rows; 18.1% have twin features
+mean twin ray-tracing time per forecast: 37.0 ms
+6 attack episodes on 3 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/log-seed4.parquet
+ray tracing per solve: mean 312 ms, median 313 ms, first 292 ms (includes JIT), total 188.7 s
+24758 rows; 18.0% have twin features
+mean twin ray-tracing time per forecast: 36.8 ms
+10 attack episodes on 5 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/log-seed4.parquet
+ray tracing per solve: mean 318 ms, median 319 ms, first 302 ms (includes JIT), total 192.7 s
+24758 rows; 17.9% have twin features
+mean twin ray-tracing time per forecast: 37.6 ms
+10 attack episodes on 5 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/log-seed4.parquet
+ray tracing per solve: mean 314 ms, median 312 ms, first 296 ms (includes JIT), total 189.7 s
+24758 rows; 17.6% have twin features
+mean twin ray-tracing time per forecast: 37.0 ms
+14 attack episodes on 7 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/log-seed4.parquet
+ray tracing per solve: mean 323 ms, median 323 ms, first 294 ms (includes JIT), total 195.2 s
+24758 rows; 17.7% have twin features
+mean twin ray-tracing time per forecast: 38.1 ms
+14 attack episodes on 7 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/log-seed4.parquet
+ray tracing per solve: mean 321 ms, median 319 ms, first 298 ms (includes JIT), total 194.1 s
+24758 rows; 17.4% have twin features
+mean twin ray-tracing time per forecast: 37.9 ms
+6 attack episodes on 3 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/log-seed4.parquet
+ray tracing per solve: mean 320 ms, median 311 ms, first 291 ms (includes JIT), total 193.7 s
+24758 rows; 18.2% have twin features
+mean twin ray-tracing time per forecast: 37.7 ms
+14 attack episodes on 7 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/log-seed4.parquet
+ray tracing per solve: mean 378 ms, median 363 ms, first 294 ms (includes JIT), total 228.5 s
+24758 rows; 17.7% have twin features
+mean twin ray-tracing time per forecast: 44.5 ms
+4 attack episodes on 2 cars
+wrote 5135 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag025/q-seed4.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag025/q-seed4_attack.parquet
+605 solves, 15405 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag025/log-seed4.parquet
+ray tracing per solve: mean 396 ms, median 397 ms, first 308 ms (includes JIT), total 239.5 s
+24758 rows; 18.4% have twin features
+mean twin ray-tracing time per forecast: 46.7 ms
+2 attack episodes on 1 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n1/log-seed7.parquet
+ray tracing per solve: mean 552 ms, median 423 ms, first 354 ms (includes JIT), total 334.1 s
+24675 rows; 18.7% have twin features
+mean twin ray-tracing time per forecast: 63.1 ms
+2 attack episodes on 1 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n1/log-seed7.parquet
+ray tracing per solve: mean 418 ms, median 395 ms, first 392 ms (includes JIT), total 252.7 s
+24675 rows; 18.7% have twin features
+mean twin ray-tracing time per forecast: 47.0 ms
+6 attack episodes on 3 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n3/log-seed7.parquet
+ray tracing per solve: mean 435 ms, median 418 ms, first 461 ms (includes JIT), total 263.4 s
+24675 rows; 18.6% have twin features
+mean twin ray-tracing time per forecast: 49.0 ms
+6 attack episodes on 3 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n3/log-seed7.parquet
+ray tracing per solve: mean 417 ms, median 389 ms, first 390 ms (includes JIT), total 252.4 s
+24675 rows; 18.5% have twin features
+mean twin ray-tracing time per forecast: 46.9 ms
+10 attack episodes on 5 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n5/log-seed7.parquet
+ray tracing per solve: mean 448 ms, median 426 ms, first 365 ms (includes JIT), total 271.2 s
+24675 rows; 18.1% have twin features
+mean twin ray-tracing time per forecast: 50.5 ms
+10 attack episodes on 5 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n5/log-seed7.parquet
+ray tracing per solve: mean 403 ms, median 383 ms, first 365 ms (includes JIT), total 243.7 s
+24675 rows; 18.0% have twin features
+mean twin ray-tracing time per forecast: 45.1 ms
+14 attack episodes on 7 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-n7/log-seed7.parquet
+ray tracing per solve: mean 1098 ms, median 495 ms, first 439 ms (includes JIT), total 664.0 s
+24675 rows; 18.3% have twin features
+mean twin ray-tracing time per forecast: 118.9 ms
+14 attack episodes on 7 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S1-offset25-n7/log-seed7.parquet
+ray tracing per solve: mean 431 ms, median 403 ms, first 403 ms (includes JIT), total 261.0 s
+24675 rows; 18.1% have twin features
+mean twin ray-tracing time per forecast: 48.5 ms
+6 attack episodes on 3 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n3/log-seed7.parquet
+ray tracing per solve: mean 389 ms, median 372 ms, first 458 ms (includes JIT), total 235.6 s
+24675 rows; 18.6% have twin features
+mean twin ray-tracing time per forecast: 43.7 ms
+14 attack episodes on 7 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag1-coord-n7/log-seed7.parquet
+ray tracing per solve: mean 464 ms, median 437 ms, first 368 ms (includes JIT), total 280.5 s
+24675 rows; 18.6% have twin features
+mean twin ray-tracing time per forecast: 52.0 ms
+4 attack episodes on 2 cars
+wrote 5380 queries to <work>/runs-scenario-a/datasets-jtit/S2-drag025/q-seed7.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-jtit/S2-drag025/q-seed7_attack.parquet
+605 solves, 16140 rows -> <work>/runs-scenario-a/datasets-jtit/S2-drag025/log-seed7.parquet
+ray tracing per solve: mean 449 ms, median 425 ms, first 466 ms (includes JIT), total 271.4 s
+24675 rows; 18.9% have twin features
+mean twin ray-tracing time per forecast: 50.5 ms
+end scale-data rc=0 Wed Dec  9 15:01:53 WAT 2026

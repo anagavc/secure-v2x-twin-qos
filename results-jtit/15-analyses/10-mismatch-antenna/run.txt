@@ -1,0 +1,3 @@
+run: <work>/runs-jtit/10-mismatch-antenna/e2/20261202-052605_0/
+status: 0
+data: <work>/runs-scenario-a/datasets-jtit/mismatch-antenna/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/mismatch-antenna/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/mismatch-antenna/scenA-seed7.parquet 

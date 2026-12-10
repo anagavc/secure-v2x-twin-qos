@@ -1,0 +1,71 @@
+# E1: Source A forecasting table (docs/PRD.md section 9).
+# Run: python -m qostwin.run --experiment e1 --seed 0 [--data path/to/source_a.parquet]
+experiment: e1
+data:
+  # Horizon datasets written by scripts/data/build_source_a.py. --data on the command line
+  # replaces this list.
+  paths:
+    - data/processed/source_a/pilot.parquet
+# lat95_ms is skipped (with a warning) for data without the delay-logging patch.
+targets: [pdr, delay_ms, lat95_ms]
+horizons: [1, 2, 3, 4, 5]
+# Seconds with no ray path on the serving link (Gain = -300 dB) are a ray-tracing artefact:
+# leave them out of training and of the main results, and report them as a separate subset.
+mask_no_path: true
+# Share of the train block (its last part, by time) held back for early stopping.
+val_fraction: 0.2
+# taus: null means the default grid in qostwin.eval.metrics.DEFAULT_TAUS.
+taus: null
+# Calibration layers fitted on the cal block (docs/PRD.md section 7); "none" is the raw model.
+# "parts" calibrates the two parts of a two-part PDR model separately (skipped for others).
+calibration: [none, split_cqr, aci, isotonic, parts]
+# ACI step size gamma (Gibbs and Candes, 2021).
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+  - id: B1
+    kind: persistence
+  - id: B2
+    kind: lgbm_quantile
+    use_oracle: false
+  - id: M1
+    kind: lgbm_quantile
+    use_oracle: true
+  - id: M2
+    kind: mlp_quantile
+    use_oracle: true
+  - id: B4
+    kind: stenhammar_mlp
+    use_oracle: true
+  - id: M3
+    kind: mdn
+    use_oracle: true
+    params:
+      n_components: 3
+  - id: M4
+    kind: mdn_ensemble
+    use_oracle: true
+    params:
+      n_members: 5
+      n_components: 3
+  # B3: the twin as a point predictor (ray-traced gain -> PDR curve, no uncertainty).
+  - id: B3
+    kind: twin_point
+    use_oracle: true
+    targets: [pdr]
+  # B5: GP on ray-traced channel statistics, uncertainty pushed to PDR by sampling.
+  - id: B5
+    kind: gp_channel
+    use_oracle: true
+    targets: [pdr]
+  # Two-part PDR forecast: P(PDR = 1) plus PDR given a loss. Without and with twin features.
+  - id: B2-2P
+    kind: two_part_lgbm
+    use_oracle: false
+    targets: [pdr]
+  - id: M1-2P
+    kind: two_part_lgbm
+    use_oracle: true
+    targets: [pdr]

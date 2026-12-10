@@ -1,0 +1,22 @@
+2026-12-05 14:07:20,511 INFO detection: {"thresholds": {"0.001": [26.39121338912134, 3.7364016736401675], "0.0025": [15.935146443514645, 3.2384937238493725], "0.005": [11.45397489539749, 2.7405857740585775], "0.01": [7.968619246861925, 2.2426778242677825], "0.02": [4.981171548117155, 1.7447698744769875], "0.05": [2.2426778242677825, 1.2468619246861925]}, "clean": {"D1@0.001": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.0006936874442572589, "n_episodes": 0.0, "n_clean": 10091.0}, "D2@0.001": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.00089188385690219, "n_episodes": 0.0, "n_clean": 10091.0}, "D1+D2@0.001": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.001585571301159449, "n_episodes": 0.0, "n_clean": 10091.0}, "D1@0.0025": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.0026756515707065704, "n_episodes": 0.0, "n_clean": 10091.0}, "D2@0.0025": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.001585571301159449, "n_episodes": 0.0, "n_clean": 10091.0}, "D1+D2@0.0025": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.004261222871866019, "n_episodes": 0.0, "n_clean": 10091.0}, "D1@0.005": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.004360321078188485, "n_episodes": 0.0, "n_clean": 10091.0}, "D2@0.005": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.004162124665543554, "n_episodes": 0.0, "n_clean": 10091.0}, "D1+D2@0.005": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.008522445743732038, "n_episodes": 0.0, "n_clean": 10091.0}, "D1@0.01": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.010108017044891487, "n_episodes": 0.0, "n_clean": 10091.0}, "D2@0.01": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.009711624219601625, "n_episodes": 0.0, "n_clean": 10091.0}, "D1+D2@0.01": {"detection_rate": NaN, "delay_s": NaN, "false_alarm_rate": 0.019819641264493114, "n_episodes": 0.0, "n_clean": 10091.0}, "D1@0.02": {"detection_rate": NaN, "delay_s": NaN, "
+2026-12-05 14:08:53,770 INFO pdr h=1 M1 done
+2026-12-05 14:10:58,403 INFO pdr h=1 M1-2P done
+2026-12-05 14:12:35,092 INFO pdr h=2 M1 done
+2026-12-05 14:14:27,014 INFO pdr h=2 M1-2P done
+2026-12-05 14:16:03,800 INFO pdr h=3 M1 done
+2026-12-05 14:17:58,388 INFO pdr h=3 M1-2P done
+2026-12-05 14:19:26,437 INFO pdr h=4 M1 done
+2026-12-05 14:21:10,770 INFO pdr h=4 M1-2P done
+2026-12-05 14:22:32,533 INFO pdr h=5 M1 done
+2026-12-05 14:24:11,973 INFO pdr h=5 M1-2P done
+2026-12-05 14:26:48,540 INFO delay_ms h=1 M1 done
+2026-12-05 14:29:20,627 INFO delay_ms h=2 M1 done
+2026-12-05 14:31:45,423 INFO delay_ms h=3 M1 done
+2026-12-05 14:34:13,472 INFO delay_ms h=4 M1 done
+2026-12-05 14:36:43,363 INFO delay_ms h=5 M1 done
+2026-12-05 14:39:26,817 INFO lat95_ms h=1 M1 done
+2026-12-05 14:42:18,814 INFO lat95_ms h=2 M1 done
+2026-12-05 14:45:04,042 INFO lat95_ms h=3 M1 done
+2026-12-05 14:47:35,169 INFO lat95_ms h=4 M1 done
+2026-12-05 14:50:02,330 INFO lat95_ms h=5 M1 done
+2026-12-05 14:50:02,354 INFO wrote <work>/runs-jtit/round2/e6r2/20261205-140713_0

@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/05-e2-outage/e2-outage/20261201-034557_0/
+status: 0
+wall_s: 6037
+args: --experiment e2 --config e2-outage --data <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed2.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed3.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed5.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed6.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed7.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed8.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed9.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed10.parquet

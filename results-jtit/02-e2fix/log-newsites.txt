@@ -1,0 +1,20 @@
+wrote 27265 queries to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed101.parquet
+wrote attack ground truth and NIS to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed101_attack.parquet
+25282 rows; 82.0% have twin features
+mean twin ray-tracing time per forecast: 40.5 ms
+wrote 27365 queries to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed102.parquet
+wrote attack ground truth and NIS to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed102_attack.parquet
+25580 rows; 83.8% have twin features
+mean twin ray-tracing time per forecast: 40.2 ms
+wrote 27475 queries to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed103.parquet
+wrote attack ground truth and NIS to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed103_attack.parquet
+25864 rows; 84.3% have twin features
+mean twin ray-tracing time per forecast: 40.1 ms
+wrote 26775 queries to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed104.parquet
+wrote attack ground truth and NIS to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed104_attack.parquet
+25002 rows; 84.0% have twin features
+mean twin ray-tracing time per forecast: 42.2 ms
+wrote 27180 queries to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed106.parquet
+wrote attack ground truth and NIS to <work>/data/raw/scenario_a_newsites/datasets-jtit/e2fix-sigma1/q-seed106_attack.parquet
+25423 rows; 84.0% have twin features
+mean twin ray-tracing time per forecast: 40.4 ms

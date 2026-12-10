@@ -1,0 +1,11 @@
+{
+  "title": "Security-aware, calibrated QoS forecasting with a V2X network digital twin: code and results",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Anaga, Victor", "affiliation": "University of Uyo", "orcid": "0009-0006-0523-4828"},
+    {"name": "Stephen, Bliss U.", "affiliation": "University of Uyo", "orcid": "0000-0002-2535-4492"}
+  ],
+  "description": "Code and small result files for the paper 'Security-Aware, Calibrated Packet-Level QoS Forecasting in a V2X Network Digital Twin' (submitted to the Journal of Telecommunications and Information Technology). Simulator output and Parquet datasets are not included; the README explains how to regenerate them.",
+  "keywords": ["network digital twin", "V2X", "QoS forecasting", "conformal prediction", "GPS spoofing"]
+}

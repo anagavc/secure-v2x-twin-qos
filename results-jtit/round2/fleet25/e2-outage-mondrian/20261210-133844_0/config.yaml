@@ -1,0 +1,52 @@
+experiment: e2-outage-mondrian
+data:
+  paths:
+  - <work>/runs-scenario-a/datasets-fleet25/clean/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-fleet25/clean/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-fleet25/clean/scenA-seed7.parquet
+targets:
+- pdr
+- delay_ms
+- lat95_ms
+horizons:
+- 1
+- 2
+- 3
+- 4
+- 5
+mask_no_path: false
+val_fraction: 0.2
+taus: null
+calibration:
+- none
+- split_cqr
+- aci
+- mondrian_cqr
+- mondrian_aci
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+- id: B2
+  kind: lgbm_quantile
+- id: M1
+  kind: lgbm_quantile
+  use_twin: true
+- id: M2
+  kind: mlp_quantile
+  use_twin: true
+- id: B2-2P
+  kind: two_part_lgbm
+  targets:
+  - pdr
+- id: M1-2P
+  kind: two_part_lgbm
+  use_twin: true
+  targets:
+  - pdr
+regimes: true
+deadlines_ms:
+- 50
+- 100
+seed: 0

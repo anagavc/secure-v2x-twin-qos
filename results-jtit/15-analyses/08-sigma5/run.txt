@@ -1,0 +1,3 @@
+run: <work>/runs-jtit/08-sigma5/e2/20261202-033519_0/
+status: 0
+data: <work>/runs-scenario-a/datasets-jtit/sigma5/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/sigma5/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/sigma5/scenA-seed7.parquet 

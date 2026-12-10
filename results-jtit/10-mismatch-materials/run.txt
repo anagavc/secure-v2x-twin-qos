@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/10-mismatch-materials/e2/20261202-050326_0/
+status: 0
+wall_s: 1208
+args: --experiment e2 --data <work>/runs-scenario-a/datasets-jtit/mismatch-materials/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/mismatch-materials/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/mismatch-materials/scenA-seed7.parquet

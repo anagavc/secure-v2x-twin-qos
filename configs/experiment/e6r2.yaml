@@ -1,0 +1,37 @@
+# E6, second review round: gate ablation, false-alarm trade-off, cost of detection delay,
+# position and QoS lies together, a detector-aware attacker, S4 with detection, more attackers.
+# Same data, models, detectors and thresholds as E6 (e6.yaml):
+#   python -m qostwin.run --experiment e6r2 --seed 0 --data <clean>/*.parquet \
+#       --attack S1-offset25 <s1>/*.parquet --attack S2-drag1 <s2>/*.parquet \
+#       --attack S1-offset25-n5 <s1 with 5 cars>/*.parquet ...
+experiment: e6r2
+data:
+  paths: []
+attacks: {}
+targets: [pdr, delay_ms, lat95_ms]
+horizons: [1, 2, 3, 4, 5]
+val_fraction: 0.2
+taus: null
+aci_gamma: 0.005
+gate_hold_s: 10
+detectors:
+  false_alarm_rate: 0.005
+  d1_drift: 1.5
+  d2_drift: 1.0
+  d3_drift: 0.5
+far_sweep: [0.001, 0.0025, 0.01, 0.02, 0.05]
+consistent_attacker: true
+s3:
+  n_cars_list: [1, 2, 3, 5, 7]
+s4:
+  n_cars_list: [1, 2, 3, 5, 7]
+  delta_db: [3.0, 6.0]
+  audit_rates: [0.01, 0.05]  # D4: share of stored feature rows re-traced per car-second
+models:
+  - id: M1
+    twin: {kind: lgbm_quantile, use_twin: true}
+    fallback: {kind: lgbm_quantile}
+  - id: M1-2P
+    targets: [pdr]
+    twin: {kind: two_part_lgbm, use_twin: true}
+    fallback: {kind: two_part_lgbm}

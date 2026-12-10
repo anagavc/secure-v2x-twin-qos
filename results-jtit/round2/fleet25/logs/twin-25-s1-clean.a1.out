@@ -1,0 +1,6 @@
+wrote 65335 queries to <work>/runs-scenario-a/datasets-fleet25/clean/q-seed1.parquet
+wrote attack ground truth and NIS to <work>/runs-scenario-a/datasets-fleet25/clean/q-seed1_attack.parquet
+3000 solves, 196005 rows -> <work>/runs-scenario-a/datasets-fleet25/clean/log-seed1.parquet
+ray tracing per solve: mean 613 ms, median 601 ms, first 581 ms (includes JIT), total 1838.6 s
+62061 rows; 93.1% have twin features
+mean twin ray-tracing time per forecast: 28.2 ms

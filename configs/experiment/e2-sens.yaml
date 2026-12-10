@@ -1,0 +1,84 @@
+# Sensitivity analysis (reviewer comment 10) on the E2 sigma_p = 0 data: mixture components,
+# ensemble size, ACI step size and calibration-set size. Training size: e2-refit with
+# --set train_fraction=0.25 (and 0.5); quantile levels: e2-taus7, e2-taus17.
+experiment: e2-sens
+data:
+  paths: []
+targets:
+- pdr
+- delay_ms
+- lat95_ms
+horizons:
+- 1
+- 2
+- 3
+- 4
+- 5
+mask_no_path: true
+val_fraction: 0.2
+taus: null
+calibration:
+- none
+- split_cqr
+- aci
+- aci:0.001
+- aci:0.01
+- aci:0.05
+- split_cqr:0.25
+- split_cqr:0.5
+- aci:0.005:0.25
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+- id: B2
+  kind: lgbm_quantile
+- id: M1
+  kind: lgbm_quantile
+  use_twin: true
+- id: M2
+  kind: mlp_quantile
+  use_twin: true
+- id: M4
+  kind: mdn_ensemble
+  use_twin: true
+  params:
+    n_members: 5
+    n_components: 3
+- id: B2-2P
+  kind: two_part_lgbm
+  targets:
+  - pdr
+- id: M1-2P
+  kind: two_part_lgbm
+  use_twin: true
+  targets:
+  - pdr
+- id: M3-K2
+  kind: mdn
+  use_twin: true
+  params:
+    n_components: 2
+- id: M3-K3
+  kind: mdn
+  use_twin: true
+  params:
+    n_components: 3
+- id: M3-K5
+  kind: mdn
+  use_twin: true
+  params:
+    n_components: 5
+- id: M4-3
+  kind: mdn_ensemble
+  use_twin: true
+  params:
+    n_members: 3
+    n_components: 3
+- id: M4-10
+  kind: mdn_ensemble
+  use_twin: true
+  params:
+    n_members: 10
+    n_components: 3

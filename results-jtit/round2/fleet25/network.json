@@ -1,0 +1,23 @@
+{
+ "seed1": {
+  "run": "fleet25/seed1",
+  "cars": 25,
+  "pdr": 0.6907877410514355,
+  "delay_mean_ms": 31.534942000210236,
+  "delay_p95_of_p95_ms": 213.0
+ },
+ "seed4": {
+  "run": "fleet25/seed4",
+  "cars": 25,
+  "pdr": 0.6984683810988864,
+  "delay_mean_ms": 29.751844639356733,
+  "delay_p95_of_p95_ms": 211.0
+ },
+ "seed7": {
+  "run": "fleet25/seed7",
+  "cars": 25,
+  "pdr": 0.6888544974429254,
+  "delay_mean_ms": 30.58750683698441,
+  "delay_p95_of_p95_ms": 211.0
+ }
+}

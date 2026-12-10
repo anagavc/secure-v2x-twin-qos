@@ -1,0 +1,23 @@
+{
+ "seed1": {
+  "run": "runs-scenario-a/seed1-normal-rbstats",
+  "cars": 10,
+  "pdr": 0.7246347184986596,
+  "delay_mean_ms": 23.765476356853593,
+  "delay_p95_of_p95_ms": 202.0
+ },
+ "seed4": {
+  "run": "runs-scenario-a/seed4-normal-rbstats",
+  "cars": 10,
+  "pdr": 0.7128759806376231,
+  "delay_mean_ms": 22.790310974100063,
+  "delay_p95_of_p95_ms": 198.25
+ },
+ "seed7": {
+  "run": "runs-scenario-a/seed7-normal-rbstats",
+  "cars": 10,
+  "pdr": 0.7077667951080583,
+  "delay_mean_ms": 23.97542805321365,
+  "delay_p95_of_p95_ms": 200.0
+ }
+}

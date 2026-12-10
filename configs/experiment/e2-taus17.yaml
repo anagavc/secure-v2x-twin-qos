@@ -1,0 +1,60 @@
+# Quantile-grid sensitivity (reviewer comment 10): 17 levels instead of 13.
+experiment: e2-taus17
+data:
+  paths: []
+targets:
+- pdr
+- delay_ms
+- lat95_ms
+horizons:
+- 1
+- 2
+- 3
+- 4
+- 5
+mask_no_path: true
+val_fraction: 0.2
+taus:
+- 0.01
+- 0.025
+- 0.05
+- 0.1
+- 0.15
+- 0.2
+- 0.3
+- 0.4
+- 0.5
+- 0.6
+- 0.7
+- 0.8
+- 0.85
+- 0.9
+- 0.95
+- 0.975
+- 0.99
+calibration:
+- none
+- split_cqr
+- aci
+aci_gamma: 0.005
+bootstrap:
+  block_len_s: 10
+  n_boot: 1000
+models:
+- id: B2
+  kind: lgbm_quantile
+- id: M1
+  kind: lgbm_quantile
+  use_twin: true
+- id: M2
+  kind: mlp_quantile
+  use_twin: true
+- id: B2-2P
+  kind: two_part_lgbm
+  targets:
+  - pdr
+- id: M1-2P
+  kind: two_part_lgbm
+  use_twin: true
+  targets:
+  - pdr

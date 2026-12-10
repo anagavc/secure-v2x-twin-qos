@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/12-refit-seed1/e2-refit/20261201-123111_1/
+status: 0
+wall_s: 14128
+args: --experiment e2 --config e2-refit --data <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed2.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed3.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed5.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed6.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed7.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed8.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed9.parquet <work>/runs-scenario-a/datasets-jtit/clean/scenA-seed10.parquet

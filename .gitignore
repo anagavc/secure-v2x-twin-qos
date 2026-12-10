@@ -1,0 +1,11 @@
+# Data and run outputs are never committed
+/data/
+/runs/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/out/
