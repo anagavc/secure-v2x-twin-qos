@@ -8,6 +8,7 @@ Empty (default) keeps the fixed shares, so 10 cars still split 2,4,1,1,1,1. With
 cars the shares truncate to 15/6/4 and 26/14/10; --groupCounts=5,10,3,2,3,2 and
 10,20,5,5,5,5 keep the 10-car mix 6:2:2. The group sizes are printed at start-up.
 
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 ---
  src/sionna/examples/pilot-sionna-example.cc | 19 +++++++++++++++++++
  1 file changed, 19 insertions(+)

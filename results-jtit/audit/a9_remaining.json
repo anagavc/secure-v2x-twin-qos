@@ -1,0 +1,410 @@
+{
+  "script": "scripts/audit/a9_remaining.py",
+  "made_utc": "2026-12-14T18:32:07Z",
+  "code_commit": "be3ddc7",
+  "item": "Remaining results-section numbers",
+  "facts": {
+    "1_twin_vs_oracle": {
+      "definition": "one row per vehicle-second and horizon of the E2 data sets (not per base-station link): oracle_rt_* are features traced at the true position at t + h, twin_rt_* at the forecast position; path = n_bs_with_path > 0; short path = los_any; gain error = |oracle - twin| of the best-server gain where both have a path",
+      "sigma_0": {
+        "data": "<work>/runs-scenario-a/datasets-v3/twin/sigma0/scenA-seed{1..10}.parquet",
+        "per_h": {
+          "1": {
+            "n": 50938,
+            "path_agreement": 0.9922258431819074,
+            "short_path_agreement": 0.9914209431073069,
+            "median_abs_gain_err_db": 0.0016252460937522528,
+            "p90_abs_gain_err_db": 2.6353571394042987
+          },
+          "2": {
+            "n": 49938,
+            "path_agreement": 0.9759702030517842,
+            "short_path_agreement": 0.960691257158877,
+            "median_abs_gain_err_db": 0.013725394531249435,
+            "p90_abs_gain_err_db": 7.562875430371098
+          },
+          "3": {
+            "n": 49217,
+            "path_agreement": 0.9551577706889895,
+            "short_path_agreement": 0.9179551780888717,
+            "median_abs_gain_err_db": 0.10602551855468789,
+            "p90_abs_gain_err_db": 10.494581874511724
+          },
+          "4": {
+            "n": 48613,
+            "path_agreement": 0.9289079052928229,
+            "short_path_agreement": 0.8646246888692325,
+            "median_abs_gain_err_db": 0.6227532148437476,
+            "p90_abs_gain_err_db": 12.545516608398437
+          },
+          "5": {
+            "n": 48060,
+            "path_agreement": 0.891344153141906,
+            "short_path_agreement": 0.8137536412817312,
+            "median_abs_gain_err_db": 1.712440475585936,
+            "p90_abs_gain_err_db": 14.217125368164062
+          }
+        }
+      },
+      "sigma_1": {
+        "data": "<work>/runs-scenario-a/datasets-jtit/e2fix-sigma1/scenA-seed{1..10}.parquet",
+        "per_h": {
+          "1": {
+            "n": 50938,
+            "path_agreement": 0.9805057128273588,
+            "short_path_agreement": 0.9675684165063411,
+            "median_abs_gain_err_db": 0.513019299072262,
+            "p90_abs_gain_err_db": 9.23455689589844
+          },
+          "2": {
+            "n": 49938,
+            "path_agreement": 0.9617125235291761,
+            "short_path_agreement": 0.9302735391885939,
+            "median_abs_gain_err_db": 1.5854416879882791,
+            "p90_abs_gain_err_db": 12.022912388574227
+          },
+          "3": {
+            "n": 49217,
+            "path_agreement": 0.9362618607391755,
+            "short_path_agreement": 0.8821748582806753,
+            "median_abs_gain_err_db": 2.8109816708984425,
+            "p90_abs_gain_err_db": 13.62431330664063
+          },
+          "4": {
+            "n": 48613,
+            "path_agreement": 0.9088309711394071,
+            "short_path_agreement": 0.8314031226215209,
+            "median_abs_gain_err_db": 3.6280481276855525,
+            "p90_abs_gain_err_db": 14.920904329052737
+          },
+          "5": {
+            "n": 48060,
+            "path_agreement": 0.8728880565959217,
+            "short_path_agreement": 0.7855805243445693,
+            "median_abs_gain_err_db": 4.354103228759762,
+            "p90_abs_gain_err_db": 15.959730402832026
+          }
+        }
+      },
+      "paper": "sigma 0: path 99% / 89%, short path 99% / 81%, median 0.002 / 1.7 dB at h = 1 / 5; sigma 1: median 0.5 / 4.4 dB, one link-second in ten off by 9 to 16 dB"
+    },
+    "2_e4_h1": {
+      "definition": "twin logs at h = 1, seeds 1, 4, 7, one row per (car, t, sample, base station); path = gain > -299 dB, per link and per vehicle-second (any base station); error vs the reference twin log where both have a path. Also from the E4 data sets the learner used (one row per vehicle-second, h = 1): share with twin_rt_n_bs_with_path > 0 and the median |best-server gain - reference| and vs the oracle (true position); the paper's 95/80/84% and 0.0/2.0/1.0 dB match this window-level definition with the error taken against the oracle; error vs the reference twin log where both have a path",
+      "reference": {
+        "links_h1": 47223,
+        "share_with_path": 0.4085720941066853,
+        "share_vehicle_seconds_with_any_path": 0.9988333333333334,
+        "median_abs_err_vs_reference_db": 0.0,
+        "inputs": "<work>/runs-scenario-a/twin/seed{s}/twinlog_kalman_s0.parquet",
+        "windows_h1": 15430,
+        "share_windows_with_path_dataset": 0.9484121840570318,
+        "median_abs_best_gain_err_vs_reference_db_dataset": 0.0,
+        "median_abs_best_gain_err_vs_oracle_db_dataset": 0.0017856567382779076,
+        "dataset": "<work>/runs-scenario-a/datasets-v3/twin/sigma0/scenA-seed{1,4,7}.parquet"
+      },
+      "low-A": {
+        "links_h1": 47223,
+        "share_with_path": 0.3087690320394723,
+        "share_vehicle_seconds_with_any_path": 0.9801666666666666,
+        "median_abs_err_vs_reference_db": 1.6500778198242188,
+        "inputs": "<work>/runs-scenario-a/twin-e4/low-A/seed{s}/twinlog.parquet",
+        "windows_h1": 15430,
+        "share_windows_with_path_dataset": 0.7999351911860013,
+        "median_abs_best_gain_err_vs_reference_db_dataset": 1.7049484252929688,
+        "median_abs_best_gain_err_vs_oracle_db_dataset": 1.955883151855474,
+        "dataset": "<work>/runs-scenario-a/datasets-e4-v3/low-A/scenA-seed{1,4,7}.parquet"
+      },
+      "low-B": {
+        "links_h1": 47223,
+        "share_with_path": 0.33877559663723184,
+        "share_vehicle_seconds_with_any_path": 0.9863333333333333,
+        "median_abs_err_vs_reference_db": 0.78961181640625,
+        "inputs": "<work>/runs-scenario-a/twin-e4/low-B/seed{s}/twinlog.parquet",
+        "windows_h1": 15430,
+        "share_windows_with_path_dataset": 0.8395333765392093,
+        "median_abs_best_gain_err_vs_reference_db_dataset": 0.7963333129882812,
+        "median_abs_best_gain_err_vs_oracle_db_dataset": 0.9605943813476614,
+        "dataset": "<work>/runs-scenario-a/datasets-e4-v3/low-B/scenA-seed{1,4,7}.parquet"
+      },
+      "paper": "paths 95% / 80% / 84%; median error 0.0 / 2.0 / 1.0 dB"
+    },
+    "3_latency_grid_and_cqr_shift": {
+      "definition": "E2 sigma 0 run, main test windows at h = 1: share with 95th-percentile latency of 5, 6 or 7 ms (rounded to whole ms); mean absolute difference between the split CQR and the uncalibrated quantiles of M1 for the latency (q0.050 and q0.950, the 90% bounds; also over all levels)",
+      "inputs": [
+        "<work>/runs-v3/sigma0/e2/20261029-163940_0-rescored/predictions.parquet"
+      ],
+      "n_windows": 8779,
+      "share_5_6_7_ms": 0.6318487299236815,
+      "share_by_ms": {
+        "5": 0.2544708964574553,
+        "6": 0.23977673994760224,
+        "7": 0.13760109351862398,
+        "8": 0.08383642783916163,
+        "9": 0.039412233739605874,
+        "10": 0.016744503929832556,
+        "11": 0.005581501309944185,
+        "12": 0.03086911948969131,
+        "13": 0.016972320309830275,
+        "14": 0.018111402209818887
+      },
+      "mean_abs_shift_ms_q005": 0.0,
+      "mean_abs_shift_ms_q095": 0.0,
+      "mean_abs_shift_ms_all_levels": 0.0,
+      "all_horizons_max_abs_shift_ms": 0.009490648885862818,
+      "all_horizons_mean_abs_shift_ms": 0.00014172799047619625,
+      "paper": "more than half of the windows; shift about 0.01 ms"
+    },
+    "4_sigma1_old_vs_corrected": {
+      "definition": "relative CRPS change new/old - 1 per subset, target, model and horizon, no calibration (per horizon, and of the CRPS averaged over the horizons per target and model), from metrics.json of the first sigma 1 m runs (runs-v3, before the fix) and the corrected runs",
+      "e2": {
+        "old_run": "<work>/runs-v3/sigma1/e2/20261029-172843_0-rescored",
+        "new_run": "<work>/runs-jtit/03-e2-sigma1/e2/20261130-191432_0",
+        "cells": 230,
+        "range_main": [
+          -0.04562555401636492,
+          0.05351425752867822
+        ],
+        "range_main_horizon_averaged": [
+          -0.00827269161498323,
+          0.02313676565395184
+        ],
+        "horizon_averaged": {
+          "delay_ms/B1": 0.0,
+          "delay_ms/B2": 0.016809630825576516,
+          "delay_ms/M1": 0.010960956430870583,
+          "delay_ms/M1o": 0.011824959629989307,
+          "delay_ms/M2": 0.008631103518267569,
+          "delay_ms/M4": 0.010313313777582156,
+          "lat95_ms/B1": 0.0,
+          "lat95_ms/B2": 0.02043331067982823,
+          "lat95_ms/M1": 0.018696636547565815,
+          "lat95_ms/M1o": 0.018293682182709103,
+          "lat95_ms/M2": 0.0003187634471266687,
+          "lat95_ms/M4": -0.006434176415542003,
+          "pdr/B1": 0.0,
+          "pdr/B2": 0.006214613652270273,
+          "pdr/B2-2P": 0.02240136430701911,
+          "pdr/B3": 0.0,
+          "pdr/B5": 0.0,
+          "pdr/M1": 0.006257483142518616,
+          "pdr/M1-2P": 0.02313676565395184,
+          "pdr/M1-2Po": 0.010851507964471763,
+          "pdr/M1o": -0.00827269161498323,
+          "pdr/M2": 0.006086591848481149,
+          "pdr/M4": 0.006511696611853246
+        },
+        "range_by_subset": {
+          "main": [
+            -0.04562555401636492,
+            0.05351425752867822
+          ],
+          "no_path": [
+            -0.07483817221988842,
+            0.17359289566031655
+          ]
+        },
+        "b2_range_main": [
+          -0.0003492140240091146,
+          0.027267025452899718
+        ]
+      },
+      "e5": {
+        "old_run": "<work>/runs-v3/sigma1/e5/20261029-193752_0-rescored",
+        "new_run": "<work>/runs-jtit/04-e5-sigma1/e5/20261130-204819_0",
+        "cells": 460,
+        "range_main": [
+          -0.04562555401636492,
+          0.05351425752867822
+        ],
+        "range_main_horizon_averaged": [
+          -0.00827269161498323,
+          0.02313676565395184
+        ],
+        "horizon_averaged": {
+          "delay_ms/B1": 0.0,
+          "delay_ms/B2": 0.016809630825576516,
+          "delay_ms/M1": 0.010960956430870583,
+          "delay_ms/M1o": 0.011824959629989307,
+          "delay_ms/M2": 0.008631103518267569,
+          "delay_ms/M4": 0.010313313777582156,
+          "lat95_ms/B1": 0.0,
+          "lat95_ms/B2": 0.02043331067982823,
+          "lat95_ms/M1": 0.018696636547565815,
+          "lat95_ms/M1o": 0.018293682182709103,
+          "lat95_ms/M2": 0.0003187634471266687,
+          "lat95_ms/M4": -0.006434176415542003,
+          "pdr/B1": 0.0,
+          "pdr/B2": 0.006214613652270273,
+          "pdr/B2-2P": 0.02240136430701911,
+          "pdr/B3": 0.0,
+          "pdr/B5": 0.0,
+          "pdr/M1": 0.006257483142518616,
+          "pdr/M1-2P": 0.02313676565395184,
+          "pdr/M1-2Po": 0.010851507964471763,
+          "pdr/M1o": -0.00827269161498323,
+          "pdr/M2": 0.006086591848481149,
+          "pdr/M4": 0.006511696611853246
+        },
+        "range_by_subset": {
+          "main": [
+            -0.04562555401636492,
+            0.05351425752867822
+          ],
+          "no_path": [
+            -0.07483817221988842,
+            0.17359289566031655
+          ],
+          "shift": [
+            -0.07805467508272601,
+            0.08357885698965006
+          ],
+          "shift_no_path": [
+            -0.08839982914900579,
+            0.1732953903507437
+          ]
+        },
+        "b2_range_main": [
+          -0.0003492140240091146,
+          0.027267025452899718
+        ]
+      },
+      "paper": "-0.8 to +2.3%"
+    },
+    "5_tails_and_deadlines": {
+      "definition": "05-e2-outage metrics.json, main test subset, averaged over h = 1..5: share of windows whose mean delay exceeds the forecast q0.95 / q0.975 (exceed_950/975), and for the event 'mean delay > 50 ms' (the miss50 fields of the delay_ms rows; base rate 0.10) the Brier score, expected calibration error and base rate (miss50_*), per model and calibration",
+      "inputs": [
+        "<work>/paper1-jtit-wt/results-jtit/05-e2-outage/metrics.json",
+        "run: <work>/runs-jtit/05-e2-outage/e2-outage/20261201-034557_0/"
+      ],
+      "which_run": "results-jtit/05-e2-outage (run: <work>/runs-jtit/05-e2-outage/e2-outage/20261201-034557_0/). results-jtit/14-analyses was made on runs-v3/sigma0/e2/20261029-163940_0-rescored, whose metrics.json has no miss50 fields, so the deadline numbers come from 05-e2-outage",
+      "tails": {
+        "M1/aci": {
+          "exceed_q0.95": 0.05983993076702152,
+          "exceed_q0.975": 0.02885506929434826
+        },
+        "M1/none": {
+          "exceed_q0.95": 0.06098126323733546,
+          "exceed_q0.975": 0.029324186669876916
+        },
+        "M1/split_cqr": {
+          "exceed_q0.95": 0.06065932975231615,
+          "exceed_q0.975": 0.029324186669876916
+        },
+        "M2/aci": {
+          "exceed_q0.95": 0.05272786315044956,
+          "exceed_q0.975": 0.028178391681193193
+        },
+        "M2/none": {
+          "exceed_q0.95": 0.05429399102874786,
+          "exceed_q0.975": 0.02959024239402025
+        },
+        "M2/split_cqr": {
+          "exceed_q0.95": 0.052842815998600946,
+          "exceed_q0.975": 0.02825699109934187
+        }
+      },
+      "deadline_50ms_mean_delay": {
+        "B2/aci": {
+          "brier": 0.051460616124950495,
+          "ece": 0.029270823274085804,
+          "base_rate": 0.10102173156347076
+        },
+        "B2/none": {
+          "brier": 0.05146024446386667,
+          "ece": 0.029267866992870963,
+          "base_rate": 0.10102173156347076
+        },
+        "B2/split_cqr": {
+          "brier": 0.05146045853684702,
+          "ece": 0.029269291019243564,
+          "base_rate": 0.10102173156347076
+        },
+        "M1/aci": {
+          "brier": 0.049020563262613816,
+          "ece": 0.03215172404681641,
+          "base_rate": 0.10102173156347076
+        },
+        "M1/none": {
+          "brier": 0.04902038156333333,
+          "ece": 0.032145107707007056,
+          "base_rate": 0.10102173156347076
+        },
+        "M1/split_cqr": {
+          "brier": 0.049020669803901566,
+          "ece": 0.03214690641888802,
+          "base_rate": 0.10102173156347076
+        },
+        "M2/aci": {
+          "brier": 0.04949471328343384,
+          "ece": 0.01323863407464641,
+          "base_rate": 0.10102173156347076
+        },
+        "M2/none": {
+          "brier": 0.04949618416420968,
+          "ece": 0.013238548556197698,
+          "base_rate": 0.10102173156347076
+        },
+        "M2/split_cqr": {
+          "brier": 0.04949353373864414,
+          "ece": 0.013244586187381082,
+          "base_rate": 0.10102173156347076
+        },
+        "M4/aci": {
+          "brier": 0.04916505673064196,
+          "ece": 0.01049298998540588,
+          "base_rate": 0.10102173156347076
+        },
+        "M4/none": {
+          "brier": 0.04916610744609317,
+          "ece": 0.010509329744103221,
+          "base_rate": 0.10102173156347076
+        },
+        "M4/split_cqr": {
+          "brier": 0.04916510273024027,
+          "ece": 0.010496499780350506,
+          "base_rate": 0.10102173156347076
+        }
+      },
+      "deadline_50ms_on_lat95_for_reference": {
+        "B2/none": {
+          "brier": 0.06269145756587335,
+          "ece": 0.042593366262910604,
+          "base_rate": 0.1562321100852482
+        },
+        "M1/none": {
+          "brier": 0.060277248689080486,
+          "ece": 0.0464629186783444,
+          "base_rate": 0.1562321100852482
+        },
+        "M2/none": {
+          "brier": 0.05670970321547466,
+          "ece": 0.012998739638014628,
+          "base_rate": 0.1562321100852482
+        },
+        "M4/none": {
+          "brier": 0.05548447431904189,
+          "ece": 0.014294679039463121,
+          "base_rate": 0.1562321100852482
+        }
+      },
+      "paper": "M1 6.1% / 2.9%, M2 5.4% / 3.0%; Brier 0.049 (M1, M2) vs 0.051 (B2); base rate 0.10; ECE M2 0.013, M1 0.032"
+    },
+    "6_fast2_tracks": {
+      "definition": "qostwin.sim.rtcache.virtual_fleet as called by scalability_fast.py in round2.sh fast2: real (run, car) tracks of the clean queries of seeds 1, 4, 7 with at least warmup + cycles = 60 consecutive seconds; distinct tracks drawn per fleet size with the script's seed (0 + n)",
+      "inputs": [
+        "<work>/runs-scenario-a/datasets-jtit/clean/q-seed{1,4,7}.parquet",
+        "scripts/sweeps/round2.sh"
+      ],
+      "tracks_total": 30,
+      "tracks_eligible": 30,
+      "distinct_tracks_used_per_fleet_size": {
+        "10": 7,
+        "25": 16,
+        "50": 24,
+        "100": 28,
+        "200": 29
+      },
+      "paper": "about 30"
+    }
+  }
+}

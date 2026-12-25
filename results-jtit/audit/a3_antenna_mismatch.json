@@ -1,0 +1,62 @@
+{
+  "script": "scripts/audit/a3_antenna_mismatch.py",
+  "made_utc": "2026-12-14T18:08:44Z",
+  "code_commit": "1bab213",
+  "item": "Antenna-mismatch twin vs matched reference twin, seeds 1, 4, 7",
+  "inputs": [
+    "<work>/runs-scenario-a/twin/seed1/twinlog_kalman_s0.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/mismatch-antenna/log-seed1.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/clean/scenA-seed1.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/mismatch-antenna/scenA-seed1.parquet",
+    "<work>/runs-scenario-a/twin/seed4/twinlog_kalman_s0.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/mismatch-antenna/log-seed4.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/clean/scenA-seed4.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/mismatch-antenna/scenA-seed4.parquet",
+    "<work>/runs-scenario-a/twin/seed7/twinlog_kalman_s0.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/mismatch-antenna/log-seed7.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/clean/scenA-seed7.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/mismatch-antenna/scenA-seed7.parquet"
+  ],
+  "per_seed": {
+    "seed1": {
+      "links_with_path_in_both": 31133,
+      "mean_link_diff_db": -9.84740924835205,
+      "best_server_mean_diff_db": -8.266875267028809,
+      "window_best_gain_mean_diff_db": -8.268356630612077,
+      "best_bs_change_share_windows": 0.11579530174800284
+    },
+    "seed4": {
+      "links_with_path_in_both": 30474,
+      "mean_link_diff_db": -10.437231063842773,
+      "best_server_mean_diff_db": -8.852588653564453,
+      "window_best_gain_mean_diff_db": -8.851464172774962,
+      "best_bs_change_share_windows": 0.10348170288391631
+    },
+    "seed7": {
+      "links_with_path_in_both": 29992,
+      "mean_link_diff_db": -9.48353385925293,
+      "best_server_mean_diff_db": -7.9014129638671875,
+      "window_best_gain_mean_diff_db": -7.904145565350016,
+      "best_bs_change_share_windows": 0.11298885511651469
+    }
+  },
+  "dec2_subset_seed1_first15s": {
+    "definition": "mismatch minus reference per link, links with a path in the reference (as computed on 2 Dec 2026 from fresh 15 s reruns)",
+    "n_links": 656,
+    "mean_diff_db": -10.388320922851562,
+    "mean_diff_db_both_with_path": -10.388320922851562
+  },
+  "a_best_server_mean_diff_db": -8.34044075012207,
+  "a_window_best_gain_mean_diff_db_note": "twin_rt_best_gain_db of the learner's windows (averaged over samples), per seed above",
+  "b_all_links_mean_diff_db": -9.924493789672852,
+  "c_best_bs_change_share_windows": 0.1107884206159076,
+  "c_best_bs_change_share_vehicle_seconds_logs": 0.10687794530104358,
+  "paper_states": {
+    "gain": "10.4 dB lower on average",
+    "best_bs_change": "11% of windows"
+  },
+  "rerun_check_0p01db_99p8pct": {
+    "stored_output": null,
+    "finding": "No stored output on this Mac. The check was run on 2 Dec 2026 by the Mac session (Claude Code transcript 928514d2): twin_raytrace.py rerun with the isotropic and with the tr38901 pattern on the first 15 s of seed 1 (75 solves, 1875 link rows, 656 with a path in both). Results then: 96.3% of gains exactly equal to the reference log, 0.2% differ by more than 0.01 dB (so 99.8% within 0.01 dB), every LoS and no-path flag equal; tr38901 minus isotropic mean -10.37 dB. The rerun parquet files were written to a temporary scratch folder that no longer exists; only the transcript records them."
+  }
+}

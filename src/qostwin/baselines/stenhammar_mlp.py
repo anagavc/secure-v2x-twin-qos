@@ -2,7 +2,7 @@
 
 Setup copied from the paper as summarised in docs/PRD.md section 7: hidden layers 256 and 128,
 ReLU, dropout 0.2, Adam with learning rate 1e-3, batch size 32, Gaussian negative log-likelihood.
-The epoch budget and early-stopping patience are ours (Note: check against the paper).
+The epoch budget and early-stopping patience are ours (TODO(owner): check against the paper).
 """
 
 from __future__ import annotations

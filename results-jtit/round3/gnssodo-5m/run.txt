@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/round3/gnssodo-5m/e2/20261215-201232_0/
+status: 0
+wall_s: 1156
+error kind: gnss_odo, sigma_p: 5 m, seeds 1 4 7

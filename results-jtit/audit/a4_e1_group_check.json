@@ -1,0 +1,398 @@
+{
+  "script": "scripts/audit/a4_e1_group_check.py",
+  "made_utc": "2026-12-14T18:09:30Z",
+  "code_commit": "1bab213",
+  "item": "E1 M1 vs B2 CRPS change per run group, target and horizon",
+  "run": "<work>/runs-v3/e1-rescored/e1/20261029-231237_0",
+  "settings": {
+    "subset": "main",
+    "calibration": "none",
+    "block_len_s": 10,
+    "n_boot": 1000,
+    "seed": 0
+  },
+  "significant_gain_cells": {
+    "seeds 1-5 (per-vehicle)": 14,
+    "seeds 6-10 (batched)": 15
+  },
+  "significant_loss_cells": {
+    "seeds 1-5 (per-vehicle)": 0,
+    "seeds 6-10 (batched)": 0
+  },
+  "cells_per_group": {
+    "seeds 1-5 (per-vehicle)": 15,
+    "seeds 6-10 (batched)": 15
+  },
+  "rel_change_range_pct": {
+    "seeds 1-5 (per-vehicle)": [
+      -11.37,
+      -1.0
+    ],
+    "seeds 6-10 (batched)": [
+      -9.56,
+      -1.4
+    ]
+  },
+  "cells": [
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "pdr",
+      "h": 1,
+      "crps_a": 0.040045724320573656,
+      "crps_b": 0.04179950779635464,
+      "rel": -0.04269361807799243,
+      "rel_lo": -0.05375297241440467,
+      "rel_hi": -0.03148520189813762,
+      "n": 4486,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "pdr",
+      "h": 2,
+      "crps_a": 0.04257113820847848,
+      "crps_b": 0.04484647930040442,
+      "rel": -0.04934693899673871,
+      "rel_lo": -0.06137575833563423,
+      "rel_hi": -0.038652890682219485,
+      "n": 4386,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "pdr",
+      "h": 3,
+      "crps_a": 0.04645880426194004,
+      "crps_b": 0.04887338600932379,
+      "rel": -0.047226594191418565,
+      "rel_lo": -0.05949130109316158,
+      "rel_hi": -0.03868731804326428,
+      "n": 4301,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "pdr",
+      "h": 4,
+      "crps_a": 0.0486441202673309,
+      "crps_b": 0.05016096797943459,
+      "rel": -0.029365495874240605,
+      "rel_lo": -0.03648647393883198,
+      "rel_hi": -0.0209004605526102,
+      "n": 4220,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "pdr",
+      "h": 5,
+      "crps_a": 0.04885981830979023,
+      "crps_b": 0.04942162652795264,
+      "rel": -0.00996699359569487,
+      "rel_lo": -0.020945592224905545,
+      "rel_hi": 0.002418957299619885,
+      "n": 4144,
+      "significant_gain": false
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "delay_ms",
+      "h": 1,
+      "crps_a": 7.631541800705695,
+      "crps_b": 8.122793655301837,
+      "rel": -0.06236563960498768,
+      "rel_lo": -0.078364218920281,
+      "rel_hi": -0.041841432854542865,
+      "n": 4430,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "delay_ms",
+      "h": 2,
+      "crps_a": 8.944303545329749,
+      "crps_b": 9.428965573841625,
+      "rel": -0.053844109500417174,
+      "rel_lo": -0.06921858963282422,
+      "rel_hi": -0.03430394447143959,
+      "n": 4331,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "delay_ms",
+      "h": 3,
+      "crps_a": 9.47730476559245,
+      "crps_b": 10.240177358437148,
+      "rel": -0.07472557797034556,
+      "rel_lo": -0.09234665748570416,
+      "rel_hi": -0.05095996039921592,
+      "n": 4247,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "delay_ms",
+      "h": 4,
+      "crps_a": 9.794606131384128,
+      "crps_b": 10.805812274687685,
+      "rel": -0.09601602465721845,
+      "rel_lo": -0.11910010717952838,
+      "rel_hi": -0.07088460142342412,
+      "n": 4169,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "delay_ms",
+      "h": 5,
+      "crps_a": 9.603457086694007,
+      "crps_b": 10.765775366187434,
+      "rel": -0.11371238649199769,
+      "rel_lo": -0.14007956033846816,
+      "rel_hi": -0.08254023531656958,
+      "n": 4092,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "lat95_ms",
+      "h": 1,
+      "crps_a": 18.80218230028555,
+      "crps_b": 20.05717530112348,
+      "rel": -0.07041558676409758,
+      "rel_lo": -0.10322017779659887,
+      "rel_hi": -0.02961194796514819,
+      "n": 4430,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "lat95_ms",
+      "h": 2,
+      "crps_a": 27.052287114743198,
+      "crps_b": 28.297619465031314,
+      "rel": -0.04889631730453422,
+      "rel_lo": -0.06975068448800534,
+      "rel_hi": -0.023640898817555184,
+      "n": 4331,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "lat95_ms",
+      "h": 3,
+      "crps_a": 30.60147661779724,
+      "crps_b": 32.862787662228,
+      "rel": -0.06907081500395182,
+      "rel_lo": -0.10377071722037168,
+      "rel_hi": -0.03849994851713059,
+      "n": 4247,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "lat95_ms",
+      "h": 4,
+      "crps_a": 33.00722885005162,
+      "crps_b": 35.2519664483586,
+      "rel": -0.06345728976521152,
+      "rel_lo": -0.09862321426130999,
+      "rel_hi": -0.033950042386345684,
+      "n": 4169,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 1-5 (per-vehicle)",
+      "target": "lat95_ms",
+      "h": 5,
+      "crps_a": 33.52037938744398,
+      "crps_b": 36.71107950678546,
+      "rel": -0.09482467776560417,
+      "rel_lo": -0.1366297670369902,
+      "rel_hi": -0.061097718294401145,
+      "n": 4092,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "pdr",
+      "h": 1,
+      "crps_a": 0.044306252772968846,
+      "crps_b": 0.04746928873516461,
+      "rel": -0.06669528089982991,
+      "rel_lo": -0.08073353060187191,
+      "rel_hi": -0.05179695971869361,
+      "n": 4419,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "pdr",
+      "h": 2,
+      "crps_a": 0.04714376645120014,
+      "crps_b": 0.050555853943000384,
+      "rel": -0.06767766601840156,
+      "rel_lo": -0.0773160416316627,
+      "rel_hi": -0.05467897559941952,
+      "n": 4301,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "pdr",
+      "h": 3,
+      "crps_a": 0.05133621197040726,
+      "crps_b": 0.05418656346833273,
+      "rel": -0.05053799852956177,
+      "rel_lo": -0.06265427515324148,
+      "rel_hi": -0.040272610255900836,
+      "n": 4208,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "pdr",
+      "h": 4,
+      "crps_a": 0.05351198576021296,
+      "crps_b": 0.055547895197819754,
+      "rel": -0.03562609559752385,
+      "rel_lo": -0.04903286232857781,
+      "rel_hi": -0.02817562062878179,
+      "n": 4126,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "pdr",
+      "h": 5,
+      "crps_a": 0.05371721592278635,
+      "crps_b": 0.054469822061400996,
+      "rel": -0.013968836232965144,
+      "rel_lo": -0.029523714727503664,
+      "rel_hi": -0.004166253125081978,
+      "n": 4043,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "delay_ms",
+      "h": 1,
+      "crps_a": 6.630279337304008,
+      "crps_b": 7.1786708666876144,
+      "rel": -0.07652622448916818,
+      "rel_lo": -0.0952042692789936,
+      "rel_hi": -0.05614933061577228,
+      "n": 4349,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "delay_ms",
+      "h": 2,
+      "crps_a": 7.861204716226865,
+      "crps_b": 8.312603351146658,
+      "rel": -0.054716969104808943,
+      "rel_lo": -0.06989677963377633,
+      "rel_hi": -0.033306840609054755,
+      "n": 4236,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "delay_ms",
+      "h": 3,
+      "crps_a": 8.05283645740929,
+      "crps_b": 8.681074553233069,
+      "rel": -0.06862604849183986,
+      "rel_lo": -0.09034101962840795,
+      "rel_hi": -0.04267588182115726,
+      "n": 4142,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "delay_ms",
+      "h": 4,
+      "crps_a": 8.125112974342025,
+      "crps_b": 8.889167548059243,
+      "rel": -0.08027986679112038,
+      "rel_lo": -0.10461305296646148,
+      "rel_hi": -0.05141050087407836,
+      "n": 4064,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "delay_ms",
+      "h": 5,
+      "crps_a": 8.451443353030944,
+      "crps_b": 9.392117946891805,
+      "rel": -0.09563008941797296,
+      "rel_lo": -0.12570992854632332,
+      "rel_hi": -0.06393519307313181,
+      "n": 3982,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "lat95_ms",
+      "h": 1,
+      "crps_a": 15.264759981575606,
+      "crps_b": 16.39311521070835,
+      "rel": -0.06612524062227314,
+      "rel_lo": -0.09928681280664069,
+      "rel_hi": -0.031723675324939936,
+      "n": 4349,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "lat95_ms",
+      "h": 2,
+      "crps_a": 25.077688022509783,
+      "crps_b": 25.91252640474924,
+      "rel": -0.031093793420095255,
+      "rel_lo": -0.04869912266755909,
+      "rel_hi": -0.01108029319738564,
+      "n": 4236,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "lat95_ms",
+      "h": 3,
+      "crps_a": 26.280335049747027,
+      "crps_b": 27.74158772626226,
+      "rel": -0.04892390399844215,
+      "rel_lo": -0.07368837175977118,
+      "rel_hi": -0.01852486138574043,
+      "n": 4142,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "lat95_ms",
+      "h": 4,
+      "crps_a": 27.13808871464476,
+      "crps_b": 29.06427233763655,
+      "rel": -0.057041981627380285,
+      "rel_lo": -0.09120864493951131,
+      "rel_hi": -0.020223062779083253,
+      "n": 4064,
+      "significant_gain": true
+    },
+    {
+      "group": "seeds 6-10 (batched)",
+      "target": "lat95_ms",
+      "h": 5,
+      "crps_a": 29.15600428769945,
+      "crps_b": 31.811433970942545,
+      "rel": -0.07847069100412978,
+      "rel_lo": -0.11371740142252841,
+      "rel_hi": -0.039109325193337284,
+      "n": 3982,
+      "significant_gain": true
+    }
+  ]
+}

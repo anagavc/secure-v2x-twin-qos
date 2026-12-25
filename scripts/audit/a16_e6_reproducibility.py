@@ -1,0 +1,194 @@
+"""Item 16: reproducibility of the e6_gate table and the file-order effect.
+
+07-e6-v2 (behind e6_gate.tex) listed its data files in numeric seed order (seed1..seed10). The
+round-2 e6r2 runs used a shell glob, which sorts as text (seed1, seed10, seed2, ...). LightGBM's
+row bagging draws rows by position, so the two orders give slightly different models.
+
+Input: the per-row CRPS dumps of runs-jtit/a14 (scripts/sweeps/e6r2_dump.sh): gate-v2 (glob
+order, round-2 config) and gate-v2-e6order (the same config with the files in seed order).
+For each, the M1 CRPS of twin, gated twin (D1+D2 at 0.5%) and fallback is compared with
+07-e6-v2's metrics.json cell by cell (scenario, subset, target, horizon), and the e6_gate table
+is rebuilt the way scripts/figures/tab_jtit.py builds it. Writes a16_e6_reproducibility.json
+and a16_e6_reproducibility.md.
+"""
+
+import json
+
+import pandas as pd
+import yaml
+from _common import HOME, OUT, write
+
+R = OUT.parent
+DUMP = HOME / "runs-jtit/a14"
+GATE = "D1+D2@0.005"
+TARGETS = ("pdr", "delay_ms", "lat95_ms")
+ATTACKS = ("S1-offset25", "S1-offset10", "S2-drag1")
+COL = {"twin": "crps_twin", "gated": f"crps_gated|{GATE}", "fallback": "crps_fallback"}
+# rows of e6_gate.tex: (scenario, subset, variant)
+TABLE = [("clean", "all", "gated"), ("clean", "all", "fallback")] + [
+    (sc, sub, v)
+    for sc in ATTACKS
+    for sub, v in (
+        ("under_attack", "gated"),
+        ("under_attack", "fallback"),
+        ("honest_cars", "gated"),
+    )
+]
+
+
+def subset(rows: pd.DataFrame, sc: str, which: str) -> pd.DataFrame:
+    r = rows[rows["scenario"] == sc]
+    if which == "under_attack":
+        return r[r["attacked"]]
+    if which == "honest_cars":
+        return r[~r["attacked_car"]]
+    return r
+
+
+def cell_means(rows: pd.DataFrame, m: pd.DataFrame) -> pd.DataFrame:
+    """Mean CRPS of the dump per 07-e6-v2 metrics cell, next to the stored value."""
+    out = []
+    for (sc, sub, t, h, v), x in m.groupby(["scenario", "subset", "target", "h", "variant"]):
+        if sc not in ("clean", *ATTACKS) or sub not in ("all", "under_attack", "honest_cars"):
+            continue
+        r = subset(rows, sc, sub)
+        r = r[(r["target"] == t) & (r["h"] == h)]
+        if len(r) != int(x["n"].iloc[0]):
+            raise SystemExit(f"row count differs for {sc} {sub} {t} {h}")
+        key = dict(scenario=sc, subset=sub, target=t, h=h, variant=v)
+        stored = float(x["crps"].iloc[0])
+        out.append({**key, "stored": stored, "rerun": float(r[COL[v]].astype(float).mean())})
+    return pd.DataFrame(out)
+
+
+def table(c: pd.DataFrame, col: str) -> dict:
+    """e6_gate.tex cells: per target, 100 (mean over h of variant - of twin) / twin."""
+    g = c.groupby(["scenario", "subset", "target", "variant"])[col].mean()
+    return {
+        f"{sc}/{sub}/{v}": {
+            t: round(
+                float(
+                    100 * (g[(sc, sub, t, v)] - g[(sc, sub, t, "twin")]) / g[(sc, sub, t, "twin")]
+                ),
+                4,
+            )
+            for t in TARGETS
+        }  # fmt: skip
+        for sc, sub, v in TABLE
+    }
+
+
+m = pd.DataFrame(json.loads((R / "07-e6-v2/metrics.json").read_text()))
+m = m[(m["pair"] == "M1") & (m["calibration"] == "none") & m["variant"].isin(list(COL))]
+stored = None
+res = {}
+for block, order in (("gate-v2", "glob (seed1, seed10, seed2, ..., seed9)"),
+                     ("gate-v2-e6order", "numeric (seed1, seed2, ..., seed10)")):  # fmt: skip
+    rd = sorted((DUMP / block).glob("e6r2/*/rows.parquet"))[-1].parent
+    cfg = yaml.safe_load((rd / "config.yaml").read_text())
+    files = [p.rsplit("/", 1)[-1] for p in cfg["data"]["paths"]]
+    c = cell_means(pd.read_parquet(rd / "rows.parquet"), m)
+    rel = (c["rerun"] / c["stored"] - 1).abs()
+    stored = stored or table(c, "stored")
+    t = table(c, "rerun")
+    diff = max(abs(t[k][x] - stored[k][x]) for k in t for x in TARGETS)
+    printed = sum(round(t[k][x], 1) != round(stored[k][x], 1) for k in t for x in TARGETS)
+    res[block] = {
+        "rerun": str(rd),
+        "file_order": order,
+        "clean_files": files,
+        "cells_compared": len(c),
+        "max_relative_crps_difference": float(rel.max()),
+        "median_relative_crps_difference": float(rel.median()),
+        "table_max_abs_difference_pp": round(float(diff), 4),
+        "table_cells_that_print_differently": int(printed),
+        "e6_gate_table": t,
+    }
+if res["gate-v2-e6order"]["max_relative_crps_difference"] > 1e-5:
+    raise SystemExit("e6order re-run does not reproduce 07-e6-v2")
+
+payload = {
+    "item": "Reproducibility of e6_gate: LightGBM depends on training-row order",
+    "stored_run": "results-jtit/07-e6-v2 (runs-jtit/07-e6-v2/e6/20261201-114014_0)",
+    "e6_gate_table_stored": stored,
+    "blocks": res,
+}
+write("a16_e6_reproducibility.json", payload)
+
+g, e = res["gate-v2"], res["gate-v2-e6order"]
+lines = [
+    "# a16: reproducing the e6_gate table (file order and LightGBM)",
+    "",
+    "Generated by scripts/audit/a16_e6_reproducibility.py from a16_e6_reproducibility.json.",
+    "",
+    "## What differs",
+    "",
+    "07-e6-v2, the run behind `e6_gate.tex`, listed its ten clean and attacked data files in",
+    "numeric seed order (seed1, seed2, ..., seed10; see results-jtit/07-e6-v2/run.txt).",
+    "The round-2 e6r2 runs (scripts/sweeps/round2.sh) passed a shell glob,",
+    "`scenA-seed*.parquet`, which sorts",
+    "as text: seed1, seed10, seed2, ..., seed9. The files are concatenated in the order given, so",
+    "the training rows come in a different order. The quantile LightGBM models use row bagging",
+    "(subsample 0.8, subsample_freq 1, src/qostwin/models/lgbm_quantile.py), which draws rows by",
+    "position with a fixed seed, so a different row order bags different rows and gives slightly",
+    "different models and CRPS values. Data, seeds, the time-based splits, detectors and",
+    "hyperparameters are otherwise identical.",
+    "",
+    "## Proof",
+    "",
+    "Both orders were re-run with the public e6r2 code and the round-2 gate-v2 config",
+    "(scripts/sweeps/e6r2_dump.sh, blocks `gate-v2` and `gate-v2-e6order`; the second only",
+    "reorders the file lists, via scripts/sweeps/seed_order.py). Each M1 CRPS cell (scenario,",
+    "subset, target, horizon; twin, gated D1+D2 at 0.5%, fallback) was compared with",
+    "07-e6-v2/metrics.json:",
+    "",
+    "| re-run | file order | cells | max rel. CRPS diff | median | max table diff (pp) "
+    "| table cells printed differently |",
+    "|---|---|---|---|---|---|---|",
+]
+for b, x in res.items():
+    lines.append(
+        f"| {b} | {x['file_order']} | {x['cells_compared']} | "
+        f"{x['max_relative_crps_difference']:.1e} | {x['median_relative_crps_difference']:.1e} | "
+        f"{x['table_max_abs_difference_pp']:.2f} | "
+        f"{x['table_cells_that_print_differently']} of {3 * len(TABLE)} |"
+    )
+lines += [
+    "",
+    f"The numeric order reproduces every one of the {e['cells_compared']} cells to float32",
+    "precision of the row dump, so `e6_gate.tex` is reproduced exactly. The glob order does not",
+    f"(up to {100 * g['max_relative_crps_difference']:.1f}% per cell). The gate-v2 glob re-run in",
+    "turn reproduces the stored round-2 gate records exactly (checked in",
+    "scripts/audit/a14_crps_episode_cis.py), so the round-2 tables are reproducible in their own",
+    "order. The difference is the file order alone.",
+    "",
+    "## How to reproduce e6_gate with the public code",
+    "",
+    "List the files in numeric seed order; do not use a bare `scenA-seed*.parquet` glob.",
+    "",
+    "```bash",
+    "D=<datasets-jtit>   # clean/, S1-offset25/, S1-offset10/, S2-drag1/",
+    'f() { for s in $(seq 1 10); do echo "$D/$1/scenA-seed$s.parquet"; done; }',
+    "python -m qostwin.run --experiment e6 --out-root runs \\",
+    "  --data $(f clean) --attack S1-offset25 $(f S1-offset25) \\",
+    "  --attack S1-offset10 $(f S1-offset10) --attack S2-drag1 $(f S2-drag1)",
+    "mkdir -p res/07-e6-v2 && cp runs/e6/*/metrics.json runs/e6/*/detection.json res/07-e6-v2/",
+    "python scripts/figures/tab_jtit.py --results res --out tables   # writes e6_gate.tex",
+    "```",
+    "",
+    "Or re-run the gate analysis from the round-2 config with `BLOCKS=gate-v2-e6order",
+    "scripts/sweeps/e6r2_dump.sh` and check it with this script.",
+    "",
+    "## Rebuilt e6_gate cells (CRPS change vs twin, %, M1)",
+    "",
+    "| row | stored PDR | Delay | Lat95 | glob PDR | Delay | Lat95 |",
+    "|---|---|---|---|---|---|---|",
+]
+for k, v in stored.items():
+    gg = g["e6_gate_table"][k]
+    lines.append(
+        f"| {k} | " + " | ".join(f"{round(v[t], 1) + 0.0:+.1f}" for t in TARGETS) + " | "
+        + " | ".join(f"{round(gg[t], 1) + 0.0:+.1f}" for t in TARGETS) + " |"
+    )  # fmt: skip
+(OUT / "a16_e6_reproducibility.md").write_text("\n".join(lines) + "\n")
+print("max table diff glob vs stored (pp):", g["table_max_abs_difference_pp"])

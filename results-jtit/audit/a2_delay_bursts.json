@@ -1,0 +1,39 @@
+{
+  "script": "scripts/audit/a2_delay_bursts.py",
+  "made_utc": "2026-12-14T18:08:15Z",
+  "code_commit": "1bab213",
+  "item": "Delay-burst share among PDR < 1 windows, 10-car runs, seeds 1-10, all windows",
+  "inputs": [
+    "<work>/runs-scenario-a/seed1/scenA-seed1-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed2/scenA-seed2-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed3/scenA-seed3-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed4/scenA-seed4-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed5/scenA-seed5-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed6-batched/scenA-seed6-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed7-batched/scenA-seed7-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed8-batched/scenA-seed8-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed9-batched/scenA-seed9-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+    "<work>/runs-scenario-a/seed10-batched/scenA-seed10-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv"
+  ],
+  "n_windows": 51939,
+  "share_raw_pdr_above_1": 0.05502608829588556,
+  "n_pdr_below_1": 15328,
+  "n_pdr_below_1_with_next": 14382,
+  "A_next_rx_exceeds_next_tx": {
+    "definition": "rx(t+1) > tx(t+1)",
+    "share": 0.163815880962314,
+    "n": 2356
+  },
+  "B_next_excess_covers_deficit": {
+    "definition": "rx(t+1) - tx(t+1) >= tx(t) - rx(t)",
+    "share": 0.03490474203865943,
+    "n": 502
+  },
+  "C_packet_weighted": {
+    "definition": "sum(min(max(rx(t+1)-tx(t+1), 0), tx(t)-rx(t))) / sum(tx(t)-rx(t))",
+    "share": 0.011924681799501438,
+    "missing_packets": 1666795,
+    "made_up": 19876
+  },
+  "paper_states": "about 8% (04-setup.tex)"
+}

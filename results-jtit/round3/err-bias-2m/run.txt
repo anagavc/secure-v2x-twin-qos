@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/round3/err-bias-2m/e2/20261215-212924_0/
+status: 0
+wall_s: 1169
+error kind: bias, sigma_p: 2 m, seeds 1 4 7

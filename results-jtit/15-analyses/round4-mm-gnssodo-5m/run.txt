@@ -1,0 +1,3 @@
+run: <work>/runs-jtit/round4/mm-gnssodo-5m/e2/20261219-110126_0/
+status: 0
+data: <work>/runs-scenario-a/datasets-jtit/mm-gnssodo-5m/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/mm-gnssodo-5m/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/mm-gnssodo-5m/scenA-seed7.parquet 

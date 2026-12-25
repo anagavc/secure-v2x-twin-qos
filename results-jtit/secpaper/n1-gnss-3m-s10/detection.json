@@ -1,0 +1,189 @@
+{
+  "thresholds": {
+    "D1": 15.188284518828453,
+    "D2": 2.989539748953975,
+    "D2m": 3.985355648535565
+  },
+  "cal_far": {
+    "D1": 0.004890453834115806,
+    "D2": 0.004988262910798122,
+    "D2m": 0.004988262910798122
+  },
+  "floor_db": -149.16525268554688,
+  "clean": {
+    "D1": {
+      "detection_rate": NaN,
+      "delay_s": NaN,
+      "false_alarm_rate": 0.004756713903478347,
+      "n_episodes": 0.0,
+      "n_clean": 10091.0
+    },
+    "D2": {
+      "detection_rate": NaN,
+      "delay_s": NaN,
+      "false_alarm_rate": 0.0049549103161232785,
+      "n_episodes": 0.0,
+      "n_clean": 10091.0
+    },
+    "D1+D2": {
+      "detection_rate": NaN,
+      "delay_s": NaN,
+      "false_alarm_rate": 0.009711624219601625,
+      "n_episodes": 0.0,
+      "n_clean": 10091.0
+    },
+    "D2m": {
+      "detection_rate": NaN,
+      "delay_s": NaN,
+      "false_alarm_rate": 0.004558517490833416,
+      "n_episodes": 0.0,
+      "n_clean": 10091.0
+    },
+    "D1+D2m": {
+      "detection_rate": NaN,
+      "delay_s": NaN,
+      "false_alarm_rate": 0.009216133187989297,
+      "n_episodes": 0.0,
+      "n_clean": 10091.0
+    },
+    "D1+D2+D2m": {
+      "detection_rate": NaN,
+      "delay_s": NaN,
+      "false_alarm_rate": 0.014171043504112576,
+      "n_episodes": 0.0,
+      "n_clean": 10091.0
+    }
+  },
+  "mm3-S1-offset25": {
+    "D1": {
+      "detection_rate": 0.10416666666666667,
+      "delay_s": 2.0,
+      "false_alarm_rate": 0.004976224704191087,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D2": {
+      "detection_rate": 0.20833333333333334,
+      "delay_s": 9.5,
+      "false_alarm_rate": 0.005086807475395334,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2": {
+      "detection_rate": 0.3125,
+      "delay_s": 8.0,
+      "false_alarm_rate": 0.01006303217958642,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D2m": {
+      "detection_rate": 0.3125,
+      "delay_s": 8.0,
+      "false_alarm_rate": 0.004755059161782594,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2m": {
+      "detection_rate": 0.3541666666666667,
+      "delay_s": 6.0,
+      "false_alarm_rate": 0.009620701094769434,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2+D2m": {
+      "detection_rate": 0.4791666666666667,
+      "delay_s": 6.0,
+      "false_alarm_rate": 0.014707508570164769,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    }
+  },
+  "mm3-S1-offset10": {
+    "D1": {
+      "detection_rate": 0.08333333333333333,
+      "delay_s": 5.0,
+      "false_alarm_rate": 0.004976224704191087,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D2": {
+      "detection_rate": 0.08333333333333333,
+      "delay_s": 12.5,
+      "false_alarm_rate": 0.004865641932986841,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2": {
+      "detection_rate": 0.16666666666666666,
+      "delay_s": 10.0,
+      "false_alarm_rate": 0.009841866637177928,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D2m": {
+      "detection_rate": 0.20833333333333334,
+      "delay_s": 12.5,
+      "false_alarm_rate": 0.004644476390578348,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2m": {
+      "detection_rate": 0.2708333333333333,
+      "delay_s": 8.0,
+      "false_alarm_rate": 0.009510118323565188,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2+D2m": {
+      "detection_rate": 0.3541666666666667,
+      "delay_s": 9.0,
+      "false_alarm_rate": 0.01437576025655203,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    }
+  },
+  "mm3-S2-drag1": {
+    "D1": {
+      "detection_rate": 0.08333333333333333,
+      "delay_s": 6.5,
+      "false_alarm_rate": 0.004976224704191087,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D2": {
+      "detection_rate": 0.16666666666666666,
+      "delay_s": 15.5,
+      "false_alarm_rate": 0.00519739024659958,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2": {
+      "detection_rate": 0.25,
+      "delay_s": 12.5,
+      "false_alarm_rate": 0.010173614950790668,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D2m": {
+      "detection_rate": 0.22916666666666666,
+      "delay_s": 15.0,
+      "false_alarm_rate": 0.004755059161782594,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2m": {
+      "detection_rate": 0.2708333333333333,
+      "delay_s": 14.0,
+      "false_alarm_rate": 0.009620701094769434,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    },
+    "D1+D2+D2m": {
+      "detection_rate": 0.3958333333333333,
+      "delay_s": 13.0,
+      "false_alarm_rate": 0.014818091341369015,
+      "n_episodes": 48.0,
+      "n_clean": 9043.0
+    }
+  }
+}

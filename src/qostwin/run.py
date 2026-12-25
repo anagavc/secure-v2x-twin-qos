@@ -19,8 +19,8 @@ import yaml
 # deadlock. Set before either is imported; override by exporting OMP_NUM_THREADS yourself.
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 
-EXPERIMENTS = ("e1", "e2", "e3", "e4", "e5", "e6", "e6r2")
-IMPLEMENTED = ("e1", "e2", "e5", "e6", "e6r2")
+EXPERIMENTS = ("e1", "e2", "e3", "e4", "e5", "e6", "e6r2", "e6r4", "e6n")
+IMPLEMENTED = ("e1", "e2", "e5", "e6", "e6r2", "e6r4", "e6n")
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -80,9 +80,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.test_data:
         cfg["data"]["test_paths"] = args.test_data
 
-    if args.experiment in ("e6", "e6r2"):
+    if args.experiment in ("e6", "e6r2", "e6r4", "e6n"):
         if args.experiment == "e6":
             from qostwin.experiments.e6 import run_e6 as runner
+        elif args.experiment == "e6n":
+            from qostwin.experiments.e6n import run_e6n as runner
+        elif args.experiment == "e6r4":
+            from qostwin.experiments.e6r4 import run_e6r4 as runner
         else:
             from qostwin.experiments.e6r2 import run_e6r2 as runner
 

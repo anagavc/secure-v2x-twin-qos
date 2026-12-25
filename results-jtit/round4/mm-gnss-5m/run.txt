@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/round4/mm-gnss-5m/e2/20261218-201024_0/
+status: 0
+wall_s: 1278
+error kind: gnss, sigma_p: 5 m, map matched, seeds 1 4 7

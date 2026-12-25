@@ -431,8 +431,9 @@ def fleet_network(results: Path, block: str) -> dict:
     }
 
 
-def fleet_table(results: Path) -> str:
-    """One column per fleet size; E2 (M1 vs B2, ACI) and the gate D1+D2 at 0.5% per check."""
+def fleet_table(results: Path, gate: bool = True) -> str:
+    """One column per fleet size; E2 (M1 vs B2, ACI) and, with ``gate``, the gate D1+D2 at 0.5%
+    per check (``gate=False`` gives the version of the paper without the security part)."""
     cols = {}
     for block, n in FLEETS:
         e2 = sorted((results / block).glob("e2-outage-mondrian/*/metrics.json"))[-1]
@@ -499,6 +500,10 @@ def fleet_table(results: Path) -> str:
             lambda c: f"{c['cov'][('delay_ms', 'regime_degraded@main')]:.3f}",
         ),
         row("\\quad PDR, outage", lambda c: f"{c['cov'][('pdr', 'regime_outage@main')]:.3f}"),
+    ]
+    if not gate:
+        return "\n".join(lines + END)
+    lines += [
         head("Gate (D1+D2, 0.5\\% per check)"),
         row(
             "\\quad Episodes per attack",
@@ -545,6 +550,7 @@ def main() -> None:
         "r2_scale.tex": scale_table,
         "r2_fast.tex": fast_table,
         "r2_fleet.tex": fleet_table,
+        "r2_fleet_core.tex": lambda r: fleet_table(r, gate=False),
     }
     for name, fn in tables.items():
         (args.out / name).write_text(fn(args.results))

@@ -1,0 +1,138 @@
+{
+  "script": "scripts/audit/a7_scalability_tables.py",
+  "made_utc": "2026-12-14T18:10:03Z",
+  "code_commit": "1bab213",
+  "item": "rev_scalability vs r2_fast, per-horizon low-B",
+  "rev_scalability_source": {
+    "file": "results-jtit/11-scalability-lowB/bench.json",
+    "script": "scripts/bench/scalability.py (commit f0702dd, 2 Dec 2026)",
+    "run": "runs-jtit/11-scalability-lowB, finished 2 Dec 2026 10:00 (+01:00), wall 267 s",
+    "positions": "random draws from the pooled forecast positions of all ten seeds, drawn independently for every horizon and cycle (sample_positions)",
+    "cycles": "10 timed cycles after 1 untimed warm-up cycle",
+    "extra_work": "also extracts the short-path flags per solve ('features', 50-70 ms)",
+    "times": {
+      "5": {
+        "median_s": 0.835,
+        "p95_s": 0.88,
+        "raytrace_median_s": 0.794
+      },
+      "10": {
+        "median_s": 0.97,
+        "p95_s": 0.992,
+        "raytrace_median_s": 0.924
+      },
+      "25": {
+        "median_s": 1.562,
+        "p95_s": 1.616,
+        "raytrace_median_s": 1.431
+      },
+      "50": {
+        "median_s": 1.346,
+        "p95_s": 1.916,
+        "raytrace_median_s": 1.169
+      },
+      "100": {
+        "median_s": 4.0,
+        "p95_s": 4.049,
+        "raytrace_median_s": 3.741
+      },
+      "200": {
+        "median_s": 7.14,
+        "p95_s": 7.272,
+        "raytrace_median_s": 6.719
+      }
+    }
+  },
+  "r2_fast_source": {
+    "file": "results-jtit/round2/fast/fast-lowB.json, mode per-horizon",
+    "script": "scripts/bench/scalability_fast.py (commits 04bc5e5 / f4e8518, 5 Dec 2026)",
+    "run": "scripts/sweeps/round2.sh fast, 5 Dec 2026 14:50-16:31 (+01:00)",
+    "positions": "virtual fleet of real consecutive forecast tracks from seeds 1, 4 and 7, reused at different start seconds for large fleets (virtual_fleet)",
+    "cycles": "30 timed cycles after 30 untimed warm-up cycles",
+    "extra_work": "none besides the best server",
+    "times": {
+      "10": {
+        "median_s": 0.79,
+        "p95_s": 0.801,
+        "raytrace_median_s": 0.747
+      },
+      "25": {
+        "median_s": 0.976,
+        "p95_s": 0.987,
+        "raytrace_median_s": 0.909
+      },
+      "50": {
+        "median_s": 1.262,
+        "p95_s": 1.278,
+        "raytrace_median_s": 1.151
+      },
+      "100": {
+        "median_s": 1.797,
+        "p95_s": 1.884,
+        "raytrace_median_s": 1.6
+      },
+      "200": {
+        "median_s": 2.877,
+        "p95_s": 2.911,
+        "raytrace_median_s": 2.518
+      }
+    }
+  },
+  "full_fidelity_for_comparison": {
+    "scalability.py": {
+      "10": {
+        "median_s": 1.855,
+        "p95_s": 1.884,
+        "raytrace_median_s": 1.805
+      },
+      "25": {
+        "median_s": 3.222,
+        "p95_s": 3.297,
+        "raytrace_median_s": 3.083
+      },
+      "50": {
+        "median_s": 5.291,
+        "p95_s": 5.412,
+        "raytrace_median_s": 5.102
+      },
+      "100": {
+        "median_s": 9.313,
+        "p95_s": 9.502,
+        "raytrace_median_s": 9.035
+      },
+      "200": {
+        "median_s": 17.481,
+        "p95_s": 18.431,
+        "raytrace_median_s": 17.041
+      }
+    },
+    "scalability_fast.py per-horizon": {
+      "10": {
+        "median_s": 1.844,
+        "p95_s": 1.896,
+        "raytrace_median_s": 1.798
+      },
+      "25": {
+        "median_s": 3.227,
+        "p95_s": 3.322,
+        "raytrace_median_s": 3.158
+      },
+      "50": {
+        "median_s": 5.047,
+        "p95_s": 5.146,
+        "raytrace_median_s": 4.943
+      },
+      "100": {
+        "median_s": 9.087,
+        "p95_s": 9.235,
+        "raytrace_median_s": 8.893
+      },
+      "200": {
+        "median_s": 17.044,
+        "p95_s": 17.262,
+        "raytrace_median_s": 16.691
+      }
+    }
+  },
+  "finding": "The two tables come from different runs of different scripts, three days apart, with different position sets (random pooled positions vs real tracks of three seeds) and different numbers of timed and warm-up cycles. At full fidelity the two scripts agree; at low-B they do not, and the 11-scalability-lowB run is not even monotone in the fleet size (25 cars slower than 50). That points to run noise or position-dependent solve cost in the 10-cycle run, but the stored outputs do not isolate the cause. The r2_fast run has three times as many timed cycles after a 30-cycle warm-up."
+}

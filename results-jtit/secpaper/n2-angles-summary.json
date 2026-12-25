@@ -1,0 +1,199 @@
+{
+  "N2-serving-offset25": {
+    "n_seeds": 10,
+    "n_episodes": 40,
+    "n_fallback": 11,
+    "median_mismatch_db2": 91.20126233742558,
+    "median_coverage": 0.6666666666666666,
+    "per_seed": {
+      "seed1": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      },
+      "seed2": {
+        "n_episodes": 4,
+        "n_fallback": 2
+      },
+      "seed3": {
+        "n_episodes": 4,
+        "n_fallback": 2
+      },
+      "seed4": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed5": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed6": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      },
+      "seed7": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed8": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      },
+      "seed9": {
+        "n_episodes": 4,
+        "n_fallback": 3
+      },
+      "seed10": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      }
+    }
+  },
+  "N2-serving-drag1": {
+    "n_seeds": 10,
+    "n_episodes": 40,
+    "n_fallback": 1,
+    "median_mismatch_db2": 82.66493955645903,
+    "median_coverage": 0.6333333333333333,
+    "per_seed": {
+      "seed1": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed2": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed3": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed4": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed5": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed6": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed7": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed8": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed9": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      },
+      "seed10": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      }
+    }
+  },
+  "N2-all-offset25": {
+    "n_seeds": 10,
+    "n_episodes": 40,
+    "n_fallback": 11,
+    "median_mismatch_db2": 202.28716157852105,
+    "median_coverage": 0.6666666666666666,
+    "per_seed": {
+      "seed1": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      },
+      "seed2": {
+        "n_episodes": 4,
+        "n_fallback": 2
+      },
+      "seed3": {
+        "n_episodes": 4,
+        "n_fallback": 2
+      },
+      "seed4": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed5": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed6": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      },
+      "seed7": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed8": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      },
+      "seed9": {
+        "n_episodes": 4,
+        "n_fallback": 3
+      },
+      "seed10": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      }
+    }
+  },
+  "N2-all-drag1": {
+    "n_seeds": 10,
+    "n_episodes": 40,
+    "n_fallback": 1,
+    "median_mismatch_db2": 150.50141986514004,
+    "median_coverage": 0.6333333333333333,
+    "per_seed": {
+      "seed1": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed2": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed3": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed4": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed5": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed6": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed7": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed8": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      },
+      "seed9": {
+        "n_episodes": 4,
+        "n_fallback": 1
+      },
+      "seed10": {
+        "n_episodes": 4,
+        "n_fallback": 0
+      }
+    }
+  },
+  "_note": "One row per attack episode in angles-seed*.parquet; medians over non-fallback episodes."
+}

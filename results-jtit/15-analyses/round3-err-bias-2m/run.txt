@@ -1,0 +1,3 @@
+run: <work>/runs-jtit/round3/err-bias-2m/e2/20261215-212924_0/
+status: 0
+data: <work>/runs-scenario-a/datasets-jtit/err-bias-2m/scenA-seed1.parquet <work>/runs-scenario-a/datasets-jtit/err-bias-2m/scenA-seed4.parquet <work>/runs-scenario-a/datasets-jtit/err-bias-2m/scenA-seed7.parquet 

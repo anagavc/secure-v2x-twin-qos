@@ -1,11 +1,38 @@
 {
-  "title": "Security-aware, calibrated QoS forecasting with a V2X network digital twin: code and results",
+  "title": "Calibrated QoS forecasting and report checking with a V2X network digital twin: code and results",
   "upload_type": "software",
   "license": "MIT",
+  "version": "1.1.0",
   "creators": [
-    {"name": "Anaga, Victor", "affiliation": "University of Uyo", "orcid": "0009-0006-0523-4828"},
-    {"name": "Stephen, Bliss U.", "affiliation": "University of Uyo", "orcid": "0000-0002-2535-4492"}
+    {
+      "name": "Anaga, Victor",
+      "affiliation": "University of Uyo",
+      "orcid": "0009-0006-0523-4828"
+    },
+    {
+      "name": "Umoren, Mfonobong Anthony",
+      "affiliation": "University of Uyo"
+    },
+    {
+      "name": "Stephen, Bliss U.",
+      "affiliation": "University of Uyo",
+      "orcid": "0000-0002-2535-4492"
+    },
+    {
+      "name": "Thomas, Sadiq",
+      "affiliation": "Nile University of Nigeria"
+    },
+    {
+      "name": "Asuquo, Philip",
+      "affiliation": "University of Uyo"
+    }
   ],
-  "description": "Code and small result files for the paper 'Security-Aware, Calibrated Packet-Level QoS Forecasting in a V2X Network Digital Twin' (submitted to the Journal of Telecommunications and Information Technology). Simulator output and Parquet datasets are not included; the README explains how to regenerate them.",
-  "keywords": ["network digital twin", "V2X", "QoS forecasting", "conformal prediction", "GPS spoofing"]
+  "description": "Code and small result files for the manuscript 'Detecting False Vehicle Reports in a V2X Network Digital Twin Using Ray Tracing' and the companion manuscript 'Calibrated Packet-Level QoS Forecasting in a V2X Network Digital Twin', both in preparation. Version 1.1.0 adds the multi-cell check, the twin-aware attacker, the urban GNSS runs with map matching and the go/no-go decision analysis. Simulator output and Parquet datasets are not included; the README explains how to regenerate them.",
+  "keywords": [
+    "network digital twin",
+    "V2X",
+    "misbehaviour detection",
+    "GNSS spoofing",
+    "QoS forecasting"
+  ]
 }

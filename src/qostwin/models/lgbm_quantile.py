@@ -23,7 +23,7 @@ class LGBMQuantile:
     """Gradient-boosted quantile regression, one model per level in ``taus``.
 
     Hyperparameters are fixed defaults (``DEFAULT_PARAMS``) that the config can override; any
-    tuning must use the validation split only (project rule). With a validation set, each
+    tuning must use the validation split only (project rules). With a validation set, each
     model stops adding trees once the validation pinball loss stops improving.
     """
 

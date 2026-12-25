@@ -87,6 +87,21 @@ def test_position_error_has_the_requested_standard_deviation(kind):
     assert np.std(err) == pytest.approx(2.0, rel=0.08)
 
 
+@pytest.mark.parametrize("kind", ["gnss", "gnss_odo"])
+def test_realistic_position_errors(kind):
+    # one long straight track per car; the gnss error has standard deviation sigma_p, and the
+    # fused track (GNSS + odometry) is no worse than the fixes it fuses
+    tracks = straight_tracks(60, 600)
+    gnss = add_position_error(tracks, "gnss", sigma_p=3.0, seed=4)
+    out = add_position_error(tracks, kind, sigma_p=3.0, seed=4)
+    err = np.hypot(out["x"] - tracks["x"], out["y"] - tracks["y"])
+    err_gnss = np.hypot(gnss["x"] - tracks["x"], gnss["y"] - tracks["y"])
+    if kind == "gnss":
+        assert np.std(out["x"] - tracks["x"]) == pytest.approx(3.0, rel=0.15)
+    else:
+        assert np.median(err) <= np.median(err_gnss) * 1.05
+
+
 def test_gaussian_error_reproduces_add_position_noise():
     from qostwin.sim.noise import add_position_noise
 

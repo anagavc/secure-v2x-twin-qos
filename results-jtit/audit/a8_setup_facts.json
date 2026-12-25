@@ -1,0 +1,513 @@
+{
+  "script": "scripts/audit/a8_setup_facts.py",
+  "made_utc": "2026-12-14T18:18:43Z",
+  "code_commit": "c958c64",
+  "item": "Setup facts a-k",
+  "facts": {
+    "a_no_path_share_serving_links": {
+      "definition": "share of FlowMonitor rows (vehicle-seconds with a serving cell) with Gain = -300 dB (no ray-traced path on the serving link); also target_no_path of the E1 data sets (datasets-v3, all horizons), which is what the learner sees",
+      "inputs": [
+        "<work>/runs-scenario-a/seed1/scenA-seed1-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed2/scenA-seed2-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed3/scenA-seed3-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed4/scenA-seed4-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed5/scenA-seed5-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed6-batched/scenA-seed6-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed7-batched/scenA-seed7-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed8-batched/scenA-seed8-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed9-batched/scenA-seed9-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed10-batched/scenA-seed10-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/datasets-v3/scenA-seed{1..10}.parquet"
+      ],
+      "flowmonitor_per_seed": {
+        "1": 0.1194,
+        "2": 0.1126,
+        "3": 0.1153,
+        "4": 0.1087,
+        "5": 0.1199,
+        "6": 0.1072,
+        "7": 0.1242,
+        "8": 0.1168,
+        "9": 0.1137,
+        "10": 0.1076
+      },
+      "flowmonitor_range": [
+        0.1072,
+        0.1242
+      ],
+      "datasets_target_no_path_per_seed": {
+        "1": 0.1218,
+        "2": 0.1153,
+        "3": 0.1181,
+        "4": 0.1112,
+        "5": 0.1214,
+        "6": 0.1094,
+        "7": 0.1271,
+        "8": 0.1196,
+        "9": 0.1163,
+        "10": 0.1094
+      },
+      "paper": "11 to 13%"
+    },
+    "b_vehicle_seconds_and_samples": {
+      "definition": "FlowMonitor rows per run (out of 10 cars x 600 s = 6000); samples = rows loaded by the E1 run behind the tables (all five horizons, ten seeds)",
+      "inputs": [
+        "<work>/runs-scenario-a/seed1/scenA-seed1-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed2/scenA-seed2-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed3/scenA-seed3-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed4/scenA-seed4-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed5/scenA-seed5-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed6-batched/scenA-seed6-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed7-batched/scenA-seed7-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed8-batched/scenA-seed8-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed9-batched/scenA-seed9-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed10-batched/scenA-seed10-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-v3/e1-rescored/e1/20261029-231237_0/log.txt"
+      ],
+      "vehicle_seconds_per_seed": {
+        "1": 5309,
+        "2": 5144,
+        "3": 5005,
+        "4": 5224,
+        "5": 5246,
+        "6": 5270,
+        "7": 5208,
+        "8": 5144,
+        "9": 5128,
+        "10": 5261
+      },
+      "vehicle_seconds_mean": 5193.9,
+      "samples_total": 246766,
+      "samples_per_seed_datasets_v3": {
+        "1": 25286,
+        "2": 24404,
+        "3": 23698,
+        "4": 24758,
+        "5": 24977,
+        "6": 25113,
+        "7": 24675,
+        "8": 24363,
+        "9": 24446,
+        "10": 25046
+      },
+      "paper": "about 5,200 vehicle-seconds; about 247,000 samples"
+    },
+    "c_pdr_exactly_1": {
+      "definition": "E1: share of main test rows (target pdr, one model, all horizons) with y = 1; all windows: share of FlowMonitor windows with tx > 0 whose PDR clipped at 1 equals 1",
+      "inputs": [
+        "<work>/runs-v3/e1-rescored/e1/20261029-231237_0/predictions.parquet",
+        "<work>/runs-scenario-a/seed1/scenA-seed1-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed2/scenA-seed2-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed3/scenA-seed3-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed4/scenA-seed4-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed5/scenA-seed5-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed6-batched/scenA-seed6-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed7-batched/scenA-seed7-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed8-batched/scenA-seed8-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed9-batched/scenA-seed9-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed10-batched/scenA-seed10-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv"
+      ],
+      "e1_test_share": 0.8139513064690154,
+      "e1_test_share_per_h": {
+        "1": 0.8143,
+        "2": 0.8133,
+        "3": 0.8124,
+        "4": 0.8139,
+        "5": 0.8159
+      },
+      "all_windows_share": 0.704884576137392,
+      "paper": "over 81% of test windows; over 80% of all windows"
+    },
+    "d_handover_pdr": {
+      "definition": "mean clipped PDR of windows whose serving cell differs from the vehicle's previous logged window, vs all other windows (tx > 0)",
+      "inputs": [
+        "<work>/runs-scenario-a/seed1/scenA-seed1-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed2/scenA-seed2-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed3/scenA-seed3-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed4/scenA-seed4-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed5/scenA-seed5-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed6-batched/scenA-seed6-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed7-batched/scenA-seed7-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed8-batched/scenA-seed8-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed9-batched/scenA-seed9-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed10-batched/scenA-seed10-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv"
+      ],
+      "handover_windows": 2223,
+      "mean_pdr_handover": 0.6004949660475976,
+      "mean_pdr_other": 0.8112176120474429,
+      "paper": "0.60 vs 0.81"
+    },
+    "e_validation_60s": {
+      "definition": "seed 1, 60 s, per-vehicle (ref) vs batched scene updates: Sionna log link-seconds with a path in both runs and a different path gain (> 1e-6 dB); FlowMonitor columns equal in every common row",
+      "inputs": [
+        "<work>/runs-scenario-a/validation-batched/ref",
+        "<work>/runs-scenario-a/validation-batched/batched",
+        "runs-scenario-a/analysis/compare_batched.py (same method)"
+      ],
+      "link_seconds_with_path_in_both": 607,
+      "differing": 41,
+      "share": 0.06754530477759473,
+      "flowmonitor_rows_common": 473,
+      "flowmonitor_rows": [
+        473,
+        473
+      ],
+      "identical_per_column": {
+        "DeltaTxPackets": true,
+        "DeltaRxPackets": true,
+        "ThroughputKbps": true,
+        "IntervalLossRate": true
+      },
+      "paper": "41 of 607 (7%); identical packet counts, throughput and loss"
+    },
+    "f_run_times": {
+      "definition": "wall time from START to NS3_DONE in each run's timing.txt; E1 from the first to the last line of the E1 log",
+      "inputs": [
+        "<work>/runs-scenario-a/seed*/timing.txt",
+        "<work>/runs-scenario-a/validation-batched/ref/timing.txt",
+        "<work>/runs-scenario-a/validation-batched/batched/timing.txt",
+        "<work>/runs-v3/e1-rescored/e1/20261029-231237_0/log.txt"
+      ],
+      "per_seed_s": {
+        "1": 8352.0,
+        "2": 8957.0,
+        "3": 8475.0,
+        "4": 8529.0,
+        "5": 22189.0,
+        "6": 1674.0,
+        "7": 1443.0,
+        "8": 1327.0,
+        "9": 1964.0,
+        "10": 1371.0
+      },
+      "notes": "seed 2 includes about 6 min and seed 5 about 3 h 39 min of the Mac hibernating (runs-scenario-a/README.md); seed 5 is left out of the mean, seed 6 shared the CPU with an E1 run",
+      "unbatched_mean_h_seeds_1_to_4": 2.3828472222222223,
+      "batched_mean_min_seeds_6_to_10": 25.93,
+      "batched_range_min": [
+        22.116666666666667,
+        32.733333333333334
+      ],
+      "speedup_full_runs": 5.513722843553156,
+      "validation_60s_s": {
+        "ref": 916.0,
+        "batched": 150.0
+      },
+      "speedup_validation": 6.1066666666666665,
+      "e1_minutes": 46.56666666666667,
+      "paper": "about six times faster; 2.4 h and 25 min per run; E1 47 min"
+    },
+    "g_e5_new_sites": {
+      "definition": "first 60 s (Time <= 60) of the new-site check run and of each Scenario A run: serving share = FlowMonitor rows / (10 x 60); no-path share among them; short path (LOS flag) share among rows with a path and among all serving rows; median serving Gain over rows with a path. Distances in scene x-y.",
+      "inputs": [
+        "<work>/data/raw/scenario_a_newsites/check60-seed101/scenA-newsites-seed101-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed1/scenA-seed1-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed2/scenA-seed2-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed3/scenA-seed3-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed4/scenA-seed4-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed5/scenA-seed5-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed6-batched/scenA-seed6-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed7-batched/scenA-seed7-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed8-batched/scenA-seed8-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed9-batched/scenA-seed9-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed10-batched/scenA-seed10-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "seed101-batched/run.log"
+      ],
+      "new_sites": {
+        "serving_share": 0.8966666666666666,
+        "no_path_share": 0.1449814126394052,
+        "short_path_share_of_links_with_path": 0.7804347826086957,
+        "short_path_share_of_serving_links": 0.6672862453531598,
+        "median_serving_gain_db": -97.64750000000001
+      },
+      "scenario_a_per_seed": {
+        "1": {
+          "serving_share": 0.8516666666666667,
+          "no_path_share": 0.13894324853228962,
+          "short_path_share_of_links_with_path": 0.9113636363636364,
+          "short_path_share_of_serving_links": 0.7847358121330724,
+          "median_serving_gain_db": -91.37095
+        },
+        "2": {
+          "serving_share": 0.8466666666666667,
+          "no_path_share": 0.13582677165354332,
+          "short_path_share_of_links_with_path": 0.9020501138952164,
+          "short_path_share_of_serving_links": 0.7795275590551181,
+          "median_serving_gain_db": -92.2353
+        },
+        "3": {
+          "serving_share": 0.82,
+          "no_path_share": 0.1483739837398374,
+          "short_path_share_of_links_with_path": 0.8878281622911695,
+          "short_path_share_of_serving_links": 0.7560975609756098,
+          "median_serving_gain_db": -91.7387
+        },
+        "4": {
+          "serving_share": 0.895,
+          "no_path_share": 0.11173184357541899,
+          "short_path_share_of_links_with_path": 0.9182389937106918,
+          "short_path_share_of_serving_links": 0.8156424581005587,
+          "median_serving_gain_db": -91.9957
+        },
+        "5": {
+          "serving_share": 0.9183333333333333,
+          "no_path_share": 0.12341197822141561,
+          "short_path_share_of_links_with_path": 0.9296066252587992,
+          "short_path_share_of_serving_links": 0.8148820326678766,
+          "median_serving_gain_db": -91.997
+        },
+        "6": {
+          "serving_share": 0.825,
+          "no_path_share": 0.10505050505050505,
+          "short_path_share_of_links_with_path": 0.9322799097065463,
+          "short_path_share_of_serving_links": 0.8343434343434344,
+          "median_serving_gain_db": -91.1225
+        },
+        "7": {
+          "serving_share": 0.7966666666666666,
+          "no_path_share": 0.1297071129707113,
+          "short_path_share_of_links_with_path": 0.9038461538461539,
+          "short_path_share_of_serving_links": 0.7866108786610879,
+          "median_serving_gain_db": -92.74725000000001
+        },
+        "8": {
+          "serving_share": 0.97,
+          "no_path_share": 0.10652920962199312,
+          "short_path_share_of_links_with_path": 0.9403846153846154,
+          "short_path_share_of_serving_links": 0.8402061855670103,
+          "median_serving_gain_db": -90.25215
+        },
+        "9": {
+          "serving_share": 0.8466666666666667,
+          "no_path_share": 0.1141732283464567,
+          "short_path_share_of_links_with_path": 0.9222222222222223,
+          "short_path_share_of_serving_links": 0.8169291338582677,
+          "median_serving_gain_db": -91.4306
+        },
+        "10": {
+          "serving_share": 0.96,
+          "no_path_share": 0.11284722222222222,
+          "short_path_share_of_links_with_path": 0.9275929549902152,
+          "short_path_share_of_serving_links": 0.8229166666666666,
+          "median_serving_gain_db": -90.2616
+        }
+      },
+      "scenario_a_ranges": {
+        "serving_share": [
+          0.7966666666666666,
+          0.97
+        ],
+        "no_path_share": [
+          0.10505050505050505,
+          0.1483739837398374
+        ],
+        "short_path_share_of_links_with_path": [
+          0.8878281622911695,
+          0.9403846153846154
+        ],
+        "short_path_share_of_serving_links": [
+          0.7560975609756098,
+          0.8402061855670103
+        ],
+        "median_serving_gain_db": [
+          -92.74725000000001,
+          -90.25215
+        ]
+      },
+      "new_site_positions_and_heights": "50,200,27.65;-200,-200,20.48;0,-250,23.05",
+      "min_distance_new_to_original_m": 154.02921800749363,
+      "rooftops_at_least_12_m": null,
+      "rooftops_reason": "no stored output of the site selection (no list of candidate rooftops or their heights) was found; only the chosen sites are recorded",
+      "paper": "90% serving, 15% without path, vs 80-97% and 11-13%; short path 67% vs 79-84%; median gain about 6 dB lower; >= 150 m; rooftops >= 12 m"
+    },
+    "h_d1_nis_clean_cal": {
+      "definition": "mean atk_nis over the clean calibration block (split == 'cal'), one row per car-second (h = 1), seeds 1-10, as E6 fits D1 on",
+      "inputs": [
+        "<work>/runs-scenario-a/datasets-jtit/clean/scenA-seed{1..10}.parquet"
+      ],
+      "n": 10224,
+      "mean": 17.068014958994823,
+      "median": 0.009715669963961702,
+      "splits_seen": [
+        "cal",
+        "embargo",
+        "test",
+        "train"
+      ],
+      "paper": "about 18 (chi-square(2) mean is 2)"
+    },
+    "i_crps_weighting": {
+      "definition": "Gaussian forecasts N(mu, 1), outcomes y = mu + N(0, 1), 20000 draws, seed 0; closed-form CRPS vs the 13-level quantile CRPS with equal weights (2 x mean pinball loss) and with the spacing weights of crps_from_quantiles",
+      "inputs": [
+        "src/qostwin/eval/metrics.py"
+      ],
+      "exact": 0.567886464725059,
+      "equal_weights": 0.4804336121829918,
+      "spacing_weights": 0.5659947260998807,
+      "equal_understates_by": 0.15399707155268672,
+      "spacing_error": -0.0033311916072770176,
+      "paper": "equal weights understate by about 15%; spacing weights within 1%"
+    },
+    "j_rt_ms_per_forecast_e2": {
+      "definition": "E2 reference twin (sigma_p = 0): total solve time from twin_raytrace_s0.log divided by forecasts (car, t, h); also the median per forecast of rt_time_ms summed over the 3 base stations (as in E4)",
+      "inputs": [
+        "<work>/runs-scenario-a/twin/seed{1..10}/twin_raytrace_s0.log",
+        "<work>/runs-scenario-a/twin/seed{1..10}/twinlog_kalman_s0.parquet"
+      ],
+      "per_seed": {
+        "1": {
+          "solve_total_s": 1034.0,
+          "forecasts": 26545,
+          "ms_per_forecast_total": 38.95272179318139,
+          "ms_per_forecast_median": 37.54973437753506
+        },
+        "2": {
+          "solve_total_s": 1210.1,
+          "forecasts": 25720,
+          "ms_per_forecast_total": 47.048989113530325,
+          "ms_per_forecast_median": 42.37018288565903
+        },
+        "3": {
+          "solve_total_s": 1036.0,
+          "forecasts": 25025,
+          "ms_per_forecast_total": 41.3986013986014,
+          "ms_per_forecast_median": 40.605986109262126
+        },
+        "4": {
+          "solve_total_s": 1065.1,
+          "forecasts": 26120,
+          "ms_per_forecast_total": 40.77718223583461,
+          "ms_per_forecast_median": 39.730374998826946
+        },
+        "5": {
+          "solve_total_s": 1069.5,
+          "forecasts": 26230,
+          "ms_per_forecast_total": 40.77392298894396,
+          "ms_per_forecast_median": 39.865773112978786
+        },
+        "6": {
+          "solve_total_s": 1104.7,
+          "forecasts": 26350,
+          "ms_per_forecast_total": 41.92409867172675,
+          "ms_per_forecast_median": 40.92552079819143
+        },
+        "7": {
+          "solve_total_s": 1096.3,
+          "forecasts": 26040,
+          "ms_per_forecast_total": 42.10061443932412,
+          "ms_per_forecast_median": 40.87287033649368
+        },
+        "8": {
+          "solve_total_s": 1046.5,
+          "forecasts": 25720,
+          "ms_per_forecast_total": 40.68818040435459,
+          "ms_per_forecast_median": 40.10950829833746
+        },
+        "9": {
+          "solve_total_s": 1046.3,
+          "forecasts": 25640,
+          "ms_per_forecast_total": 40.80733229329173,
+          "ms_per_forecast_median": 40.05235645066326
+        },
+        "10": {
+          "solve_total_s": 1050.3,
+          "forecasts": 26305,
+          "ms_per_forecast_total": 39.9277703858582,
+          "ms_per_forecast_median": 39.04222222303765
+        }
+      },
+      "mean_ms_per_forecast_total": 41.4399413724647,
+      "median_of_seed_medians": 40.080932374500364,
+      "paper": "about 41 ms"
+    },
+    "k_scenario": {
+      "inputs": [
+        "ns3-rt-mobility/src/sionna/examples/pilot-sionna-example.cc",
+        "runs-scenario-a/run_scenario_a.sh",
+        "<work>/runs-scenario-a/seed1/scenA-seed1-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed2/scenA-seed2-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed3/scenA-seed3-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed4/scenA-seed4-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed5/scenA-seed5-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed6-batched/scenA-seed6-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed7-batched/scenA-seed7-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed8-batched/scenA-seed8-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed9-batched/scenA-seed9-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv",
+        "<work>/runs-scenario-a/seed10-batched/scenA-seed10-flowmonitor-hour08-varyingPktSize900-60MBs-100RBs-3enb-30dbm.csv"
+      ],
+      "enb_positions_in_code": [
+        [
+          "75",
+          "-3",
+          "29"
+        ],
+        [
+          "-75",
+          "-110",
+          "29"
+        ],
+        [
+          "230",
+          "-190",
+          "30"
+        ]
+      ],
+      "remote_host_link": "60 Mb/s",
+      "base_speed_kmh": "60.0",
+      "group_speed_factors": "uw, ue x0.5; mw, me x0.9; lw, le x1.2 (simulateUEPaths calls)",
+      "group_shares_10_cars": "uw 2, ue 4, mw 1, me 1, lw 1, le 1 (0.2/rest/0.15/0.15/0.1/0.1, truncated)",
+      "cars_per_median_speed_per_seed": {
+        "1": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "2": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "3": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "4": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "5": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "6": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "7": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "8": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "9": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        },
+        "10": {
+          "30": 6,
+          "54": 2,
+          "72": 2
+        }
+      },
+      "paper": "6 at 30, 2 at 54, 2 at 72 km/h; 60 Mb/s; eNBs (75,-3), (-75,-110), (230,-190) at 29-30 m"
+    }
+  }
+}

@@ -11,7 +11,12 @@ propagation; use ``--every`` to thin seconds.
     python scripts/data/make_twin_queries.py --flowmonitor <run>.csv --run-id scenA-seed1 \\
         --forecaster kalman --sigma-p 1.0 --out data/twin/scenA-seed1_kalman_s1.0.parquet
 
-Error models other than independent Gaussian noise: ``--error-kind bias|ar1|student``.
+Error models other than independent Gaussian noise: ``--error-kind bias|ar1|student|gnss|gnss_odo``.
+With ``--map-match`` the reported track (after error and attacks) is snapped to the scenario's
+road segments (qostwin.sim.mapmatch) before the forecaster, the D1 NIS and ``x_rep, y_rep``.
+
+With ``--attack-angles`` the episodes keep their schedule but take the directions chosen by
+``mimic_angles.py`` (the twin-aware attacker of experiment N2).
 
 Position attacks (security experiments): ``--attack offset|drag`` falsifies the reported track
 of ``--attack-cars`` cars in episodes of ``--attack-duration`` seconds from the start of the test
@@ -33,12 +38,15 @@ import argparse
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 
 from qostwin.data.horizon import HORIZONS
 from qostwin.data.source_a import load_flowmonitor
 from qostwin.security.detect import kalman_nis
 from qostwin.sim.attacks import apply_position_attacks, schedule_attacks
 from qostwin.sim.forecaster import ConstantVelocity, KalmanCV, forecast_lagged
+from qostwin.sim.mapmatch import map_match
+from qostwin.sim.mimic import apply_angles
 from qostwin.sim.noise import ERROR_KINDS, add_position_error, sample_positions
 from qostwin.sim.raytrace import forecast_heading
 from qostwin.sim.twin_log import make_queries
@@ -72,6 +80,15 @@ def main() -> None:
         action="store_true",
         help="attack all chosen cars at the same times and in the same direction",
     )
+    parser.add_argument(
+        "--attack-angles",
+        type=Path,
+        default=None,
+        help="per-episode directions (car_id, start, angle_deg) from mimic_angles.py",
+    )
+    parser.add_argument(
+        "--map-match", action="store_true", help="snap reported positions to the road segments"
+    )
     parser.add_argument("--test-from-frac", type=float, default=0.8)
     parser.add_argument(
         "--only-test", action="store_true", help="query only decision seconds of the test block"
@@ -99,10 +116,14 @@ def main() -> None:
             seed=args.seed,
             coordinated=args.attack_coordinated,
         )
+        if args.attack_angles is not None:  # twin-aware attacker (N2): chosen directions
+            episodes = apply_angles(episodes, pd.read_parquet(args.attack_angles.expanduser()))
         tracks = apply_position_attacks(tracks, episodes)
         print(f"{len(episodes)} attack episodes on {len({e.car_id for e in episodes})} cars")
     else:
         tracks = tracks.assign(attacked=False)
+    if args.map_match:
+        tracks = map_match(tracks)
     nis = kalman_nis(tracks, KalmanCV(pos_std=max(args.sigma_p, 0.5)))
     # The reported positions (with error and attack) are also what the learner sees as its
     # current-position features: attach_twin.py --reported-positions puts them in now_x, now_y.

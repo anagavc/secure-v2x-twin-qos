@@ -1,0 +1,37 @@
+{
+  "script": "scripts/audit/a10_antenna_rerun.py",
+  "made_utc": "2026-12-14T18:40:42Z",
+  "code_commit": "f8a31eb",
+  "item": "Antenna sanity check rerun (first 15 s of seed 1)",
+  "inputs": [
+    "<work>/runs-jtit/audit-a10/iso-seed1.parquet",
+    "<work>/runs-jtit/audit-a10/tr38901-seed1.parquet",
+    "<work>/runs-scenario-a/twin/seed1/twinlog_kalman_s0.parquet",
+    "<work>/runs-scenario-a/datasets-jtit/mismatch-antenna/log-seed1.parquet"
+  ],
+  "rerun_isotropic_vs_reference_log": {
+    "rows": 1875,
+    "links_with_path_in_both": 656,
+    "share_exactly_equal": 0.9695121951219512,
+    "share_within_0p01_db": 0.9969512195121951,
+    "max_abs_diff_db": 5.5563201904296875,
+    "path_flag_agreement": 1.0,
+    "los_flag_agreement": 1.0
+  },
+  "rerun_tr38901_vs_mismatch_log": {
+    "rows": 1875,
+    "links_with_path_in_both": 656,
+    "share_exactly_equal": 0.9451219512195121,
+    "share_within_0p01_db": 0.9984756097560976,
+    "max_abs_diff_db": 5.543907165527344,
+    "path_flag_agreement": 1.0,
+    "los_flag_agreement": 1.0
+  },
+  "tr38901_minus_isotropic_db_links_with_iso_path": {
+    "n": 656,
+    "mean": -10.379857063293457,
+    "p5": -22.00000762939453,
+    "p95": 7.831972122192383
+  },
+  "note": "the 15 s subset only; the full-data differences are in a3_antenna_mismatch.json"
+}

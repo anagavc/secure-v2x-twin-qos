@@ -1,0 +1,139 @@
+experiment: e6n
+data:
+  paths:
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed2.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed3.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed5.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed6.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed7.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed8.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed9.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/clean/scenA-seed10.parquet
+attacks:
+  S1-offset25:
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed2.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed3.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed5.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed6.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed7.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed8.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed9.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset25/scenA-seed10.parquet
+  S1-offset10:
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed2.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed3.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed5.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed6.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed7.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed8.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed9.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S1-offset10/scenA-seed10.parquet
+  S2-drag1:
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed2.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed3.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed5.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed6.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed7.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed8.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed9.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/S2-drag1/scenA-seed10.parquet
+  N2-serving-offset25:
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed2.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed3.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed5.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed6.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed7.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed8.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed9.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-offset25/scenA-seed10.parquet
+  N2-serving-drag1:
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed2.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed3.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed5.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed6.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed7.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed8.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed9.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-serving-drag1/scenA-seed10.parquet
+  N2-all-offset25:
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed2.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed3.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed5.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed6.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed7.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed8.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed9.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-offset25/scenA-seed10.parquet
+  N2-all-drag1:
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed1.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed2.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed3.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed4.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed5.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed6.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed7.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed8.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed9.parquet
+  - <work>/runs-scenario-a/datasets-jtit/mc/N2-all-drag1/scenA-seed10.parquet
+targets:
+- pdr
+- delay_ms
+- lat95_ms
+horizons:
+- 1
+- 2
+- 3
+- 4
+- 5
+val_fraction: 0.2
+taus: null
+gate_hold_s: 10
+multicell: true
+floor_margin_db: 10.0
+detectors:
+  false_alarm_rate: 0.005
+  d1_drift: 1.5
+  d2_drift: 1.0
+models:
+- id: M1
+  twin:
+    kind: lgbm_quantile
+    use_twin: true
+  fallback:
+    kind: lgbm_quantile
+decisions:
+- id: pdr95
+  target: pdr
+  kind: lower
+  tau: 0.1
+  threshold: 0.95
+- id: delay-q75
+  target: delay_ms
+  kind: upper
+  tau: 0.9
+  train_quantile: 0.75
+- id: delay-q90
+  target: delay_ms
+  kind: upper
+  tau: 0.9
+  train_quantile: 0.9
+- id: lat95-q90
+  target: lat95_ms
+  kind: upper
+  tau: 0.9
+  train_quantile: 0.9
+seed: 0

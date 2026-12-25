@@ -1,0 +1,222 @@
+{
+  "script": "scripts/audit/a16_e6_reproducibility.py",
+  "made_utc": "2026-12-18T15:03:26Z",
+  "code_commit": "4e21d95",
+  "item": "Reproducibility of e6_gate: LightGBM depends on training-row order",
+  "stored_run": "results-jtit/07-e6-v2 (runs-jtit/07-e6-v2/e6/20261201-114014_0)",
+  "e6_gate_table_stored": {
+    "clean/all/gated": {
+      "pdr": 0.1141,
+      "delay_ms": 0.1563,
+      "lat95_ms": 0.1961
+    },
+    "clean/all/fallback": {
+      "pdr": 2.2839,
+      "delay_ms": 3.3546,
+      "lat95_ms": 3.0364
+    },
+    "S1-offset25/under_attack/gated": {
+      "pdr": -2.5419,
+      "delay_ms": -4.2713,
+      "lat95_ms": -6.2417
+    },
+    "S1-offset25/under_attack/fallback": {
+      "pdr": -7.5187,
+      "delay_ms": -9.9898,
+      "lat95_ms": -12.3613
+    },
+    "S1-offset25/honest_cars/gated": {
+      "pdr": 0.1786,
+      "delay_ms": 0.1168,
+      "lat95_ms": 0.1003
+    },
+    "S1-offset10/under_attack/gated": {
+      "pdr": -0.8275,
+      "delay_ms": -2.9675,
+      "lat95_ms": -3.7599
+    },
+    "S1-offset10/under_attack/fallback": {
+      "pdr": -5.3106,
+      "delay_ms": -8.1686,
+      "lat95_ms": -10.0591
+    },
+    "S1-offset10/honest_cars/gated": {
+      "pdr": 0.1785,
+      "delay_ms": 0.1215,
+      "lat95_ms": 0.0997
+    },
+    "S2-drag1/under_attack/gated": {
+      "pdr": -2.2896,
+      "delay_ms": -3.5016,
+      "lat95_ms": -4.9092
+    },
+    "S2-drag1/under_attack/fallback": {
+      "pdr": -6.1804,
+      "delay_ms": -8.8482,
+      "lat95_ms": -10.5629
+    },
+    "S2-drag1/honest_cars/gated": {
+      "pdr": 0.1785,
+      "delay_ms": 0.1167,
+      "lat95_ms": 0.1005
+    }
+  },
+  "blocks": {
+    "gate-v2": {
+      "rerun": "<work>/runs-jtit/a14/gate-v2/e6r2/20261214-195207_0",
+      "file_order": "glob (seed1, seed10, seed2, ..., seed9)",
+      "clean_files": [
+        "scenA-seed1.parquet",
+        "scenA-seed10.parquet",
+        "scenA-seed2.parquet",
+        "scenA-seed3.parquet",
+        "scenA-seed4.parquet",
+        "scenA-seed5.parquet",
+        "scenA-seed6.parquet",
+        "scenA-seed7.parquet",
+        "scenA-seed8.parquet",
+        "scenA-seed9.parquet"
+      ],
+      "cells_compared": 495,
+      "max_relative_crps_difference": 0.03161518989143208,
+      "median_relative_crps_difference": 0.005650851111593136,
+      "table_max_abs_difference_pp": 0.9473,
+      "table_cells_that_print_differently": 26,
+      "e6_gate_table": {
+        "clean/all/gated": {
+          "pdr": 0.1627,
+          "delay_ms": 0.2401,
+          "lat95_ms": -0.0212
+        },
+        "clean/all/fallback": {
+          "pdr": 2.3606,
+          "delay_ms": 3.4917,
+          "lat95_ms": 2.1078
+        },
+        "S1-offset25/under_attack/gated": {
+          "pdr": -2.2655,
+          "delay_ms": -3.9189,
+          "lat95_ms": -6.0734
+        },
+        "S1-offset25/under_attack/fallback": {
+          "pdr": -7.4731,
+          "delay_ms": -9.5652,
+          "lat95_ms": -12.0473
+        },
+        "S1-offset25/honest_cars/gated": {
+          "pdr": 0.2262,
+          "delay_ms": 0.2012,
+          "lat95_ms": -0.0396
+        },
+        "S1-offset10/under_attack/gated": {
+          "pdr": -0.8173,
+          "delay_ms": -2.6021,
+          "lat95_ms": -3.5512
+        },
+        "S1-offset10/under_attack/fallback": {
+          "pdr": -5.5668,
+          "delay_ms": -7.6199,
+          "lat95_ms": -9.5841
+        },
+        "S1-offset10/honest_cars/gated": {
+          "pdr": 0.2259,
+          "delay_ms": 0.205,
+          "lat95_ms": -0.0432
+        },
+        "S2-drag1/under_attack/gated": {
+          "pdr": -2.151,
+          "delay_ms": -3.3202,
+          "lat95_ms": -4.7374
+        },
+        "S2-drag1/under_attack/fallback": {
+          "pdr": -6.0887,
+          "delay_ms": -7.9009,
+          "lat95_ms": -10.5903
+        },
+        "S2-drag1/honest_cars/gated": {
+          "pdr": 0.2262,
+          "delay_ms": 0.2011,
+          "lat95_ms": -0.0395
+        }
+      }
+    },
+    "gate-v2-e6order": {
+      "rerun": "<work>/runs-jtit/a14/gate-v2-e6order/e6r2/20261215-120610_0",
+      "file_order": "numeric (seed1, seed2, ..., seed10)",
+      "clean_files": [
+        "scenA-seed1.parquet",
+        "scenA-seed2.parquet",
+        "scenA-seed3.parquet",
+        "scenA-seed4.parquet",
+        "scenA-seed5.parquet",
+        "scenA-seed6.parquet",
+        "scenA-seed7.parquet",
+        "scenA-seed8.parquet",
+        "scenA-seed9.parquet",
+        "scenA-seed10.parquet"
+      ],
+      "cells_compared": 495,
+      "max_relative_crps_difference": 1.1145314227078984e-08,
+      "median_relative_crps_difference": 9.79608172357871e-10,
+      "table_max_abs_difference_pp": 0.0,
+      "table_cells_that_print_differently": 0,
+      "e6_gate_table": {
+        "clean/all/gated": {
+          "pdr": 0.1141,
+          "delay_ms": 0.1563,
+          "lat95_ms": 0.1961
+        },
+        "clean/all/fallback": {
+          "pdr": 2.2839,
+          "delay_ms": 3.3546,
+          "lat95_ms": 3.0364
+        },
+        "S1-offset25/under_attack/gated": {
+          "pdr": -2.5419,
+          "delay_ms": -4.2713,
+          "lat95_ms": -6.2417
+        },
+        "S1-offset25/under_attack/fallback": {
+          "pdr": -7.5187,
+          "delay_ms": -9.9898,
+          "lat95_ms": -12.3613
+        },
+        "S1-offset25/honest_cars/gated": {
+          "pdr": 0.1786,
+          "delay_ms": 0.1168,
+          "lat95_ms": 0.1003
+        },
+        "S1-offset10/under_attack/gated": {
+          "pdr": -0.8275,
+          "delay_ms": -2.9675,
+          "lat95_ms": -3.7599
+        },
+        "S1-offset10/under_attack/fallback": {
+          "pdr": -5.3106,
+          "delay_ms": -8.1686,
+          "lat95_ms": -10.0591
+        },
+        "S1-offset10/honest_cars/gated": {
+          "pdr": 0.1785,
+          "delay_ms": 0.1215,
+          "lat95_ms": 0.0997
+        },
+        "S2-drag1/under_attack/gated": {
+          "pdr": -2.2896,
+          "delay_ms": -3.5016,
+          "lat95_ms": -4.9092
+        },
+        "S2-drag1/under_attack/fallback": {
+          "pdr": -6.1804,
+          "delay_ms": -8.8482,
+          "lat95_ms": -10.5629
+        },
+        "S2-drag1/honest_cars/gated": {
+          "pdr": 0.1785,
+          "delay_ms": 0.1167,
+          "lat95_ms": 0.1005
+        }
+      }
+    }
+  }
+}

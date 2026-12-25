@@ -1,0 +1,199 @@
+{
+  "script": "scripts/audit/a12_d2_fleet50.py",
+  "made_utc": "2026-12-14T18:50:11Z",
+  "code_commit": "4ee8469",
+  "item": "Cause of the lower D2 detection rate at 25/50 cars",
+  "seeds": [
+    1,
+    4,
+    7
+  ],
+  "fleets": {
+    "10": {
+      "source": "results-jtit/round2/fleet10-s147/e6r2/20261210-185717_0/detection.json",
+      "cars": 10,
+      "d2_threshold": 2.7405857740585775,
+      "d2_threshold_stored": 2.7405857740585775,
+      "honest_residual_db": {
+        "cal_sd": 4.92179179302876,
+        "cal_iqr": 0.010783264160153294,
+        "cal_p5_p95": [
+          -9.858506658935546,
+          1.5663505340576194
+        ],
+        "test_sd": 4.742154802137057,
+        "test_mean": -0.7331492431462419,
+        "test_mean_abs_z": 0.7872967758545022
+      },
+      "honest_measured_gain_missing_share": 0.0968054211035818,
+      "honest_twin_no_path_share": 0.0,
+      "honest_twin_vs_oracle_bs_differs": 0.05292029686995805,
+      "oracle_bs_changes_per_car_minute": 10.878921682085513,
+      "attacks": {
+        "S1-offset25": {
+          "d2_detection_rate": 0.875,
+          "d2_detection_rate_stored": 0.875,
+          "n_episodes": 16.0,
+          "attacked_rows": 332,
+          "residual_shift_abs_db_median": 7.5252532958984375,
+          "residual_shift_abs_z_median": 1.8214639625082263,
+          "attacked_measured_missing_share": 0.08132530120481928,
+          "attacked_twin_no_path_share": 0.0,
+          "episode_seconds_median": 25.0,
+          "episode_shift_db_median_detected": 7.707281112670898,
+          "episode_shift_db_median_missed": 2.847869873046875,
+          "episode_shift_mann_whitney_p": 0.016666666666666666,
+          "fisher_p_vs_10_cars": 1.0
+        },
+        "S2-drag1": {
+          "d2_detection_rate": 0.8125,
+          "d2_detection_rate_stored": 0.8125,
+          "n_episodes": 16.0,
+          "attacked_rows": 332,
+          "residual_shift_abs_db_median": 5.515712738037109,
+          "residual_shift_abs_z_median": 1.6276103735455414,
+          "attacked_measured_missing_share": 0.08132530120481928,
+          "attacked_twin_no_path_share": 0.0,
+          "episode_seconds_median": 25.0,
+          "episode_shift_db_median_detected": 6.014862060546875,
+          "episode_shift_db_median_missed": 3.254302978515625,
+          "episode_shift_mann_whitney_p": 0.05714285714285714,
+          "fisher_p_vs_10_cars": 1.0
+        }
+      },
+      "network": {
+        "pdr": 0.715092498081447,
+        "delay_mean_ms": 23.51040512805577,
+        "rb_use_mean_per_cell": {
+          "cell1": 0.3547833333333334,
+          "cell2": 0.35463611111111115,
+          "cell3": 0.15627055555555555
+        }
+      }
+    },
+    "25": {
+      "source": "results-jtit/round2/fleet25/e6r2/20261210-140236_0/detection.json",
+      "cars": 25,
+      "d2_threshold": 2.7405857740585775,
+      "d2_threshold_stored": 2.7405857740585775,
+      "honest_residual_db": {
+        "cal_sd": 4.891215001545376,
+        "cal_iqr": 0.009957855224605794,
+        "cal_p5_p95": [
+          -9.395240522460938,
+          1.5669975317382876
+        ],
+        "test_sd": 4.91677083124295,
+        "test_mean": -0.8331950065318163,
+        "test_mean_abs_z": 0.8154024104480915
+      },
+      "honest_measured_gain_missing_share": 0.10712884238064094,
+      "honest_twin_no_path_share": 0.0,
+      "honest_twin_vs_oracle_bs_differs": 0.05611510791366906,
+      "oracle_bs_changes_per_car_minute": 10.667933393485523,
+      "attacks": {
+        "S1-offset25": {
+          "d2_detection_rate": 0.6470588235294118,
+          "d2_detection_rate_stored": 0.6470588235294118,
+          "n_episodes": 17.0,
+          "attacked_rows": 344,
+          "residual_shift_abs_db_median": 6.515281677246094,
+          "residual_shift_abs_z_median": 1.699171176924141,
+          "attacked_measured_missing_share": 0.14825581395348839,
+          "attacked_twin_no_path_share": 0.0,
+          "episode_seconds_median": 22.0,
+          "episode_shift_db_median_detected": 6.607612609863281,
+          "episode_shift_db_median_missed": 5.454418182373047,
+          "episode_shift_mann_whitney_p": 0.2561409179056238,
+          "fisher_p_vs_10_cars": 0.22450309547083744
+        },
+        "S2-drag1": {
+          "d2_detection_rate": 0.6470588235294118,
+          "d2_detection_rate_stored": 0.6470588235294118,
+          "n_episodes": 17.0,
+          "attacked_rows": 344,
+          "residual_shift_abs_db_median": 4.145912170410156,
+          "residual_shift_abs_z_median": 1.4667446638176616,
+          "attacked_measured_missing_share": 0.14825581395348839,
+          "attacked_twin_no_path_share": 0.0,
+          "episode_seconds_median": 22.0,
+          "episode_shift_db_median_detected": 4.2608489990234375,
+          "episode_shift_db_median_missed": 5.630369186401367,
+          "episode_shift_mann_whitney_p": 0.3501939237233355,
+          "fisher_p_vs_10_cars": 0.4384332760306065
+        }
+      },
+      "network": {
+        "pdr": 0.6927035398644158,
+        "delay_mean_ms": 30.62476449218379,
+        "rb_use_mean_per_cell": {
+          "cell1": 0.7760416666666666,
+          "cell2": 0.8787733333333333,
+          "cell3": 0.3825472222222222
+        }
+      }
+    },
+    "50": {
+      "source": "results-jtit/round2/fleet50/e6r2/20261210-181916_0/detection.json",
+      "cars": 50,
+      "d2_threshold": 2.989539748953975,
+      "d2_threshold_stored": 2.989539748953975,
+      "honest_residual_db": {
+        "cal_sd": 4.845252819418514,
+        "cal_iqr": 0.012147131347649776,
+        "cal_p5_p95": [
+          -9.368262707519527,
+          2.5258669067382797
+        ],
+        "test_sd": 4.838552019843796,
+        "test_mean": -0.7574177159410337,
+        "test_mean_abs_z": 0.7962602031224978
+      },
+      "honest_measured_gain_missing_share": 0.10179523871471315,
+      "honest_twin_no_path_share": 0.0,
+      "honest_twin_vs_oracle_bs_differs": 0.057629764537530895,
+      "oracle_bs_changes_per_car_minute": 10.489788119467732,
+      "attacks": {
+        "S1-offset25": {
+          "d2_detection_rate": 0.5882352941176471,
+          "d2_detection_rate_stored": 0.5882352941176471,
+          "n_episodes": 17.0,
+          "attacked_rows": 290,
+          "residual_shift_abs_db_median": 7.744895935058594,
+          "residual_shift_abs_z_median": 1.8809134809759827,
+          "attacked_measured_missing_share": 0.12413793103448276,
+          "attacked_twin_no_path_share": 0.0,
+          "episode_seconds_median": 15.0,
+          "episode_shift_db_median_detected": 9.054636001586914,
+          "episode_shift_db_median_missed": 3.4443435668945312,
+          "episode_shift_mann_whitney_p": 0.0020981853720853086,
+          "fisher_p_vs_10_cars": 0.11753800519095291
+        },
+        "S2-drag1": {
+          "d2_detection_rate": 0.6470588235294118,
+          "d2_detection_rate_stored": 0.6470588235294118,
+          "n_episodes": 17.0,
+          "attacked_rows": 290,
+          "residual_shift_abs_db_median": 5.751625061035156,
+          "residual_shift_abs_z_median": 1.5606635045688009,
+          "attacked_measured_missing_share": 0.12413793103448276,
+          "attacked_twin_no_path_share": 0.0,
+          "episode_seconds_median": 15.0,
+          "episode_shift_db_median_detected": 8.360477447509766,
+          "episode_shift_db_median_missed": 3.6226806640625,
+          "episode_shift_mann_whitney_p": 0.014544279250161603,
+          "fisher_p_vs_10_cars": 0.4384332760306065
+        }
+      },
+      "network": {
+        "pdr": 0.6955890510182076,
+        "delay_mean_ms": 37.714894155707675,
+        "rb_use_mean_per_cell": {
+          "cell1": 0.9893861111111111,
+          "cell2": 0.9947344444444445,
+          "cell3": 0.6910422222222222
+        }
+      }
+    }
+  }
+}

@@ -103,15 +103,26 @@ def robustness_table(results: Path) -> str:
         ("1~m, constant bias", "09-err-bias-1m"),
         ("1~m, correlated (AR(1))", "09-err-ar1-1m"),
         ("1~m, heavy-tailed ($t_3$)", "09-err-student-1m"),
+        ("2~m, constant bias", "round3/err-bias-2m"),
+        ("2~m, correlated (AR(1))", "round3/err-ar1-2m"),
+        ("2~m, heavy-tailed ($t_3$)", "round3/err-student-2m"),
+        ("Urban GNSS, 3~m", "round3/gnss-3m"),
+        ("Urban GNSS, 5~m", "round3/gnss-5m"),
+        ("GNSS + odometry, 3~m", "round3/gnssodo-3m"),
+        ("GNSS + odometry, 5~m", "round3/gnssodo-5m"),
+        ("GNSS, map-matched, 3~m", "round4/mm-gnss-3m"),
+        ("GNSS, map-matched, 5~m", "round4/mm-gnss-5m"),
+        ("GNSS + odo., map-matched, 3~m", "round4/mm-gnssodo-3m"),
+        ("GNSS + odo., map-matched, 5~m", "round4/mm-gnssodo-5m"),
         ("Twin materials wrong", "10-mismatch-materials"),
         ("Twin antenna wrong", "10-mismatch-antenna"),
     ]
     lines = ["\\begin{tabular}{lrrrr}", "\\toprule", *GAIN_HEAD]
     for i, (label, d) in enumerate(rows):
-        if i in (7, 10):
+        if i in (7, 13, 17, 21):
             lines.append("\\midrule")
         if (results / d / "metrics.json").exists():
-            mt = results / "15-analyses" / d / "multiple_testing.csv"
+            mt = results / "15-analyses" / d.replace("/", "-") / "multiple_testing.csv"
             tests = pd.read_csv(mt) if mt.exists() else None
             lines.append(_gain_row(label, twin_gain(load_metrics(results / d)), tests))
     lines += ["\\bottomrule", "\\end{tabular}", ""]
@@ -381,9 +392,12 @@ def highload_table(results: Path) -> str:
     return "\n".join(lines)
 
 
+# 11-scalability-lowB is left out: a later, longer benchmark of the same per-horizon low-B setting
+# (round2/fast/fast-lowB.json, 30 cycles on real tracks, table r2_fast) disagrees with its short
+# 10-cycle run at 25-200 cars, and the paper cites the longer run (audit item 7,
+# results-jtit/audit/a7_scalability_tables.json).
 SCALABILITY_RUNS = [
     ("11-scalability", "Full ray tracing (depth 3, $10^5$ rays)"),
-    ("11-scalability-lowB", "Fewer rays (depth 3, $10^4$ rays)"),
     ("11-scalability-lowA", "Shallow (depth 1, $10^5$ rays)"),
 ]
 

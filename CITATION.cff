@@ -1,26 +1,40 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Security-aware, calibrated QoS forecasting with a V2X network digital twin: code and results"
-version: 1.0.0
-date-released: 2026-12-10
+title: "Calibrated QoS forecasting and report checking with a V2X network digital twin: code and results"
+version: 1.1.0
+date-released: 2026-12-25
 license: MIT
 authors:
   - family-names: Anaga
     given-names: Victor
     affiliation: University of Uyo
     orcid: "https://orcid.org/0009-0006-0523-4828"
+  - family-names: Umoren
+    given-names: Mfonobong Anthony
+    affiliation: University of Uyo
   - family-names: Stephen
     given-names: Bliss U.
     affiliation: University of Uyo
     orcid: "https://orcid.org/0000-0002-2535-4492"
+  - family-names: Thomas
+    given-names: Sadiq
+    affiliation: Nile University of Nigeria
+  - family-names: Asuquo
+    given-names: Philip
+    affiliation: University of Uyo
 preferred-citation:
-  type: article
-  title: "Security-Aware, Calibrated Packet-Level QoS Forecasting in a V2X Network Digital Twin"
+  type: unpublished
+  title: "Detecting False Vehicle Reports in a V2X Network Digital Twin Using Ray Tracing"
   authors:
     - family-names: Anaga
       given-names: Victor
+    - family-names: Umoren
+      given-names: Mfonobong Anthony
     - family-names: Stephen
       given-names: Bliss U.
-  journal: "Journal of Telecommunications and Information Technology"
+    - family-names: Thomas
+      given-names: Sadiq
+    - family-names: Asuquo
+      given-names: Philip
   year: 2026
-  notes: "Submitted"
+  notes: "Manuscript in preparation"

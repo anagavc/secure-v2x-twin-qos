@@ -4,7 +4,7 @@ through a fitted channel-to-PDR curve, with no uncertainty (every quantile is th
 In Scenario A the ns-3 LTE model does not expose the SINR the ray tracer implies, so the curve is
 fitted on the ray-traced best-server path gain (``oracle_rt_best_gain_db``) instead of SINR: a
 logistic curve PDR = 1 / (1 + exp(-(g - g0) / s)), fitted by least squares on the training rows.
-Note: switch to SINR when the twin logs it (Source B).
+TODO(owner): switch to SINR when the twin logs it (Source B).
 
 A logistic curve never reaches 1, while most windows deliver every packet. PDR is a fraction of
 a packet count, so predictions are snapped to the packet grid 1/n (``snap_to_packet_grid``),

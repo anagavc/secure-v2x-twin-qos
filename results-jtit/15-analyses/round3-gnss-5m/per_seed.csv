@@ -1,0 +1,22 @@
+target,pair,run_id,change_pct
+delay_ms,M1 vs B2,scenA-seed1,0.6247722829282599
+delay_ms,M1 vs B2,scenA-seed4,-0.1551275716931978
+delay_ms,M1 vs B2,scenA-seed7,1.4448586936889964
+lat95_ms,M1 vs B2,scenA-seed1,1.4332781966982624
+lat95_ms,M1 vs B2,scenA-seed4,0.5136897383546508
+lat95_ms,M1 vs B2,scenA-seed7,1.365740407634939
+pdr,M1 vs B2,scenA-seed1,0.44471766842350297
+pdr,M1 vs B2,scenA-seed4,0.12372631176804369
+pdr,M1 vs B2,scenA-seed7,0.6026777476444287
+pdr,M1-2P vs B2-2P,scenA-seed1,1.1892542935927215
+pdr,M1-2P vs B2-2P,scenA-seed4,0.8042707333542966
+pdr,M1-2P vs B2-2P,scenA-seed7,1.916241757319064
+delay_ms,M2 vs B2,scenA-seed1,7.1149308694089815
+delay_ms,M2 vs B2,scenA-seed4,7.330764597390938
+delay_ms,M2 vs B2,scenA-seed7,2.1460389733810445
+lat95_ms,M2 vs B2,scenA-seed1,2.5166722070779324
+lat95_ms,M2 vs B2,scenA-seed4,-1.7068697699070199
+lat95_ms,M2 vs B2,scenA-seed7,-2.7928805029282078
+pdr,M2 vs B2,scenA-seed1,-2.1612784496382313
+pdr,M2 vs B2,scenA-seed4,2.6163890367834703
+pdr,M2 vs B2,scenA-seed7,0.07769731120545895

@@ -8,4 +8,13 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 *.egg-info/
-/out/
+# LaTeX build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/main.pdf

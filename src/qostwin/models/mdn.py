@@ -3,7 +3,7 @@
 The PRD suggests a beta mixture for PDR. A beta density cannot put mass exactly on PDR = 1, which
 is where most pilot targets sit, so this first version uses a Gaussian mixture with a floor on
 each component's width, and the quantiles are clipped to the target range afterwards.
-Note: decide whether a zero/one-inflated beta mixture is worth adding for PDR.
+TODO(owner): decide whether a zero/one-inflated beta mixture is worth adding for PDR.
 """
 
 from __future__ import annotations

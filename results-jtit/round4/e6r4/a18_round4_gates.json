@@ -1,0 +1,1367 @@
+{
+  "script": "scripts/audit/a18_round4_gates.py",
+  "made_utc": "2026-12-18T17:46:48Z",
+  "code_commit": "1121582",
+  "item": "Round-4 detectors and soft gate",
+  "rerun": "<work>/runs-jtit/round4/e6r4/e6r4/20261218-181715_0",
+  "reproduces_07_e6_v2_D1D2": {
+    "cells_compared": 495,
+    "max_relative_difference": 1.1145314227078984e-08
+  },
+  "gates_at_0.5pct": {
+    "D1+D2": {
+      "false_alarm_rate": {
+        "rate": 0.008522445743732038,
+        "lo": 0.0068000044418040605,
+        "hi": 0.010304378371402115,
+        "n_seconds": 10091
+      },
+      "honest_gated_vs_twin": {
+        "value": 0.15486124829380998,
+        "lo": -0.008521752637050723,
+        "hi": 0.3013679360818536,
+        "n_clusters": 1102
+      },
+      "S1-offset25": {
+        "detection": {
+          "detected": 40,
+          "n_episodes": 48,
+          "rate": 0.8333333333333334,
+          "lo": 0.7042217148214244,
+          "hi": 0.9130448646795889,
+          "median_delay_s": 5.0
+        },
+        "gated_vs_fallback": {
+          "value": 6.260041926865189,
+          "lo": 3.4149941566237576,
+          "hi": 9.77339789370482,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 40,
+          "median_damage_pct_detected": 27.188875198364258,
+          "median_damage_pct_undetected": 51.35340881347656,
+          "mann_whitney_p": 0.04982259473043672
+        }
+      },
+      "S1-offset10": {
+        "detection": {
+          "detected": 33,
+          "n_episodes": 48,
+          "rate": 0.6875,
+          "lo": 0.5466692846999659,
+          "hi": 0.8005431662693541,
+          "median_delay_s": 7.0
+        },
+        "gated_vs_fallback": {
+          "value": 5.954732523167556,
+          "lo": 3.1019515864862655,
+          "hi": 9.38480260651458,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 33,
+          "median_damage_pct_detected": 13.261146545410156,
+          "median_damage_pct_undetected": 25.86458969116211,
+          "mann_whitney_p": 0.5934606452979296
+        }
+      },
+      "S2-drag1": {
+        "detection": {
+          "detected": 37,
+          "n_episodes": 48,
+          "rate": 0.7708333333333334,
+          "lo": 0.6346073579331621,
+          "hi": 0.8669217379114111,
+          "median_delay_s": 10.0
+        },
+        "gated_vs_fallback": {
+          "value": 5.523641705351769,
+          "lo": 2.857653712448592,
+          "hi": 8.986598041820944,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 37,
+          "median_damage_pct_detected": 18.1518611907959,
+          "median_damage_pct_undetected": 25.309288024902344,
+          "mann_whitney_p": 0.623711120382744
+        }
+      }
+    },
+    "D1+D2+D5": {
+      "false_alarm_rate": {
+        "rate": 0.013576454266177783,
+        "lo": 0.011318293885909728,
+        "hi": 0.016079112444342233,
+        "n_seconds": 10091
+      },
+      "honest_gated_vs_twin": {
+        "value": 0.6655098100881432,
+        "lo": 0.3619537418980852,
+        "hi": 0.9767052624202323,
+        "n_clusters": 1102
+      },
+      "S1-offset25": {
+        "detection": {
+          "detected": 41,
+          "n_episodes": 48,
+          "rate": 0.8541666666666666,
+          "lo": 0.728328233591317,
+          "hi": 0.9275175071285093,
+          "median_delay_s": 5.0
+        },
+        "gated_vs_fallback": {
+          "value": 6.141207807060349,
+          "lo": 3.3751807765959883,
+          "hi": 9.497508937743007,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 41,
+          "median_damage_pct_detected": 27.30422019958496,
+          "median_damage_pct_undetected": 55.81635284423828,
+          "mann_whitney_p": 0.06489928326137263
+        }
+      },
+      "S1-offset10": {
+        "detection": {
+          "detected": 34,
+          "n_episodes": 48,
+          "rate": 0.7083333333333334,
+          "lo": 0.5682074007541851,
+          "hi": 0.8175842114339482,
+          "median_delay_s": 6.5
+        },
+        "gated_vs_fallback": {
+          "value": 4.938486754917552,
+          "lo": 2.3927266510988208,
+          "hi": 7.9292314510688024,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 34,
+          "median_damage_pct_detected": 14.855122566223145,
+          "median_damage_pct_undetected": 22.446715354919434,
+          "mann_whitney_p": 0.8827881805380141
+        }
+      },
+      "S2-drag1": {
+        "detection": {
+          "detected": 38,
+          "n_episodes": 48,
+          "rate": 0.7916666666666666,
+          "lo": 0.6574109861051707,
+          "hi": 0.8826972709582157,
+          "median_delay_s": 10.0
+        },
+        "gated_vs_fallback": {
+          "value": 4.8624698471083905,
+          "lo": 2.606339961605917,
+          "hi": 7.825962947854151,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 38,
+          "median_damage_pct_detected": 20.988577842712402,
+          "median_damage_pct_undetected": 23.231925010681152,
+          "mann_whitney_p": 0.8689349516305399
+        }
+      }
+    },
+    "D1+D2c": {
+      "false_alarm_rate": {
+        "rate": 0.009216133187989297,
+        "lo": 0.007520796463697414,
+        "hi": 0.01106582477634704,
+        "n_seconds": 10091
+      },
+      "honest_gated_vs_twin": {
+        "value": 0.15114827825589588,
+        "lo": -0.00541414230788394,
+        "hi": 0.2971901413701819,
+        "n_clusters": 1102
+      },
+      "S1-offset25": {
+        "detection": {
+          "detected": 37,
+          "n_episodes": 48,
+          "rate": 0.7708333333333334,
+          "lo": 0.6346073579331621,
+          "hi": 0.8669217379114111,
+          "median_delay_s": 6.0
+        },
+        "gated_vs_fallback": {
+          "value": 7.873121975811032,
+          "lo": 5.061284706828354,
+          "hi": 11.592837088590203,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 37,
+          "median_damage_pct_detected": 26.1438045501709,
+          "median_damage_pct_undetected": 46.890464782714844,
+          "mann_whitney_p": 0.04971707336723888
+        }
+      },
+      "S1-offset10": {
+        "detection": {
+          "detected": 31,
+          "n_episodes": 48,
+          "rate": 0.6458333333333334,
+          "lo": 0.5043905689849699,
+          "hi": 0.7656635595467234,
+          "median_delay_s": 8.0
+        },
+        "gated_vs_fallback": {
+          "value": 5.516665270640003,
+          "lo": 2.6051403386568373,
+          "hi": 9.400688111003394,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 31,
+          "median_damage_pct_detected": 16.449098587036133,
+          "median_damage_pct_undetected": 19.028841018676758,
+          "mann_whitney_p": 0.6821125935849479
+        }
+      },
+      "S2-drag1": {
+        "detection": {
+          "detected": 33,
+          "n_episodes": 48,
+          "rate": 0.6875,
+          "lo": 0.5466692846999659,
+          "hi": 0.8005431662693541,
+          "median_delay_s": 10.0
+        },
+        "gated_vs_fallback": {
+          "value": 6.465712634330458,
+          "lo": 3.423628610856491,
+          "hi": 10.263390020667506,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 33,
+          "median_damage_pct_detected": 15.522035598754883,
+          "median_damage_pct_undetected": 34.5682487487793,
+          "mann_whitney_p": 0.09977010113518896
+        }
+      }
+    },
+    "D1+D2/soft": {
+      "false_alarm_rate": {
+        "rate": 0.008522445743732038,
+        "lo": 0.0068000044418040605,
+        "hi": 0.010304378371402115,
+        "n_seconds": 10091
+      },
+      "honest_gated_vs_twin": {
+        "value": 0.35068033672469506,
+        "lo": 0.12298609848761621,
+        "hi": 0.5645443929999259,
+        "n_clusters": 1102
+      },
+      "S1-offset25": {
+        "detection": {
+          "detected": 40,
+          "n_episodes": 48,
+          "rate": 0.8333333333333334,
+          "lo": 0.7042217148214244,
+          "hi": 0.9130448646795889,
+          "median_delay_s": 5.0
+        },
+        "gated_vs_fallback": {
+          "value": 5.050479338254344,
+          "lo": 2.4069112227952822,
+          "hi": 8.43959988347977,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 40,
+          "median_damage_pct_detected": 27.188875198364258,
+          "median_damage_pct_undetected": 51.35340881347656,
+          "mann_whitney_p": 0.04982259473043672
+        }
+      },
+      "S1-offset10": {
+        "detection": {
+          "detected": 33,
+          "n_episodes": 48,
+          "rate": 0.6875,
+          "lo": 0.5466692846999659,
+          "hi": 0.8005431662693541,
+          "median_delay_s": 7.0
+        },
+        "gated_vs_fallback": {
+          "value": 4.5076231805519065,
+          "lo": 1.9881146942223613,
+          "hi": 7.698578048786608,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 33,
+          "median_damage_pct_detected": 13.261146545410156,
+          "median_damage_pct_undetected": 25.86458969116211,
+          "mann_whitney_p": 0.5934606452979296
+        }
+      },
+      "S2-drag1": {
+        "detection": {
+          "detected": 37,
+          "n_episodes": 48,
+          "rate": 0.7708333333333334,
+          "lo": 0.6346073579331621,
+          "hi": 0.8669217379114111,
+          "median_delay_s": 10.0
+        },
+        "gated_vs_fallback": {
+          "value": 4.0877154877156245,
+          "lo": 1.7013392342520408,
+          "hi": 7.495512061600868,
+          "n_clusters": 48
+        },
+        "damage_by_detection": {
+          "n_episodes": 48,
+          "n_detected": 37,
+          "median_damage_pct_detected": 18.1518611907959,
+          "median_damage_pct_undetected": 25.309288024902344,
+          "mann_whitney_p": 0.623711120382744
+        }
+      }
+    }
+  },
+  "sweep": {
+    "D1+D2": {
+      "0.001": {
+        "false_alarm_rate": {
+          "rate": 0.001585571301159449,
+          "lo": 0.0008885006421304731,
+          "hi": 0.002380539150057692,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": -0.005118196138673926,
+          "lo": -0.043634159955665226,
+          "hi": 0.025146606218863703,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 34,
+            "n_episodes": 48,
+            "rate": 0.7083333333333334,
+            "lo": 0.5682074007541851,
+            "hi": 0.8175842114339482,
+            "median_delay_s": 10.5
+          },
+          "gated_vs_fallback": {
+            "value": 9.091320620333331,
+            "lo": 5.44889439467454,
+            "hi": 13.214072491325474,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 34,
+            "median_damage_pct_detected": 22.97799301147461,
+            "median_damage_pct_undetected": 45.20779609680176,
+            "mann_whitney_p": 0.02401436599897911
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 26,
+            "n_episodes": 48,
+            "rate": 0.5416666666666666,
+            "lo": 0.4029107444200485,
+            "hi": 0.6742475780175782,
+            "median_delay_s": 9.5
+          },
+          "gated_vs_fallback": {
+            "value": 6.914044170349312,
+            "lo": 3.7057095894718333,
+            "hi": 10.786281211760041,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 26,
+            "median_damage_pct_detected": 14.772266864776611,
+            "median_damage_pct_undetected": 22.446715354919434,
+            "mann_whitney_p": 0.8930107272559928
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 28,
+            "n_episodes": 48,
+            "rate": 0.5833333333333334,
+            "lo": 0.4428133217663204,
+            "hi": 0.7115033231089329,
+            "median_delay_s": 12.0
+          },
+          "gated_vs_fallback": {
+            "value": 7.6213282748177384,
+            "lo": 4.354616014975785,
+            "hi": 11.541580398937274,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 28,
+            "median_damage_pct_detected": 11.591637134552002,
+            "median_damage_pct_undetected": 40.26201057434082,
+            "mann_whitney_p": 0.012454386884428343
+          }
+        }
+      },
+      "0.0025": {
+        "false_alarm_rate": {
+          "rate": 0.004261222871866019,
+          "lo": 0.0030583981400355777,
+          "hi": 0.005563862717043579,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 0.08243411334495436,
+          "lo": 0.0001481640444435581,
+          "hi": 0.17543087710004068,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 36,
+            "n_episodes": 48,
+            "rate": 0.75,
+            "lo": 0.6121562707418944,
+            "hi": 0.8507936638838656,
+            "median_delay_s": 6.0
+          },
+          "gated_vs_fallback": {
+            "value": 8.513044812826536,
+            "lo": 5.254901285027435,
+            "hi": 12.346678673235372,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 36,
+            "median_damage_pct_detected": 25.26659393310547,
+            "median_damage_pct_undetected": 45.20779609680176,
+            "mann_whitney_p": 0.035105198377006396
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 30,
+            "n_episodes": 48,
+            "rate": 0.625,
+            "lo": 0.48362763408726595,
+            "hi": 0.747847333225614,
+            "median_delay_s": 9.0
+          },
+          "gated_vs_fallback": {
+            "value": 6.509767792016167,
+            "lo": 3.42908507625816,
+            "hi": 10.274292214178715,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 30,
+            "median_damage_pct_detected": 14.772266864776611,
+            "median_damage_pct_undetected": 22.446715354919434,
+            "mann_whitney_p": 0.647051920854745
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 33,
+            "n_episodes": 48,
+            "rate": 0.6875,
+            "lo": 0.5466692846999659,
+            "hi": 0.8005431662693541,
+            "median_delay_s": 11.0
+          },
+          "gated_vs_fallback": {
+            "value": 6.946093415125773,
+            "lo": 3.7876256405122284,
+            "hi": 11.018295960264718,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 33,
+            "median_damage_pct_detected": 15.522035598754883,
+            "median_damage_pct_undetected": 34.5682487487793,
+            "mann_whitney_p": 0.13040360264475892
+          }
+        }
+      },
+      "0.005": {
+        "false_alarm_rate": {
+          "rate": 0.008522445743732038,
+          "lo": 0.0068000044418040605,
+          "hi": 0.010304378371402115,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 0.15486124829380998,
+          "lo": -0.008521752637050723,
+          "hi": 0.3013679360818536,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 40,
+            "n_episodes": 48,
+            "rate": 0.8333333333333334,
+            "lo": 0.7042217148214244,
+            "hi": 0.9130448646795889,
+            "median_delay_s": 5.0
+          },
+          "gated_vs_fallback": {
+            "value": 6.260041926865189,
+            "lo": 3.4149941566237576,
+            "hi": 9.77339789370482,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 40,
+            "median_damage_pct_detected": 27.188875198364258,
+            "median_damage_pct_undetected": 51.35340881347656,
+            "mann_whitney_p": 0.04982259473043672
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 33,
+            "n_episodes": 48,
+            "rate": 0.6875,
+            "lo": 0.5466692846999659,
+            "hi": 0.8005431662693541,
+            "median_delay_s": 7.0
+          },
+          "gated_vs_fallback": {
+            "value": 5.954732523167556,
+            "lo": 3.1019515864862655,
+            "hi": 9.38480260651458,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 33,
+            "median_damage_pct_detected": 13.261146545410156,
+            "median_damage_pct_undetected": 25.86458969116211,
+            "mann_whitney_p": 0.5934606452979296
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 37,
+            "n_episodes": 48,
+            "rate": 0.7708333333333334,
+            "lo": 0.6346073579331621,
+            "hi": 0.8669217379114111,
+            "median_delay_s": 10.0
+          },
+          "gated_vs_fallback": {
+            "value": 5.523641705351769,
+            "lo": 2.857653712448592,
+            "hi": 8.986598041820944,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 37,
+            "median_damage_pct_detected": 18.1518611907959,
+            "median_damage_pct_undetected": 25.309288024902344,
+            "mann_whitney_p": 0.623711120382744
+          }
+        }
+      },
+      "0.01": {
+        "false_alarm_rate": {
+          "rate": 0.019819641264493114,
+          "lo": 0.017071464700749862,
+          "hi": 0.02265678313570706,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 0.4347688681130722,
+          "lo": 0.1821870960988113,
+          "hi": 0.6843170258605078,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 42,
+            "n_episodes": 48,
+            "rate": 0.875,
+            "lo": 0.7529954159822886,
+            "hi": 0.9414294859563513,
+            "median_delay_s": 4.0
+          },
+          "gated_vs_fallback": {
+            "value": 4.992674608505922,
+            "lo": 2.452981575163063,
+            "hi": 8.38446628069396,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 42,
+            "median_damage_pct_detected": 29.2359619140625,
+            "median_damage_pct_undetected": 49.67074012756348,
+            "mann_whitney_p": 0.1598950479777879
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 42,
+            "n_episodes": 48,
+            "rate": 0.875,
+            "lo": 0.7529954159822886,
+            "hi": 0.9414294859563513,
+            "median_delay_s": 4.0
+          },
+          "gated_vs_fallback": {
+            "value": 4.550927183921562,
+            "lo": 2.0801165559926877,
+            "hi": 7.744025887754034,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 42,
+            "median_damage_pct_detected": 18.45653533935547,
+            "median_damage_pct_undetected": 19.602604627609253,
+            "mann_whitney_p": 0.9636597348395209
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 40,
+            "n_episodes": 48,
+            "rate": 0.8333333333333334,
+            "lo": 0.7042217148214244,
+            "hi": 0.9130448646795889,
+            "median_delay_s": 6.5
+          },
+          "gated_vs_fallback": {
+            "value": 4.618590364456252,
+            "lo": 2.396733919680412,
+            "hi": 7.676390901539655,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 40,
+            "median_damage_pct_detected": 24.567291259765625,
+            "median_damage_pct_undetected": 14.691189289093018,
+            "mann_whitney_p": 0.6345513405555813
+          }
+        }
+      },
+      "0.02": {
+        "false_alarm_rate": {
+          "rate": 0.03686453275195719,
+          "lo": 0.03324412878267241,
+          "hi": 0.040731637915277515,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 0.5851589335356677,
+          "lo": 0.2618563743824937,
+          "hi": 0.9096768531951314,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 45,
+            "n_episodes": 48,
+            "rate": 0.9375,
+            "lo": 0.8316456183361519,
+            "hi": 0.9785167672589278,
+            "median_delay_s": 1.0
+          },
+          "gated_vs_fallback": {
+            "value": 3.1389981973365284,
+            "lo": 1.4381466781608538,
+            "hi": 5.611658104726316,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 45,
+            "median_damage_pct_detected": 31.16770362854004,
+            "median_damage_pct_undetected": 55.81635284423828,
+            "mann_whitney_p": 0.1314754856614246
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 46,
+            "n_episodes": 48,
+            "rate": 0.9583333333333334,
+            "lo": 0.8602434401996508,
+            "hi": 0.9884981066142424,
+            "median_delay_s": 4.0
+          },
+          "gated_vs_fallback": {
+            "value": 3.427339144361463,
+            "lo": 1.7004537282646224,
+            "hi": 5.748922865308345,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 46,
+            "median_damage_pct_detected": 17.166664123535156,
+            "median_damage_pct_undetected": 37.802151679992676,
+            "mann_whitney_p": 0.29964539007092195
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 43,
+            "n_episodes": 48,
+            "rate": 0.8958333333333334,
+            "lo": 0.7783257819124587,
+            "hi": 0.9546782812449945,
+            "median_delay_s": 4.0
+          },
+          "gated_vs_fallback": {
+            "value": 3.159688475125095,
+            "lo": 1.303692939599106,
+            "hi": 5.684498744848175,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 43,
+            "median_damage_pct_detected": 18.1518611907959,
+            "median_damage_pct_undetected": 25.309288024902344,
+            "mann_whitney_p": 0.33833010960670534
+          }
+        }
+      },
+      "0.05": {
+        "false_alarm_rate": {
+          "rate": 0.08522445743732038,
+          "lo": 0.0791292278840046,
+          "hi": 0.09134889713382212,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 1.262208068607134,
+          "lo": 0.8697785959472218,
+          "hi": 1.6504756281629607,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 48,
+            "n_episodes": 48,
+            "rate": 1.0,
+            "lo": 0.9258998692515198,
+            "hi": 1.0000000000000002,
+            "median_delay_s": 0.0
+          },
+          "gated_vs_fallback": {
+            "value": 0.906886821089983,
+            "lo": 0.30510079513300464,
+            "hi": 1.653573387302703,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 48,
+            "median_damage_pct_detected": 33.70286560058594,
+            "median_damage_pct_undetected": null,
+            "mann_whitney_p": null
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 47,
+            "n_episodes": 48,
+            "rate": 0.9791666666666666,
+            "lo": 0.8910078189694375,
+            "hi": 0.9963128890632689,
+            "median_delay_s": 2.0
+          },
+          "gated_vs_fallback": {
+            "value": 1.5555144394327303,
+            "lo": 0.6862909606987001,
+            "hi": 2.8050908991068,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 47,
+            "median_damage_pct_detected": 17.88422966003418,
+            "median_damage_pct_undetected": 49.140663146972656,
+            "mann_whitney_p": 0.29166666666666663
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 47,
+            "n_episodes": 48,
+            "rate": 0.9791666666666666,
+            "lo": 0.8910078189694375,
+            "hi": 0.9963128890632689,
+            "median_delay_s": 3.0
+          },
+          "gated_vs_fallback": {
+            "value": 1.4209938026442857,
+            "lo": 0.6584964033167305,
+            "hi": 2.3987837016477953,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 47,
+            "median_damage_pct_detected": 23.825294494628906,
+            "median_damage_pct_undetected": 21.15456199645996,
+            "mann_whitney_p": 0.9999999999999996
+          }
+        }
+      }
+    },
+    "D1+D2+D5": {
+      "0.001": {
+        "false_alarm_rate": {
+          "rate": 0.0027747497770290357,
+          "lo": 0.001692717085151927,
+          "hi": 0.003970725939387102,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 0.1418623207029358,
+          "lo": -0.01328217046860856,
+          "hi": 0.3151870661875003,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 34,
+            "n_episodes": 48,
+            "rate": 0.7083333333333334,
+            "lo": 0.5682074007541851,
+            "hi": 0.8175842114339482,
+            "median_delay_s": 10.5
+          },
+          "gated_vs_fallback": {
+            "value": 9.091320620333331,
+            "lo": 5.44889439467454,
+            "hi": 13.214072491325474,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 34,
+            "median_damage_pct_detected": 22.97799301147461,
+            "median_damage_pct_undetected": 45.20779609680176,
+            "mann_whitney_p": 0.02401436599897911
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 26,
+            "n_episodes": 48,
+            "rate": 0.5416666666666666,
+            "lo": 0.4029107444200485,
+            "hi": 0.6742475780175782,
+            "median_delay_s": 9.5
+          },
+          "gated_vs_fallback": {
+            "value": 6.914044170349312,
+            "lo": 3.7057095894718333,
+            "hi": 10.786281211760041,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 26,
+            "median_damage_pct_detected": 14.772266864776611,
+            "median_damage_pct_undetected": 22.446715354919434,
+            "mann_whitney_p": 0.8930107272559928
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 28,
+            "n_episodes": 48,
+            "rate": 0.5833333333333334,
+            "lo": 0.4428133217663204,
+            "hi": 0.7115033231089329,
+            "median_delay_s": 12.0
+          },
+          "gated_vs_fallback": {
+            "value": 7.6213282748177384,
+            "lo": 4.354616014975785,
+            "hi": 11.541580398937274,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 28,
+            "median_damage_pct_detected": 11.591637134552002,
+            "median_damage_pct_undetected": 40.26201057434082,
+            "mann_whitney_p": 0.012454386884428343
+          }
+        }
+      },
+      "0.0025": {
+        "false_alarm_rate": {
+          "rate": 0.00693687444257259,
+          "lo": 0.005330622000808745,
+          "hi": 0.00868049168389801,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 0.40151966018882757,
+          "lo": 0.16864310802133584,
+          "hi": 0.6483520758079102,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 37,
+            "n_episodes": 48,
+            "rate": 0.7708333333333334,
+            "lo": 0.6346073579331621,
+            "hi": 0.8669217379114111,
+            "median_delay_s": 6.0
+          },
+          "gated_vs_fallback": {
+            "value": 8.30789887817907,
+            "lo": 5.074835617401451,
+            "hi": 12.086852301152888,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 37,
+            "median_damage_pct_detected": 26.1438045501709,
+            "median_damage_pct_undetected": 43.52512741088867,
+            "mann_whitney_p": 0.04693125481467854
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 31,
+            "n_episodes": 48,
+            "rate": 0.6458333333333334,
+            "lo": 0.5043905689849699,
+            "hi": 0.7656635595467234,
+            "median_delay_s": 9.0
+          },
+          "gated_vs_fallback": {
+            "value": 5.737034910259027,
+            "lo": 3.0463094540320794,
+            "hi": 8.948184284823242,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 31,
+            "median_damage_pct_detected": 16.449098587036133,
+            "median_damage_pct_undetected": 19.028841018676758,
+            "mann_whitney_p": 0.9656107420914035
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 34,
+            "n_episodes": 48,
+            "rate": 0.7083333333333334,
+            "lo": 0.5682074007541851,
+            "hi": 0.8175842114339482,
+            "median_delay_s": 11.0
+          },
+          "gated_vs_fallback": {
+            "value": 6.2708320684921315,
+            "lo": 3.444527598787974,
+            "hi": 9.886328120810292,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 34,
+            "median_damage_pct_detected": 16.534554481506348,
+            "median_damage_pct_undetected": 30.884151458740234,
+            "mann_whitney_p": 0.26153133952692575
+          }
+        }
+      },
+      "0.005": {
+        "false_alarm_rate": {
+          "rate": 0.013576454266177783,
+          "lo": 0.011318293885909728,
+          "hi": 0.016079112444342233,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 0.6655098100881432,
+          "lo": 0.3619537418980852,
+          "hi": 0.9767052624202323,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 41,
+            "n_episodes": 48,
+            "rate": 0.8541666666666666,
+            "lo": 0.728328233591317,
+            "hi": 0.9275175071285093,
+            "median_delay_s": 5.0
+          },
+          "gated_vs_fallback": {
+            "value": 6.141207807060349,
+            "lo": 3.3751807765959883,
+            "hi": 9.497508937743007,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 41,
+            "median_damage_pct_detected": 27.30422019958496,
+            "median_damage_pct_undetected": 55.81635284423828,
+            "mann_whitney_p": 0.06489928326137263
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 34,
+            "n_episodes": 48,
+            "rate": 0.7083333333333334,
+            "lo": 0.5682074007541851,
+            "hi": 0.8175842114339482,
+            "median_delay_s": 6.5
+          },
+          "gated_vs_fallback": {
+            "value": 4.938486754917552,
+            "lo": 2.3927266510988208,
+            "hi": 7.9292314510688024,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 34,
+            "median_damage_pct_detected": 14.855122566223145,
+            "median_damage_pct_undetected": 22.446715354919434,
+            "mann_whitney_p": 0.8827881805380141
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 38,
+            "n_episodes": 48,
+            "rate": 0.7916666666666666,
+            "lo": 0.6574109861051707,
+            "hi": 0.8826972709582157,
+            "median_delay_s": 10.0
+          },
+          "gated_vs_fallback": {
+            "value": 4.8624698471083905,
+            "lo": 2.606339961605917,
+            "hi": 7.825962947854151,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 38,
+            "median_damage_pct_detected": 20.988577842712402,
+            "median_damage_pct_undetected": 23.231925010681152,
+            "mann_whitney_p": 0.8689349516305399
+          }
+        }
+      },
+      "0.01": {
+        "false_alarm_rate": {
+          "rate": 0.028242988801902687,
+          "lo": 0.024670575126190242,
+          "hi": 0.031899391206434695,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 0.9864722923646935,
+          "lo": 0.6103528503718505,
+          "hi": 1.3715179416468,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 42,
+            "n_episodes": 48,
+            "rate": 0.875,
+            "lo": 0.7529954159822886,
+            "hi": 0.9414294859563513,
+            "median_delay_s": 4.0
+          },
+          "gated_vs_fallback": {
+            "value": 5.040633468310048,
+            "lo": 2.5020834489965216,
+            "hi": 8.486522494129526,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 42,
+            "median_damage_pct_detected": 29.2359619140625,
+            "median_damage_pct_undetected": 49.67074012756348,
+            "mann_whitney_p": 0.1598950479777879
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 44,
+            "n_episodes": 48,
+            "rate": 0.9166666666666666,
+            "lo": 0.8044669809657894,
+            "hi": 0.967116243410477,
+            "median_delay_s": 4.0
+          },
+          "gated_vs_fallback": {
+            "value": 3.29011957974537,
+            "lo": 1.5989925077555105,
+            "hi": 5.456826734693837,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 44,
+            "median_damage_pct_detected": 19.869823455810547,
+            "median_damage_pct_undetected": 6.335256576538086,
+            "mann_whitney_p": 0.22074211121389659
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 40,
+            "n_episodes": 48,
+            "rate": 0.8333333333333334,
+            "lo": 0.7042217148214244,
+            "hi": 0.9130448646795889,
+            "median_delay_s": 6.0
+          },
+          "gated_vs_fallback": {
+            "value": 3.9706058503865935,
+            "lo": 1.8607213886883418,
+            "hi": 6.849083130563881,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 40,
+            "median_damage_pct_detected": 24.567291259765625,
+            "median_damage_pct_undetected": 14.691189289093018,
+            "mann_whitney_p": 0.6345513405555813
+          }
+        }
+      },
+      "0.02": {
+        "false_alarm_rate": {
+          "rate": 0.05569319195322565,
+          "lo": 0.050690027333846,
+          "hi": 0.061081585714477256,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 1.2860961627292886,
+          "lo": 0.8575069158278491,
+          "hi": 1.7007017591411118,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 45,
+            "n_episodes": 48,
+            "rate": 0.9375,
+            "lo": 0.8316456183361519,
+            "hi": 0.9785167672589278,
+            "median_delay_s": 1.0
+          },
+          "gated_vs_fallback": {
+            "value": 3.2224747516373395,
+            "lo": 1.5650136245368038,
+            "hi": 5.5815346612820536,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 45,
+            "median_damage_pct_detected": 31.16770362854004,
+            "median_damage_pct_undetected": 55.81635284423828,
+            "mann_whitney_p": 0.1314754856614246
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 47,
+            "n_episodes": 48,
+            "rate": 0.9791666666666666,
+            "lo": 0.8910078189694375,
+            "hi": 0.9963128890632689,
+            "median_delay_s": 4.0
+          },
+          "gated_vs_fallback": {
+            "value": 2.7990568018164455,
+            "lo": 1.3541044393862471,
+            "hi": 4.668740564043925,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 47,
+            "median_damage_pct_detected": 17.88422966003418,
+            "median_damage_pct_undetected": 26.463640213012695,
+            "mann_whitney_p": 0.833333333333333
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 43,
+            "n_episodes": 48,
+            "rate": 0.8958333333333334,
+            "lo": 0.7783257819124587,
+            "hi": 0.9546782812449945,
+            "median_delay_s": 4.0
+          },
+          "gated_vs_fallback": {
+            "value": 2.744605139559264,
+            "lo": 0.9136046714373842,
+            "hi": 5.3123104813094555,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 43,
+            "median_damage_pct_detected": 18.1518611907959,
+            "median_damage_pct_undetected": 25.309288024902344,
+            "mann_whitney_p": 0.33833010960670534
+          }
+        }
+      },
+      "0.05": {
+        "false_alarm_rate": {
+          "rate": 0.12952135566346248,
+          "lo": 0.12119951755408556,
+          "hi": 0.1383290103316283,
+          "n_seconds": 10091
+        },
+        "honest_gated_vs_twin": {
+          "value": 2.100271854640494,
+          "lo": 1.6313209011300063,
+          "hi": 2.5626396337855595,
+          "n_clusters": 1102
+        },
+        "S1-offset25": {
+          "detection": {
+            "detected": 48,
+            "n_episodes": 48,
+            "rate": 1.0,
+            "lo": 0.9258998692515198,
+            "hi": 1.0000000000000002,
+            "median_delay_s": 0.0
+          },
+          "gated_vs_fallback": {
+            "value": 0.6979323816842353,
+            "lo": 0.2157622815869209,
+            "hi": 1.3703148469586963,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 48,
+            "median_damage_pct_detected": 33.70286560058594,
+            "median_damage_pct_undetected": null,
+            "mann_whitney_p": null
+          }
+        },
+        "S1-offset10": {
+          "detection": {
+            "detected": 48,
+            "n_episodes": 48,
+            "rate": 1.0,
+            "lo": 0.9258998692515198,
+            "hi": 1.0000000000000002,
+            "median_delay_s": 2.0
+          },
+          "gated_vs_fallback": {
+            "value": 0.9697374015962829,
+            "lo": 0.2585999848375415,
+            "hi": 1.9725235380487058,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 48,
+            "median_damage_pct_detected": 18.45653533935547,
+            "median_damage_pct_undetected": null,
+            "mann_whitney_p": null
+          }
+        },
+        "S2-drag1": {
+          "detection": {
+            "detected": 47,
+            "n_episodes": 48,
+            "rate": 0.9791666666666666,
+            "lo": 0.8910078189694375,
+            "hi": 0.9963128890632689,
+            "median_delay_s": 3.0
+          },
+          "gated_vs_fallback": {
+            "value": 1.1558944659256873,
+            "lo": 0.403575449846146,
+            "hi": 2.1022424743825407,
+            "n_clusters": 48
+          },
+          "damage_by_detection": {
+            "n_episodes": 48,
+            "n_detected": 47,
+            "median_damage_pct_detected": 23.825294494628906,
+            "median_damage_pct_undetected": 21.15456199645996,
+            "mann_whitney_p": 0.9999999999999996
+          }
+        }
+      }
+    }
+  },
+  "twin_vs_fallback": {
+    "S1-offset25": {
+      "value": 11.159628691804937,
+      "lo": 7.468409947164962,
+      "hi": 15.476741499859981,
+      "n_clusters": 48
+    },
+    "S1-offset10": {
+      "value": 8.81299201878013,
+      "lo": 4.874935875295051,
+      "hi": 13.649388343153788,
+      "n_clusters": 48
+    },
+    "S2-drag1": {
+      "value": 9.329286320036728,
+      "lo": 5.509433329986509,
+      "hi": 13.783608291653078,
+      "n_clusters": 48
+    }
+  }
+}

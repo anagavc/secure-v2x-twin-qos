@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/round3/gnss-3m/e2/20261214-204712_0/
+status: 0
+wall_s: 1829
+error kind: gnss, sigma_p: 3 m, seeds 1 4 7

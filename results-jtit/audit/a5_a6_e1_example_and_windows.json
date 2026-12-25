@@ -1,0 +1,79 @@
+{
+  "script": "scripts/audit/a5_a6_e1_example_and_windows.py",
+  "made_utc": "2026-12-14T18:09:18Z",
+  "code_commit": "1bab213",
+  "run": "<work>/runs-v3/e1-rescored/e1/20261029-231237_0",
+  "item5_example_vehicle": {
+    "run_id": "scenA-seed1",
+    "car": "car10",
+    "target_time_range": [
+      482.0,
+      600.0
+    ],
+    "loss_windows_target_time": [
+      524,
+      527,
+      529,
+      531,
+      532,
+      533,
+      534,
+      554,
+      557,
+      558,
+      559,
+      561,
+      562,
+      577,
+      587,
+      589,
+      591,
+      594,
+      595,
+      597,
+      598,
+      600
+    ],
+    "observed_delay_ms_max_in_block": 163.7948707948718,
+    "observed_delay_ms_max_per_stated_episode": {
+      "524-534": 163.7948707948718,
+      "554-562": 113.999999,
+      "587-600": 138.33333233333335
+    },
+    "observed_delay_ms_median_outside_episodes": 5.999999000000001,
+    "upper_90pct_bound_ms_max_in_block": 510.849517689694
+  },
+  "item6_test_windows": {
+    "per_target_min_max": {
+      "delay_ms": [
+        8074,
+        8779
+      ],
+      "lat95_ms": [
+        8074,
+        8779
+      ],
+      "pdr": [
+        8187,
+        8905
+      ]
+    },
+    "per_target_h": {
+      "delay_ms/h1": 8779,
+      "delay_ms/h2": 8567,
+      "delay_ms/h3": 8389,
+      "delay_ms/h4": 8233,
+      "delay_ms/h5": 8074,
+      "lat95_ms/h1": 8779,
+      "lat95_ms/h2": 8567,
+      "lat95_ms/h3": 8389,
+      "lat95_ms/h4": 8233,
+      "lat95_ms/h5": 8074,
+      "pdr/h1": 8905,
+      "pdr/h2": 8687,
+      "pdr/h3": 8509,
+      "pdr/h4": 8346,
+      "pdr/h5": 8187
+    }
+  }
+}

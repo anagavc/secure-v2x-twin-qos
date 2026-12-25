@@ -1,0 +1,49 @@
+{
+  "script": "scripts/audit/a17_round3_position_error.py",
+  "made_utc": "2026-12-19T11:32:50Z",
+  "code_commit": "60c7971",
+  "error_kind": "gnss_odo",
+  "map_matched": true,
+  "sigma_p_m": 5,
+  "seeds": [
+    1,
+    4,
+    7
+  ],
+  "reported": "datasets-jtit/mm-gnssodo-5m/q-seed<s>_attack.parquet x_rep, y_rep",
+  "truth": "FlowMonitor CSV x, y of the same run (scripts/audit/_common.py)",
+  "all_seeds": {
+    "n": 15741,
+    "median_2d_m": 2.9363212174710513,
+    "mean_2d_m": 3.6185223376280993,
+    "p95_2d_m": 9.199843823417401,
+    "rms_x_m": 2.9669713857709827,
+    "rms_y_m": 3.567141735520643
+  },
+  "per_seed": {
+    "1": {
+      "n": 5309,
+      "median_2d_m": 2.9356359483685526,
+      "mean_2d_m": 3.5628188665533616,
+      "p95_2d_m": 8.87569663415399,
+      "rms_x_m": 2.9964869525097777,
+      "rms_y_m": 3.3501271705632485
+    },
+    "4": {
+      "n": 5224,
+      "median_2d_m": 3.0446375418614418,
+      "mean_2d_m": 3.8001272748932666,
+      "p95_2d_m": 9.9841879823408,
+      "rms_x_m": 3.0167063785955675,
+      "rms_y_m": 3.8970267004471313
+    },
+    "7": {
+      "n": 5208,
+      "median_2d_m": 2.8403332259888883,
+      "mean_2d_m": 3.493143216211539,
+      "p95_2d_m": 9.068890486252478,
+      "rms_x_m": 2.885303866519351,
+      "rms_y_m": 3.4329111154124528
+    }
+  }
+}

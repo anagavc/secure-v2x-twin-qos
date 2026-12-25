@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/round3/err-ar1-2m/e2/20261215-224623_0/
+status: 0
+wall_s: 1140
+error kind: ar1, sigma_p: 2 m, seeds 1 4 7

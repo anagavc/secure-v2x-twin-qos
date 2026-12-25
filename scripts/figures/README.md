@@ -6,7 +6,7 @@ No figure is made by hand. The numbers they draw are computed in `qostwin.eval.f
 (unit tested in `tests/test_figures.py`).
 
 ```
-make figures RUN=<work>/runs/e1/<run dir>     # writes out/figures and out/tables
+make figures RUN=<work>/runs/e1/<run dir>     # writes paper/figures and paper/tables
 ```
 
 | script | output | shows |

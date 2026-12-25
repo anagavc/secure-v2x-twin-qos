@@ -1,0 +1,3 @@
+source: <work>/runs-jtit/03-e2-sigma1/e2/20261130-191432_0
+metrics.json, log.txt and table.md of this run are already in results-jtit/03-e2-sigma1/; only config.yaml is added here.
+predictions.parquet sha256: 090e2b69d491277768aab5f122795b2bd6d76ca3c0762e003e152f2787892740

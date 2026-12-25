@@ -1,4 +1,4 @@
-.PHONY: install test lint format figures figures-e2 figures-e3 figures-e5
+.PHONY: install test lint format paper figures figures-e2 figures-e3 figures-e5
 
 install:
 	pip install -e ".[dev]"
@@ -14,9 +14,12 @@ format:
 	ruff format src tests scripts
 	ruff check --fix src tests scripts
 
+paper:
+	cd paper && latexmk -pdf -interaction=nonstopmode main.tex
+
 # Every E1 figure and table from one saved run: make figures RUN=runs/e1/<timestamp>_<seed>
-FIG_OUT ?= out/figures
-TAB_OUT ?= out/tables
+FIG_OUT ?= paper/figures
+TAB_OUT ?= paper/tables
 figures:
 	@test -n "$(RUN)" || (echo "usage: make figures RUN=<E1 run directory>" && exit 1)
 	python scripts/figures/fig_crps_vs_horizon.py --run $(RUN) --out $(FIG_OUT)

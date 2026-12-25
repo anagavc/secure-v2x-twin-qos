@@ -1,10 +1,15 @@
-# Security-aware, calibrated QoS forecasting with a V2X network digital twin
+# Calibrated QoS forecasting and report checking with a V2X network digital twin
 
-Code and result files for the paper
+Code and result files for the manuscripts
 
-> V. Anaga and B. U. Stephen, "Security-Aware, Calibrated Packet-Level QoS Forecasting in a V2X
-> Network Digital Twin", submitted to the *Journal of Telecommunications and Information
-> Technology*.
+> V. Anaga, M. A. Umoren, B. U. Stephen, S. Thomas and P. Asuquo, "Detecting False Vehicle
+> Reports in a V2X Network Digital Twin Using Ray Tracing", manuscript in preparation (version
+> 1.1.0 of this code), and
+>
+> V. Anaga, M. A. Umoren, B. U. Stephen, S. Thomas and P. Asuquo, "Calibrated Packet-Level QoS
+> Forecasting in a V2X Network Digital Twin", manuscript in preparation.
+
+Version 1.0.0 was released with an earlier, combined manuscript.
 
 The code forecasts packet-level quality of service for each connected vehicle 1 to 5 s ahead:
 packet delivery ratio (PDR), mean delay and 95th-percentile latency. The forecasts use
@@ -25,7 +30,7 @@ audit.
 | `scripts/bench/` | Real-time cycle benchmark (10 to 200 vehicles, batched tracing and position cache) |
 | `scripts/realdata/` | Check on the public Berlin V2X measurements |
 | `scripts/figures/` | Every table and figure of the paper, from the result files |
-| `results-jtit/` | Small result files of every run in the paper (metrics, detection, configs, logs) |
+| `results-jtit/` | Small result files of every run (metrics, detection, configs, logs); `secpaper/` holds the new experiments of the report-checking paper |
 | `tests/` | Unit tests (`make test`) |
 
 Large files are not included: the simulator output, the Parquet datasets and the per-window
@@ -61,9 +66,23 @@ All runs in the paper used a laptop CPU (Apple M1, 8 cores, no GPU).
 4. **Tables.** For example, the second-round tables:
    `python scripts/figures/tab_round2.py --results results-jtit/round2 --out out/tables`.
 
+## New in version 1.1.0: the report-checking experiments
+
+- `src/qostwin/experiments/e6n.py` (`configs/experiment/e6n.yaml`): the multi-cell check D2m,
+  the gates D1+D2, D1+D2m and D1+D2+D2m, and go/no-go decision rules on the forecasts.
+- `src/qostwin/sim/mimic.py`, `scripts/data/mimic_angles.py`: the twin-aware attacker, which
+  picks each attack direction from a wardriving map of measured gains built from the other runs.
+- `scripts/data/attach_cells.py`: per-base-station twin and measured gains for D2m.
+- `src/qostwin/sim/mapmatch.py`: map matching of the reported positions (urban GNSS runs).
+- `scripts/sweeps/security_paper.sh`: the runs of the paper, in order (blocks `n1-data`, `n1`,
+  `n2-data`, `n23`); `scripts/figures/tab_secpaper.py` writes its tables and figure from
+  `results-jtit/secpaper/` (the paper also uses five tables of `tab_round2.py`).
+- `results-jtit/secpaper/n1-gnss-{3,5}m` are a first three-run version of the urban GNSS
+  experiment, replaced by the ten-run `n1-gnss-{3,5}m-s10`.
+
 The paper's numbers can be checked against `results-jtit/` without rerunning anything.
 `results-jtit/README.md` maps each folder to its experiment.
 
 ## Licence and citation
 
-MIT licence (see `LICENSE`). If you use this code, please cite the paper (see `CITATION.cff`).
+MIT licence (see `LICENSE`). If you use this code, please cite it as given in `CITATION.cff`.

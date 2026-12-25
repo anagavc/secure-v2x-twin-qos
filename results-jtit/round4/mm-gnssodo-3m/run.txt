@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/round4/mm-gnssodo-3m/e2/20261218-213331_0/
+status: 0
+wall_s: 1203
+error kind: gnss_odo, sigma_p: 3 m, map matched, seeds 1 4 7

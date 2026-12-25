@@ -1,4 +1,4 @@
-# Result files of the paper (laptop runs)
+# JTIT revision results (laptop runs, branch m7-security)
 
 Small result files only (metrics.json, detection.json, table.md, log.txt per step); predictions
 and datasets stay on the laptop.

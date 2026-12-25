@@ -275,6 +275,11 @@ def _run(cfg: dict, seed: int, run_dir: Path) -> Path:
     s3 = cfg.get("s3") or {}
     s4 = cfg.get("s4") or {}
     main_gate = f"D1+D2@{base_far:g}"
+    # Optional per-row CRPS dump (M1 pair only) for bootstrap intervals over attack episodes;
+    # ``gate_only`` skips the S3/S4 analyses, which the dump does not need.
+    dump = bool(cfg.get("dump_rows", False))
+    gate_only = bool(cfg.get("gate_only", False))
+    dumped: list[pd.DataFrame] = []
 
     for target in cfg["targets"]:
         spec_t = TARGETS[target]
@@ -325,11 +330,28 @@ def _run(cfg: dict, seed: int, run_dir: Path) -> Path:
                         te.groupby(["run_id", "car_id"])["atk_attacked"].transform("any")
                     ).to_numpy(bool)
                     subsets = {"under_attack": att, "honest_cars": ~att_car, "all": None}
+                    keep = dump and pair["id"] == "M1"
+                    if keep:
+                        ep_id, _ = episode_clock(att, _stream(te), te["t"].to_numpy())
+                        frame = te[KEYS].assign(
+                            target=target,
+                            h=int(h),
+                            scenario=name,
+                            attacked=att,
+                            attacked_car=att_car,
+                            episode=ep_id,
+                            crps_twin=c_tw.astype(np.float32),
+                            crps_fallback=c_fb.astype(np.float32),
+                        )
                     for (sname, gate), fl in flags.items():
                         if sname != name:
                             continue
                         flag = lookup_flags(te, fl)
                         c_g = crps(gate_quantiles(q_tw, q_fb, flag), y)
+                        if keep and gate.startswith("D1+D2@"):
+                            frame[f"crps_gated|{gate}"] = c_g.astype(np.float32)
+                            if gate == main_gate:
+                                frame["flag"] = flag
                         for sub, m in subsets.items():
                             m = np.ones(len(y), bool) if m is None else m
                             if not m.any():
@@ -359,6 +381,8 @@ def _run(cfg: dict, seed: int, run_dir: Path) -> Path:
                                     **delay_cost(c_g, c_fb, c_tw, flag, ep_id, since),
                                 }
                             )
+                    if keep:
+                        dumped.append(frame.reset_index(drop=True))
                     # Position and QoS lies together: attacked cars also report total loss.
                     if name != "clean" and s3 and att.any():
                         y_rep = y.copy()
@@ -421,6 +445,8 @@ def _run(cfg: dict, seed: int, run_dir: Path) -> Path:
                 q_tw = predict("twin", te)
                 c_tw = crps(q_tw, y)
 
+                if gate_only:
+                    continue
                 # 2. S3 with more liars: honest cars' ACI coverage and width.
                 for n_liars in s3.get("n_cars_list", []):
                     liars = {
@@ -532,6 +558,8 @@ def _run(cfg: dict, seed: int, run_dir: Path) -> Path:
                                     )
                 log.info("%s h=%d %s done", target, h, pair["id"])
 
+    if dumped:
+        pd.concat(dumped, ignore_index=True).to_parquet(run_dir / "rows.parquet")
     (run_dir / "records.json").write_text(json.dumps(records, indent=2, default=float))
     (run_dir / "detection.json").write_text(json.dumps(detection, indent=2, default=float))
     log.info("wrote %s", run_dir)

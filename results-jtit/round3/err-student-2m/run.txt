@@ -1,0 +1,4 @@
+run: <work>/runs-jtit/round3/err-student-2m/e2/20261216-101913_0/
+status: 0
+wall_s: 1183
+error kind: student, sigma_p: 2 m, seeds 1 4 7

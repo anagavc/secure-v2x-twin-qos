@@ -1,0 +1,4 @@
+source: <work>/runs-v3/e1-rescored/e1/20261029-231237_0
+copied: 2026-12-14T18:15:36Z (files unchanged; predictions.parquet not copied)
+predictions.parquet sha256: 5cc1569261cf1e08e6dfbc4d3d668b5808d93c5e6c88c0f7ad7502faa4b10377
+predictions.parquet bytes: 267858014

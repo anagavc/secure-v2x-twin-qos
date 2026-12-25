@@ -1,0 +1,31 @@
+# New security experiments for the security paper (N1, N2, N3, N5): detection with the
+# multi-cell check D2m, gate CRPS and go/no-go decisions. Same models and detector settings as
+# E6r2 (e6r2.yaml). Datasets need the mc_ columns of scripts/data/attach_cells.py.
+#   python -m qostwin.run --experiment e6n --seed 0 --data <clean>/*.parquet \
+#       --attack S1-offset25 <s1>/*.parquet --attack N2-serving-offset25 <n2>/*.parquet ...
+# The decision rules below were fixed before any e6n run (2026-12-22) and are not tuned.
+experiment: e6n
+data:
+  paths: []
+attacks: {}
+targets: [pdr, delay_ms, lat95_ms]
+horizons: [1, 2, 3, 4, 5]
+val_fraction: 0.2
+taus: null
+gate_hold_s: 10
+multicell: true
+floor_margin_db: 10.0
+detectors:
+  false_alarm_rate: 0.005
+  d1_drift: 1.5
+  d2_drift: 1.0
+models:
+  - id: M1
+    twin: {kind: lgbm_quantile, use_twin: true}
+    fallback: {kind: lgbm_quantile}
+decisions:
+  # e.g. start a remote-driving or video-upload session only if the forecast is confident
+  - {id: pdr95, target: pdr, kind: lower, tau: 0.1, threshold: 0.95}
+  - {id: delay-q75, target: delay_ms, kind: upper, tau: 0.9, train_quantile: 0.75}
+  - {id: delay-q90, target: delay_ms, kind: upper, tau: 0.9, train_quantile: 0.9}
+  - {id: lat95-q90, target: lat95_ms, kind: upper, tau: 0.9, train_quantile: 0.9}
